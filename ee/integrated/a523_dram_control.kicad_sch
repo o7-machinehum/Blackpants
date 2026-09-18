@@ -15166,6 +15166,18 @@
 		(uuid "b7e96d7f-dabd-5827-bee9-0c6181671818")
 	)
 	(junction
+		(at 118.11 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "00d71b0c-ecaa-45b4-9460-76dcddf6497c")
+	)
+	(junction
+		(at 160.02 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "269a5e81-7ffe-49fd-8937-eedea4226ea8")
+	)
+	(junction
 		(at 190.5 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -15176,6 +15188,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3962162b-66d4-53c0-960f-ec997cd25fad")
+	)
+	(junction
+		(at 133.35 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3ec7da22-6883-4c47-8175-4a124ea431ec")
 	)
 	(junction
 		(at 175.26 144.78)
@@ -15232,6 +15250,12 @@
 		(uuid "7fc8d79e-a461-534a-a15a-c321e76fa2e4")
 	)
 	(junction
+		(at 118.11 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9c392b5b-c1e3-4854-a50f-895f32854189")
+	)
+	(junction
 		(at 111.76 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -15242,6 +15266,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d0406619-bc43-5371-be8b-103c165f37ea")
+	)
+	(junction
+		(at 133.35 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d0bd20e0-5638-4f0f-b306-8dda62920645")
 	)
 	(junction
 		(at 111.76 86.36)
@@ -15278,6 +15308,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fbf005cf-3146-5f86-89c7-44f9c6ccc572")
+	)
+	(junction
+		(at 160.02 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd6ce44c-9e7d-44cf-abdb-2d884d9c9c77")
 	)
 	(no_connect
 		(at 45.72 93.98)
@@ -15461,6 +15497,26 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 81.28) (xy 133.35 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19765588-1444-4e33-af6b-76203a5c3854")
+	)
+	(wire
+		(pts
+			(xy 133.35 81.28) (xy 148.59 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a0f782c-37c5-419c-9a3c-5deafbfdb1f3")
+	)
+	(wire
+		(pts
 			(xy 106.68 55.88) (xy 111.76 55.88)
 		)
 		(stroke
@@ -15521,6 +15577,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 71.12) (xy 148.59 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b5b05bb-aae2-402e-b1b1-2b6558f69cbc")
+	)
+	(wire
+		(pts
 			(xy 241.3 60.96) (xy 246.38 60.96)
 		)
 		(stroke
@@ -15528,6 +15594,16 @@
 			(type default)
 		)
 		(uuid "2ee16469-331a-5355-ba3a-8d623c9a8673")
+	)
+	(wire
+		(pts
+			(xy 148.59 73.66) (xy 148.59 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33a6069f-2213-4d17-b208-af4c765a6d85")
 	)
 	(wire
 		(pts
@@ -15568,6 +15644,16 @@
 			(type default)
 		)
 		(uuid "3e1fa2d5-47eb-5dd4-ae1a-f9a13c7f6db2")
+	)
+	(wire
+		(pts
+			(xy 133.35 73.66) (xy 133.35 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42dc40a2-66ab-4836-aefb-ed8fb7d13f90")
 	)
 	(wire
 		(pts
@@ -15648,6 +15734,16 @@
 			(type default)
 		)
 		(uuid "6969704c-9ba3-5f1e-aca4-404fcd54ffc6")
+	)
+	(wire
+		(pts
+			(xy 118.11 73.66) (xy 118.11 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a44d864-3704-4cb8-b91e-d1f972c63946")
 	)
 	(wire
 		(pts
@@ -15871,6 +15967,16 @@
 	)
 	(wire
 		(pts
+			(xy 118.11 71.12) (xy 133.35 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "979ca27e-8c59-48e1-a2d9-e8ebfcfddb6b")
+	)
+	(wire
+		(pts
 			(xy 45.72 83.82) (xy 40.64 83.82)
 		)
 		(stroke
@@ -15918,6 +16024,16 @@
 			(type default)
 		)
 		(uuid "a8c91a7a-dad3-5c45-b4e9-283a824d2fcb")
+	)
+	(wire
+		(pts
+			(xy 118.11 78.74) (xy 118.11 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8cfe812-5af3-455a-b48d-54e1fbd3fc5a")
 	)
 	(wire
 		(pts
@@ -16111,6 +16227,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 78.74) (xy 148.59 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cefef781-028c-49c3-bbc5-5d11aaf01c2d")
+	)
+	(wire
+		(pts
 			(xy 205.74 127) (xy 205.74 129.54)
 		)
 		(stroke
@@ -16118,6 +16244,16 @@
 			(type default)
 		)
 		(uuid "d3ae14c2-9a1c-5dbd-b518-d738b3aa4071")
+	)
+	(wire
+		(pts
+			(xy 133.35 78.74) (xy 133.35 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3c13d55-b106-4ac8-a486-ce52aea8ecf0")
 	)
 	(wire
 		(pts
@@ -17052,6 +17188,80 @@
 		)
 	)
 	(symbol
+		(lib_id "A523Power:VCC_DRAM")
+		(at 118.11 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "374e49ef-601b-4db5-a33c-b90778c568c7")
+		(property "Reference" "#PWR0862705409"
+			(at 118.11 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "VCC_DRAM"
+			(at 118.11 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 118.11 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f08a25c7-b15b-4fef-a2b9-26976453c48d")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/988d3614-be63-4fa1-a3b5-9d1c0e9caf0a/3863caa2-e617-5204-8634-5ba2755eedac"
+					(reference "#PWR0862705409")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 96.52 116.84 0)
 		(unit 1)
@@ -17154,6 +17364,138 @@
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/988d3614-be63-4fa1-a3b5-9d1c0e9caf0a/3863caa2-e617-5204-8634-5ba2755eedac"
 					(reference "R302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 148.59 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "41ac42d6-7c2c-4cd2-a29d-d81dafd81b13")
+		(property "Reference" "C321"
+			(at 152.4 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 152.4 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 152.4 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 152.4 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "capacitor cap"
+			(at 152.4 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 152.4 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "10V"
+			(at 152.4 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X5R/X7R"
+			(at 152.4 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "9228c436-58bb-4204-80ef-cdd68d282ad3")
+		)
+		(pin "2"
+			(uuid "3f496eb0-e8ef-48d1-8b4e-fca3bb62dd06")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/988d3614-be63-4fa1-a3b5-9d1c0e9caf0a/3863caa2-e617-5204-8634-5ba2755eedac"
+					(reference "C321")
 					(unit 1)
 				)
 			)
@@ -17642,6 +17984,81 @@
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/988d3614-be63-4fa1-a3b5-9d1c0e9caf0a/3863caa2-e617-5204-8634-5ba2755eedac"
 					(reference "C302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 118.11 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "721febba-d021-4060-97fe-628333a5091e")
+		(property "Reference" "#PWR0287662236"
+			(at 118.11 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 118.11 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 118.11 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 118.11 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "991230bd-823c-4293-9103-4fd20dfdab7e")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/988d3614-be63-4fa1-a3b5-9d1c0e9caf0a/3863caa2-e617-5204-8634-5ba2755eedac"
+					(reference "#PWR0287662236")
 					(unit 1)
 				)
 			)
@@ -19757,6 +20174,138 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
+		(at 133.35 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9ae87bbf-1ffe-4be1-b836-dfa03164a651")
+		(property "Reference" "C320"
+			(at 137.16 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 137.16 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 137.16 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 137.16 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "capacitor cap"
+			(at 137.16 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 137.16 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "10V"
+			(at 137.16 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X5R/X7R"
+			(at 137.16 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "e99c3b9e-892c-4287-af7a-74c2dca0cc2f")
+		)
+		(pin "2"
+			(uuid "d0dacf5e-83e5-4512-b712-c743b966d694")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/988d3614-be63-4fa1-a3b5-9d1c0e9caf0a/3863caa2-e617-5204-8634-5ba2755eedac"
+					(reference "C320")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
 		(at 190.5 124.46 0)
 		(unit 1)
 		(body_style 1)
@@ -21496,6 +22045,138 @@
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/988d3614-be63-4fa1-a3b5-9d1c0e9caf0a/3863caa2-e617-5204-8634-5ba2755eedac"
 					(reference "#PWR0789329577")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 118.11 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fa351821-28c2-431a-96a8-56eced7f5938")
+		(property "Reference" "C319"
+			(at 121.92 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 121.92 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 121.92 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 121.92 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_keywords" "capacitor cap"
+			(at 121.92 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 121.92 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "10V"
+			(at 121.92 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Dielectric" "X5R/X7R"
+			(at 121.92 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "0c53987d-d1d2-4998-a3b2-3636d659c898")
+		)
+		(pin "2"
+			(uuid "6255644e-7b81-4a37-b7f6-c0d92bb480c0")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/988d3614-be63-4fa1-a3b5-9d1c0e9caf0a/3863caa2-e617-5204-8634-5ba2755eedac"
+					(reference "C319")
 					(unit 1)
 				)
 			)
