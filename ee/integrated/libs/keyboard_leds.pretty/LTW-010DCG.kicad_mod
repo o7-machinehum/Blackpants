@@ -265,15 +265,15 @@
 		(uuid "c5b94925-89cb-42fe-9517-6e1548fdf724")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/modules/packages3D/LED_SMD_Extra.3dshapes/LTW-010DCG.step"
+	(model "${KIPRJMOD}/step/LTW-010DCG-SR-G.step"
 		(offset
-			(xyz 0 -0.2 0)
+			(xyz 0 -0.09 0.21)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 0 0)
+			(xyz 0 0 180)
 		)
 	)
 )

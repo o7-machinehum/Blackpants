@@ -58,7 +58,8 @@ schematic capture.
 Land and aperture sizes reproduce the vendor footprint. Its PADS BASIC export
 has small coordinate quantization errors; ball centers are snapped to the exact
 0.5 mm package grid after checking every coordinate within 0.0002 mm. Final
-stencil/process approval belongs to the assembly stage. No 3D model is included.
+stencil/process approval belongs to the assembly stage. The footprint links the
+[522-ball model](../step/Allwinner-A523-FCCSP522.step) in the integrated project.
 
 ## Source corrections to review
 

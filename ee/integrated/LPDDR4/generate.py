@@ -88,6 +88,19 @@ def main():
         row,col=re.fullmatch(r'([A-Z]+)(\d+)',p['ball']).groups()
         x=(int(col)-6.5)*0.8;y=(ROWS.index(row)-10.5)*0.65
         fp.append(f'(pad "{p["ball"]}" smd circle (at {x:.3f} {y:.3f}) (size 0.3 0.3) (layers "F.Cu" "F.Mask" "F.Paste"))')
+    fp.extend([
+        '(model "${KIPRJMOD}/step/Nanya-NT6AN512T32AV-FBGA200.step"',
+        '(offset',
+        '(xyz 0 0 0)',
+        ')',
+        '(scale',
+        '(xyz 1 1 1)',
+        ')',
+        '(rotate',
+        '(xyz 0 0 0)',
+        ')',
+        ')',
+    ])
     fp.append(')')
     (HERE/'LPDDR4.pretty'/f'{FP}.kicad_mod').write_text('\n'.join(fp)+'\n')
     print('Generated 200-pin Nanya LPDDR4 in 6 units.')

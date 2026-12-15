@@ -542,4 +542,15 @@
   (pad "AJ27" smd circle (at 6 7) (size 0.27 0.27) (layers "F.Cu" "F.Paste" "F.Mask"))
   (pad "AJ28" smd circle (at 6.5 7) (size 0.27 0.27) (layers "F.Cu" "F.Paste" "F.Mask"))
   (pad "AJ29" smd circle (at 7 7) (size 0.27 0.27) (layers "F.Cu" "F.Paste" "F.Mask"))
+  (model "${KIPRJMOD}/step/Allwinner-A523-FCCSP522.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
 )

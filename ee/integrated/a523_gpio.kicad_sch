@@ -10523,7 +10523,9 @@
 			(symbol "VCC_3V3_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
+						(xy -1.27 1.27)
+						(xy 0 2.54)
+						(xy 1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -10535,7 +10537,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 2.54)
+						(xy 0 0)
+						(xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -10711,28 +10714,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Boot SD / UART0 console / GPIO"
-		(exclude_from_sim no)
-		(at 20.32 15.24 0)
-		(effects
-			(font
-				(size 2.032 2.032)
-			)
-			(justify left top)
-		)
-		(uuid "827660c8-ed3c-5fc8-987b-0aa24045f177")
-	)
-	(text "UART0: PB9 / PB10, mux 2.\nSDC0: PF0..PF5, mux 2; PF6 detect.\nLCD PWM: PB8 mux 6. Reset / TE: GPIO.\nPB11: divided USB0 VBUS detect.\nI2C1: expansion header with 3.3V pull-ups."
-		(exclude_from_sim no)
-		(at 152.4 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "a39ba7b6-4770-5822-b089-dfe5c8c9ae72")
-	)
 	(no_connect
 		(at 53.34 43.18)
 		(uuid "061852a8-285d-565a-95d9-6e95e3bab1f6")
@@ -10829,72 +10810,18 @@
 		(at 114.3 43.18)
 		(uuid "fd221bdc-9ce4-5bf1-acf9-0924988eb095")
 	)
-	(bus_entry
-		(at 34.29 76.2)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10bbf1f7-8c16-4e36-a508-685af30efd4e")
+	(no_connect
+		(at 53.34 48.26)
+		(uuid "d80bd258-252a-4839-8fc9-c4907abbf27b")
 	)
-	(bus_entry
-		(at 34.29 81.28)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50512c4f-2c53-4b39-9360-0b23a53d35d7")
-	)
-	(bus_entry
-		(at 34.29 86.36)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66e8e292-f458-4246-aebb-735de3a06072")
-	)
-	(bus_entry
-		(at 34.29 88.9)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72a243f8-1dec-4aa1-9694-36f02d2c8519")
-	)
-	(bus_entry
-		(at 34.29 83.82)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8586be9a-520d-489c-ab6b-ff5f30cba911")
-	)
-	(bus_entry
-		(at 34.29 78.74)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac8a54dd-cddc-4813-9e92-0c08f304373a")
-	)
-	(bus_entry
-		(at 34.29 91.44)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2cbf980-b7b7-4441-a112-41c4dda80eda")
+	(no_connect
+		(at 53.34 50.8)
+		(uuid "6410d5b9-5174-4815-8a11-ea4c0c9c010c")
 	)
 	(wire
 		(pts
-			(xy 53.34 66.04) (xy 48.26 66.04)
+			(xy 53.34 66.04)
+			(xy 48.26 66.04)
 		)
 		(stroke
 			(width 0)
@@ -10904,7 +10831,8 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 55.88) (xy 48.26 55.88)
+			(xy 53.34 55.88)
+			(xy 48.26 55.88)
 		)
 		(stroke
 			(width 0)
@@ -10914,7 +10842,8 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 58.42) (xy 48.26 58.42)
+			(xy 53.34 58.42)
+			(xy 48.26 58.42)
 		)
 		(stroke
 			(width 0)
@@ -10924,7 +10853,8 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 86.36) (xy 53.34 86.36)
+			(xy 36.83 86.36)
+			(xy 53.34 86.36)
 		)
 		(stroke
 			(width 0)
@@ -10934,7 +10864,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 81.28) (xy 119.38 81.28)
+			(xy 114.3 81.28)
+			(xy 119.38 81.28)
 		)
 		(stroke
 			(width 0)
@@ -10944,7 +10875,8 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 81.28) (xy 53.34 81.28)
+			(xy 36.83 81.28)
+			(xy 53.34 81.28)
 		)
 		(stroke
 			(width 0)
@@ -10952,19 +10884,10 @@
 		)
 		(uuid "67f95645-5da4-4dd9-b1f0-ecf200440c8e")
 	)
-	(bus
-		(pts
-			(xy 34.29 72.39) (xy 34.29 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7815868f-9d68-4b7b-b106-58dfea694ac1")
-	)
 	(wire
 		(pts
-			(xy 53.34 60.96) (xy 48.26 60.96)
+			(xy 53.34 60.96)
+			(xy 48.26 60.96)
 		)
 		(stroke
 			(width 0)
@@ -10974,7 +10897,8 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 93.98) (xy 53.34 93.98)
+			(xy 36.83 93.98)
+			(xy 53.34 93.98)
 		)
 		(stroke
 			(width 0)
@@ -10984,7 +10908,8 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 53.34) (xy 48.26 53.34)
+			(xy 53.34 53.34)
+			(xy 48.26 53.34)
 		)
 		(stroke
 			(width 0)
@@ -10994,7 +10919,8 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 91.44) (xy 53.34 91.44)
+			(xy 36.83 91.44)
+			(xy 53.34 91.44)
 		)
 		(stroke
 			(width 0)
@@ -11004,7 +10930,8 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 83.82) (xy 52.07 83.82)
+			(xy 53.34 83.82)
+			(xy 52.07 83.82)
 		)
 		(stroke
 			(width 0)
@@ -11012,19 +10939,10 @@
 		)
 		(uuid "c5539b64-dc87-522e-8567-d6bed1618961")
 	)
-	(bus
-		(pts
-			(xy 30.48 72.39) (xy 34.29 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6778cd0-98c5-4f98-abeb-7a9a6561a836")
-	)
 	(wire
 		(pts
-			(xy 36.83 88.9) (xy 53.34 88.9)
+			(xy 36.83 88.9)
+			(xy 53.34 88.9)
 		)
 		(stroke
 			(width 0)
@@ -11034,7 +10952,8 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 63.5) (xy 48.26 63.5)
+			(xy 53.34 63.5)
+			(xy 48.26 63.5)
 		)
 		(stroke
 			(width 0)
@@ -11044,7 +10963,8 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 83.82) (xy 46.99 83.82)
+			(xy 36.83 83.82)
+			(xy 46.99 83.82)
 		)
 		(stroke
 			(width 0)
@@ -11054,13 +10974,34 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 78.74) (xy 53.34 78.74)
+			(xy 36.83 78.74)
+			(xy 53.34 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f5953124-a45a-4e6b-afd8-5c8a03f05772")
+	)
+	(text "Boot SD / UART0 console / GPIO"
+		(at 20.32 15.24 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+			)
+			(justify left top)
+		)
+		(uuid "827660c8-ed3c-5fc8-987b-0aa24045f177")
+	)
+	(text "PB9 / PB10 carry UART0, mux 2.\nSDC0 uses PF0 to PF5, mux 2, with PF6 detect.\nPB8 drives LCD PWM, mux 6. Reset and TE use GPIO.\nPB11 senses divided USB0 VBUS.\nPB4 and PB5 are spare inputs."
+		(at 152.4 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a39ba7b6-4770-5822-b089-dfe5c8c9ae72")
 	)
 	(label "SD0.D3"
 		(at 45.72 88.9 180)
@@ -11214,11 +11155,9 @@
 		(at 49.53 83.82 270)
 		(mirror x)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "020a8a46-b693-5ce1-a21f-08f16423d1a6")
 		(property "Reference" "R203"
@@ -11274,28 +11213,10 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R resistor"
-			(at 49.53 87.63 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 49.53 87.63 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
+		
+		
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "1aac1bb5-03a5-410e-bef5-e06f52443e3e")
 		)
@@ -11310,16 +11231,50 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C25105"
+			(at 49.53 83.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 49.53 83.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 49.53 83.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 49.53 83.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523:A523")
 		(at 83.82 40.64 0)
 		(unit 4)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "03cc9759-31a8-536e-91e8-771adca6a56d")
 		(property "Reference" "U201"
@@ -11375,28 +11330,10 @@
 				)
 			)
 		)
-		(property "ki_keywords" "Allwinner A523 sun55iw3 sun55i application processor"
-			(at 83.82 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Allwinner_A523_FCCSP-522_15x15mm_P0.5mm"
-			(at 83.82 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
+		
+		
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "J24"
 			(uuid "afe01a44-02e9-4b38-9d67-7cc830b98897")
 		)
@@ -12971,16 +12908,32 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "A523"
+			(at 83.82 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Allwinner"
+			(at 83.82 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523Power:VCC_3V3")
 		(at 119.38 81.28 270)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7b19d98-38e9-5c52-86a6-e9e9bcef4fa5")
 		(property "Reference" "#PWR0867304869"
@@ -13034,6 +12987,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "2abeeb3c-0da8-4ad3-92eb-334273958f48")
 		)
@@ -13045,5 +13000,90 @@
 				)
 			)
 		)
+	)
+	(bus_entry
+		(at 34.29 76.2)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10bbf1f7-8c16-4e36-a508-685af30efd4e")
+	)
+	(bus_entry
+		(at 34.29 81.28)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50512c4f-2c53-4b39-9360-0b23a53d35d7")
+	)
+	(bus_entry
+		(at 34.29 86.36)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66e8e292-f458-4246-aebb-735de3a06072")
+	)
+	(bus_entry
+		(at 34.29 88.9)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72a243f8-1dec-4aa1-9694-36f02d2c8519")
+	)
+	(bus_entry
+		(at 34.29 83.82)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8586be9a-520d-489c-ab6b-ff5f30cba911")
+	)
+	(bus_entry
+		(at 34.29 78.74)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac8a54dd-cddc-4813-9e92-0c08f304373a")
+	)
+	(bus_entry
+		(at 34.29 91.44)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2cbf980-b7b7-4441-a112-41c4dda80eda")
+	)
+	(bus
+		(pts
+			(xy 34.29 72.39)
+			(xy 34.29 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7815868f-9d68-4b7b-b106-58dfea694ac1")
+	)
+	(bus
+		(pts
+			(xy 30.48 72.39)
+			(xy 34.29 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6778cd0-98c5-4f98-abeb-7a9a6561a836")
 	)
 )

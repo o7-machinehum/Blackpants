@@ -11714,7 +11714,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
+		
+		
+		(property "Voltage" "25V"
 			(at 181.61 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11726,31 +11728,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_fp_filters" "C_*"
-			(at 181.61 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Voltage" "10V"
-			(at 181.61 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 181.61 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11776,7 +11754,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C76939"
+			(at 177.8 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 177.8 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 177.8 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 228.6 90.17 0)
@@ -12139,28 +12144,8 @@
 				)
 			)
 		)
-		(property "ki_keywords" "Allwinner A523 sun55iw3 sun55i application processor"
-			(at 83.82 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Allwinner_A523_FCCSP-522_15x15mm_P0.5mm"
-			(at 83.82 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
+		
+		
 		(pin "A4"
 			(uuid "9b644bdb-8f18-4f04-93e4-a9946cd1cb28")
 		)
@@ -13735,7 +13720,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "A523"
+			(at 83.82 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Allwinner"
+			(at 83.82 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523Power:VDD18_LPDDR")
 		(at 228.6 45.72 0)
@@ -13879,7 +13882,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
+		
+		
+		(property "Voltage" "25V"
 			(at 181.61 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -13891,31 +13896,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_fp_filters" "C_*"
-			(at 181.61 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Voltage" "10V"
-			(at 181.61 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 181.61 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -13941,7 +13922,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C76939"
+			(at 177.8 86.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 177.8 86.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 177.8 86.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 228.6 86.36 0)
@@ -14011,7 +14019,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
+		
+		
+		(property "Voltage" "25V"
 			(at 232.41 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -14023,31 +14033,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_fp_filters" "C_*"
-			(at 232.41 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Voltage" "10V"
-			(at 232.41 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 232.41 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -14073,7 +14059,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C76939"
+			(at 228.6 86.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 228.6 86.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 228.6 86.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 228.6 50.8 0)
@@ -14143,7 +14156,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
+		
+		
+		(property "Voltage" "25V"
 			(at 232.41 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -14155,31 +14170,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_fp_filters" "C_*"
-			(at 232.41 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Voltage" "10V"
-			(at 232.41 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 232.41 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -14205,7 +14196,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C76939"
+			(at 228.6 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 228.6 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 228.6 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523Power:VCC_1V8")
 		(at 48.26 99.06 90)

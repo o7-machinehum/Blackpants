@@ -1,0 +1,117 @@
+(footprint "PTS847MM160LSMTR2_Edge"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "C&K PTS847MM160LSMTR2 LFS, soft actuator, long shield tabs. Board edge at local Y +1.10. Open notch 3.84 wide, 1.40 deep with R0.50 inside corners on PCB. PTS847 Series drawing p. 5.")
+  (attr through_hole)
+  (pad "1" smd rect (at -1.15 -1.25) (size 0.8 1.4) (layers "F.Cu" "F.Paste" "F.Mask")  )
+  (pad "2" smd rect (at 0 -1.25) (size 0.8 1.4) (layers "F.Cu" "F.Paste" "F.Mask")  )
+  (pad "3" smd rect (at 1.15 -1.25) (size 0.8 1.4) (layers "F.Cu" "F.Paste" "F.Mask")  )
+  (pad "S1" thru_hole oval (at -2.35 -0.7) (size 0.8 1.5) (layers "*.Cu" "*.Mask") (drill oval 0.4 1.1) )
+  (pad "S2" thru_hole oval (at 2.35 -0.7) (size 0.8 1.5) (layers "*.Cu" "*.Mask") (drill oval 0.4 1.1) )
+  (fp_rect
+    (start -3 -2.2)
+    (end 3 2.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "2be64003-e2ef-41e7-bf7c-058b6451fdfd")
+  )
+  (fp_line
+    (start -2.96 -1.5)
+    (end -2.96 0.6)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "1f6eb43e-33ce-45d2-b1b2-e5d7174fa8fe")
+  )
+  (fp_line
+    (start 2.96 -1.5)
+    (end 2.96 0.6)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "342da1d7-5f6b-4d5e-98b6-3026422faa9d")
+  )
+  (fp_line
+    (start -1.5 -2.18)
+    (end -0.8 -2.18)
+    (stroke
+      (width 0.16)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "f7b72e01-b71a-473e-a10f-2b5cebe4ce66")
+  )
+  (fp_rect
+    (start -2.4 -1.1)
+    (end 2.4 1.1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "4f1d7aff-fd93-4edd-921f-cfbc154a668f")
+  )
+  (fp_line
+    (start -1.1 1.1)
+    (end -1.1 1.8)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "e36d4094-0259-4341-9b83-ea8783bddc74")
+  )
+  (fp_line
+    (start -1.1 1.8)
+    (end 1.1 1.8)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "b0098fe1-504b-471b-9ca2-51f2eb863145")
+  )
+  (fp_line
+    (start 1.1 1.8)
+    (end 1.1 1.1)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "deeda98f-ae8c-41c4-b0ac-8bf80c6bf702")
+  )
+  (fp_line
+    (start -1.1 -0.5)
+    (end -1.6 -1.1)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "c4ca0276-76ef-4e72-a850-05b12be66a97")
+  )
+  (fp_text reference "REF**" (at 0.0000 -3.2000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "PTS847MM160LSMTR2_Edge" (at 0.0000 1.3000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/PTS847MM160LSMTR2.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

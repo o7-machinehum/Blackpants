@@ -2811,30 +2811,8 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
-			(at 179.07 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 179.07 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		
+		
 		(property "Voltage" "10V"
 			(at 179.07 67.31 0)
 			(hide yes)
@@ -2847,7 +2825,7 @@
 				(justify left)
 			)
 		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 179.07 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -2873,7 +2851,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C368809"
+			(at 175.26 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A475KP5NRNC"
+			(at 175.26 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 175.26 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 154.94 39.37 0)
@@ -3182,30 +3187,8 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
-			(at 158.75 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 158.75 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		
+		
 		(property "Voltage" "10V"
 			(at 158.75 36.83 0)
 			(hide yes)
@@ -3218,7 +3201,7 @@
 				(justify left)
 			)
 		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 158.75 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3244,7 +3227,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C5355402"
+			(at 154.94 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A226MPCNUBE"
+			(at 154.94 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 154.94 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 30.48 64.77 0)
@@ -3314,7 +3324,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
+		
+		
+		(property "Voltage" "25V"
 			(at 34.29 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3326,31 +3338,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_fp_filters" "C_*"
-			(at 34.29 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Voltage" "10V"
-			(at 34.29 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 34.29 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3376,7 +3364,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C52923"
+			(at 30.48 64.77 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 30.48 64.77 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 30.48 64.77 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523Power:VCC_DRAM")
 		(at 139.7 88.9 0)
@@ -3832,7 +3847,43 @@
 				)
 			)
 		)
-	)
+	
+		(property "Assembly" "Confirm A523 single-cell OTP settings, TS, rail sequence and USB input limits before use."
+			(at 76.2 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45360049"
+			(at 76.2 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AXP717C"
+			(at 76.2 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "X-Powers"
+			(at 76.2 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:L_Small")
 		(at 121.92 30.48 90)
@@ -3864,7 +3915,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL4020-XXX"
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FTC322520S"
 			(at 121.92 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -3875,7 +3926,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20260226/5DB53970F8B27A1E338EE799453BF9F9.pdf"
 			(at 121.92 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -3897,40 +3948,9 @@
 				)
 			)
 		)
-		(property "ki_keywords" "inductor choke coil reactor magnetic"
-			(at 121.92 34.29 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
-			(at 121.92 34.29 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "MPN" "XAL4020-102MEB"
-			(at 121.92 34.29 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Rating" "Check peak/RMS current and DC bias at selected limit"
+		
+		
+		(property "MPN" "APH322520C1R0MP03"
 			(at 121.92 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -3955,7 +3975,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C55562686"
+			(at 121.92 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "APV"
+			(at 121.92 30.48 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 154.94 100.33 0)
@@ -4175,7 +4213,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
+		
+		
+		(property "Voltage" "25V"
 			(at 34.29 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4187,31 +4227,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_fp_filters" "C_*"
-			(at 34.29 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Voltage" "10V"
-			(at 34.29 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 34.29 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4237,7 +4253,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C52923"
+			(at 30.48 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 30.48 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 30.48 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523Power:VSYS")
 		(at 40.64 55.88 0)
@@ -4470,30 +4513,8 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
-			(at 158.75 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 158.75 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		
+		
 		(property "Voltage" "10V"
 			(at 158.75 97.79 0)
 			(hide yes)
@@ -4506,7 +4527,7 @@
 				(justify left)
 			)
 		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 158.75 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4532,7 +4553,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C5355402"
+			(at 154.94 96.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A226MPCNUBE"
+			(at 154.94 96.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 154.94 96.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523Power:VSYS")
 		(at 40.64 25.4 0)
@@ -4638,7 +4686,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL4020-XXX"
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FTC322520S"
 			(at 121.92 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -4649,7 +4697,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20260226/5DB53970F8B27A1E338EE799453BF9F9.pdf"
 			(at 121.92 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -4671,40 +4719,9 @@
 				)
 			)
 		)
-		(property "ki_keywords" "inductor choke coil reactor magnetic"
-			(at 121.92 64.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
-			(at 121.92 64.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "MPN" "XAL4020-102MEB"
-			(at 121.92 64.77 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Rating" "Check peak/RMS current and DC bias at selected limit"
+		
+		
+		(property "MPN" "APH322520C1R0MP03"
 			(at 121.92 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -4729,7 +4746,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C55562686"
+			(at 121.92 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "APV"
+			(at 121.92 60.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523Power:VSYS")
 		(at 40.64 86.36 0)
@@ -4835,7 +4870,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Coilcraft_XAL4020-XXX"
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FTC322520S"
 			(at 121.92 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -4846,7 +4881,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20260226/5DB53970F8B27A1E338EE799453BF9F9.pdf"
 			(at 121.92 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -4868,40 +4903,9 @@
 				)
 			)
 		)
-		(property "ki_keywords" "inductor choke coil reactor magnetic"
-			(at 121.92 95.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
-			(at 121.92 95.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "MPN" "XAL4020-102MEB"
-			(at 121.92 95.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Rating" "Check peak/RMS current and DC bias at selected limit"
+		
+		
+		(property "MPN" "APH322520C1R0MP03"
 			(at 121.92 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -4926,7 +4930,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C55562686"
+			(at 121.92 91.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "APV"
+			(at 121.92 91.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 154.94 66.04 0)
@@ -4996,30 +5018,8 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
-			(at 158.75 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 158.75 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		
+		
 		(property "Voltage" "10V"
 			(at 158.75 67.31 0)
 			(hide yes)
@@ -5032,7 +5032,7 @@
 				(justify left)
 			)
 		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 158.75 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5058,7 +5058,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C5355402"
+			(at 154.94 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A226MPCNUBE"
+			(at 154.94 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 154.94 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 147.32 30.48 0)
@@ -5366,7 +5393,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
+		
+		
+		(property "Voltage" "25V"
 			(at 34.29 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -5378,31 +5407,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_fp_filters" "C_*"
-			(at 34.29 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Voltage" "10V"
-			(at 34.29 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 34.29 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -5428,5 +5433,32 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C52923"
+			(at 30.48 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 30.48 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 30.48 34.29 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 )

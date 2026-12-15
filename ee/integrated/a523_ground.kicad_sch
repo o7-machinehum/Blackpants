@@ -13072,28 +13072,8 @@
 				)
 			)
 		)
-		(property "ki_keywords" "Allwinner A523 sun55iw3 sun55i application processor"
-			(at 208.28 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Allwinner_A523_FCCSP-522_15x15mm_P0.5mm"
-			(at 208.28 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
+		
+		
 		(pin "T12"
 			(uuid "d93c9eb4-1b44-4b59-9418-4164a612dd37")
 		)
@@ -14668,7 +14648,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "A523"
+			(at 208.28 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Allwinner"
+			(at 208.28 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523:A523")
 		(at 76.2 142.24 0)
@@ -14733,28 +14731,8 @@
 				)
 			)
 		)
-		(property "ki_keywords" "Allwinner A523 sun55iw3 sun55i application processor"
-			(at 76.2 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Allwinner_A523_FCCSP-522_15x15mm_P0.5mm"
-			(at 76.2 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
+		
+		
 		(pin "A14"
 			(uuid "0663e2c0-b2fa-42a1-ade9-cfa7cc53a678")
 		)
@@ -16329,7 +16307,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "A523"
+			(at 76.2 142.24 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Allwinner"
+			(at 76.2 142.24 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 248.92 119.38 0)
@@ -16544,28 +16540,8 @@
 				)
 			)
 		)
-		(property "ki_keywords" "Allwinner A523 sun55iw3 sun55i application processor"
-			(at 76.2 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Allwinner_A523_FCCSP-522_15x15mm_P0.5mm"
-			(at 76.2 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
+		
+		
 		(pin "A1"
 			(uuid "abc3071e-b7be-4a11-b4eb-dc9eb9d35793")
 		)
@@ -18140,7 +18116,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "A523"
+			(at 76.2 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Allwinner"
+			(at 76.2 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 35.56 165.1 0)

@@ -5,7 +5,7 @@
 	(uuid "05336049-e552-50c4-bf4a-445c33ed992d")
 	(paper "A4")
 	(title_block
-		(title "A523 - Nanya LPDDR4 power and ground")
+		(title "A523 - SK hynix LPDDR4 power and ground")
 		(rev "A523 capture")
 	)
 	(lib_symbols
@@ -393,7 +393,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LPDDR4:NT6AN512T32AV-J2"
+		(symbol "LPDDR4:H9HCNNNBKUMLXR-NEE"
 			(pin_names
 				(offset 1.016)
 			)
@@ -412,7 +412,7 @@
 					)
 				)
 			)
-			(property "Value" "NT6AN512T32AV-J2"
+			(property "Value" "H9HCNNNBKUMLXR-NEE"
 				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -433,7 +433,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "${KIPRJMOD}/../../docs/a523/NT6AN512T32AV_LPDDR4_V1.8.pdf"
+			(property "Datasheet" "${KIPRJMOD}/../../docs/a523/H9HCNNNBKUMLXR-NEE_LPDDR4_V1.0.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -444,7 +444,7 @@
 					)
 				)
 			)
-			(property "Description" "Nanya 16Gb (2GB) LPDDR4, dual die, 2 x 16-bit channels, FBGA-200"
+			(property "Description" "SK hynix 16Gb (2GB) LPDDR4, dual die, 2 x 16-bit channels, FBGA-200"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -455,7 +455,7 @@
 					)
 				)
 			)
-			(symbol "NT6AN512T32AV-J2_1_1"
+			(symbol "H9HCNNNBKUMLXR-NEE_1_1"
 				(rectangle
 					(start -17.78 7.62)
 					(end 17.78 -55.88)
@@ -872,7 +872,7 @@
 					)
 				)
 			)
-			(symbol "NT6AN512T32AV-J2_2_1"
+			(symbol "H9HCNNNBKUMLXR-NEE_2_1"
 				(rectangle
 					(start -17.78 7.62)
 					(end 17.78 -55.88)
@@ -1289,7 +1289,7 @@
 					)
 				)
 			)
-			(symbol "NT6AN512T32AV-J2_3_1"
+			(symbol "H9HCNNNBKUMLXR-NEE_3_1"
 				(rectangle
 					(start -22.86 7.62)
 					(end 22.86 -30.48)
@@ -1742,7 +1742,7 @@
 					)
 				)
 			)
-			(symbol "NT6AN512T32AV-J2_4_1"
+			(symbol "H9HCNNNBKUMLXR-NEE_4_1"
 				(rectangle
 					(start -22.86 7.62)
 					(end 22.86 -66.04)
@@ -2699,7 +2699,7 @@
 					)
 				)
 			)
-			(symbol "NT6AN512T32AV-J2_5_1"
+			(symbol "H9HCNNNBKUMLXR-NEE_5_1"
 				(rectangle
 					(start -22.86 7.62)
 					(end 22.86 -73.66)
@@ -3764,7 +3764,7 @@
 					)
 				)
 			)
-			(symbol "NT6AN512T32AV-J2_6_1"
+			(symbol "H9HCNNNBKUMLXR-NEE_6_1"
 				(rectangle
 					(start -22.86 7.62)
 					(end 22.86 -27.94)
@@ -6695,30 +6695,8 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
-			(at 186.69 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 186.69 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		
+		
 		(property "Voltage" "10V"
 			(at 186.69 132.08 0)
 			(hide yes)
@@ -6731,7 +6709,7 @@
 				(justify left)
 			)
 		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 186.69 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -6757,7 +6735,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C107369"
+			(at 182.88 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A225KP5NSNC"
+			(at 182.88 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 182.88 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 167.64 160.02 0)
@@ -6827,7 +6832,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
+		
+		
+		(property "Voltage" "16V"
 			(at 171.45 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -6839,31 +6846,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_fp_filters" "C_*"
-			(at 171.45 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Voltage" "10V"
-			(at 171.45 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X7R"
 			(at 171.45 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -6889,7 +6872,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C1525"
+			(at 167.64 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 167.64 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 167.64 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 152.4 165.1 0)
@@ -7115,7 +7125,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LPDDR4:NT6AN512T32AV-J2")
+		(lib_id "LPDDR4:H9HCNNNBKUMLXR-NEE")
 		(at 220.98 40.64 0)
 		(unit 5)
 		(body_style 1)
@@ -7135,7 +7145,7 @@
 				)
 			)
 		)
-		(property "Value" "NT6AN512T32AV-J2"
+		(property "Value" "H9HCNNNBKUMLXR-NEE"
 			(at 220.98 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7156,7 +7166,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/../../docs/a523/NT6AN512T32AV_LPDDR4_V1.8.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../../docs/a523/H9HCNNNBKUMLXR-NEE_LPDDR4_V1.0.pdf"
 			(at 220.98 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -7167,7 +7177,7 @@
 				)
 			)
 		)
-		(property "Description" "Nanya 16Gb (2GB) LPDDR4, dual die, 2 x 16-bit channels, FBGA-200"
+		(property "Description" "SK hynix 16Gb (2GB) LPDDR4, dual die, 2 x 16-bit channels, FBGA-200"
 			(at 220.98 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -7786,7 +7796,43 @@
 				)
 			)
 		)
-	)
+	
+		(property "Assembly" "Use A523 parameter set 1 for SK hynix. Validate training before release."
+			(at 220.98 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21912322"
+			(at 220.98 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "H9HCNNNBKUMLXR-NEE"
+			(at 220.98 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SK hynix"
+			(at 220.98 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523Power:VDD18_LPDDR")
 		(at 40.64 36.83 0)
@@ -8004,7 +8050,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
+		
+		
+		(property "Voltage" "16V"
 			(at 156.21 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8016,31 +8064,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_fp_filters" "C_*"
-			(at 156.21 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Voltage" "10V"
-			(at 156.21 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 156.21 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8066,7 +8090,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C962136"
+			(at 152.4 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A106KO8NQNC"
+			(at 152.4 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 152.4 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523Power:VCC_DRAM")
 		(at 109.22 38.1 0)
@@ -8210,30 +8261,8 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
-			(at 171.45 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 171.45 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		
+		
 		(property "Voltage" "10V"
 			(at 171.45 132.08 0)
 			(hide yes)
@@ -8246,7 +8275,7 @@
 				(justify left)
 			)
 		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 171.45 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8272,9 +8301,36 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C107369"
+			(at 167.64 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A225KP5NSNC"
+			(at 167.64 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 167.64 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
-		(lib_id "LPDDR4:NT6AN512T32AV-J2")
+		(lib_id "LPDDR4:H9HCNNNBKUMLXR-NEE")
 		(at 76.2 40.64 0)
 		(unit 4)
 		(body_style 1)
@@ -8294,7 +8350,7 @@
 				)
 			)
 		)
-		(property "Value" "NT6AN512T32AV-J2"
+		(property "Value" "H9HCNNNBKUMLXR-NEE"
 			(at 76.2 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8315,7 +8371,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/../../docs/a523/NT6AN512T32AV_LPDDR4_V1.8.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../../docs/a523/H9HCNNNBKUMLXR-NEE_LPDDR4_V1.0.pdf"
 			(at 76.2 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -8326,7 +8382,7 @@
 				)
 			)
 		)
-		(property "Description" "Nanya 16Gb (2GB) LPDDR4, dual die, 2 x 16-bit channels, FBGA-200"
+		(property "Description" "SK hynix 16Gb (2GB) LPDDR4, dual die, 2 x 16-bit channels, FBGA-200"
 			(at 76.2 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -8945,7 +9001,43 @@
 				)
 			)
 		)
-	)
+	
+		(property "Assembly" "Use A523 parameter set 1 for SK hynix. Validate training before release."
+			(at 76.2 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21912322"
+			(at 76.2 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "H9HCNNNBKUMLXR-NEE"
+			(at 76.2 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SK hynix"
+			(at 76.2 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 152.4 135.89 0)
@@ -9090,30 +9182,8 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
-			(at 217.17 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 217.17 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		
+		
 		(property "Voltage" "10V"
 			(at 217.17 132.08 0)
 			(hide yes)
@@ -9126,7 +9196,7 @@
 				(justify left)
 			)
 		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 217.17 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -9152,7 +9222,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C107369"
+			(at 213.36 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A225KP5NSNC"
+			(at 213.36 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 213.36 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 187.96 115.57 0)
@@ -9297,30 +9394,8 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
-			(at 232.41 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 232.41 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		
+		
 		(property "Voltage" "10V"
 			(at 232.41 132.08 0)
 			(hide yes)
@@ -9333,7 +9408,7 @@
 				(justify left)
 			)
 		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 232.41 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -9359,7 +9434,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C107369"
+			(at 228.6 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A225KP5NSNC"
+			(at 228.6 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 228.6 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 198.12 130.81 0)
@@ -9429,30 +9531,8 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
-			(at 201.93 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 201.93 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		
+		
 		(property "Voltage" "10V"
 			(at 201.93 132.08 0)
 			(hide yes)
@@ -9465,7 +9545,7 @@
 				(justify left)
 			)
 		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 201.93 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -9491,7 +9571,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C107369"
+			(at 198.12 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A225KP5NSNC"
+			(at 198.12 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 198.12 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 152.4 160.02 0)
@@ -9561,30 +9668,8 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
-			(at 156.21 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 156.21 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		
+		
 		(property "Voltage" "10V"
 			(at 156.21 161.29 0)
 			(hide yes)
@@ -9597,7 +9682,7 @@
 				(justify left)
 			)
 		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 156.21 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -9623,7 +9708,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C107369"
+			(at 152.4 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A225KP5NSNC"
+			(at 152.4 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 152.4 160.02 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 243.84 130.81 0)
@@ -9693,30 +9805,8 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
-			(at 247.65 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 247.65 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		
+		
 		(property "Voltage" "10V"
 			(at 247.65 132.08 0)
 			(hide yes)
@@ -9729,7 +9819,7 @@
 				(justify left)
 			)
 		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 247.65 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -9755,7 +9845,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C107369"
+			(at 243.84 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A225KP5NSNC"
+			(at 243.84 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 243.84 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523Power:VCC_DRAM")
 		(at 43.18 60.96 90)
@@ -9831,7 +9948,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LPDDR4:NT6AN512T32AV-J2")
+		(lib_id "LPDDR4:H9HCNNNBKUMLXR-NEE")
 		(at 76.2 137.16 0)
 		(unit 6)
 		(body_style 1)
@@ -9851,7 +9968,7 @@
 				)
 			)
 		)
-		(property "Value" "NT6AN512T32AV-J2"
+		(property "Value" "H9HCNNNBKUMLXR-NEE"
 			(at 76.2 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9872,7 +9989,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/../../docs/a523/NT6AN512T32AV_LPDDR4_V1.8.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../../docs/a523/H9HCNNNBKUMLXR-NEE_LPDDR4_V1.0.pdf"
 			(at 76.2 127 0)
 			(hide yes)
 			(show_name no)
@@ -9883,7 +10000,7 @@
 				)
 			)
 		)
-		(property "Description" "Nanya 16Gb (2GB) LPDDR4, dual die, 2 x 16-bit channels, FBGA-200"
+		(property "Description" "SK hynix 16Gb (2GB) LPDDR4, dual die, 2 x 16-bit channels, FBGA-200"
 			(at 76.2 127 0)
 			(hide yes)
 			(show_name no)
@@ -10502,5 +10619,41 @@
 				)
 			)
 		)
-	)
+	
+		(property "Assembly" "Use A523 parameter set 1 for SK hynix. Validate training before release."
+			(at 76.2 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21912322"
+			(at 76.2 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "H9HCNNNBKUMLXR-NEE"
+			(at 76.2 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SK hynix"
+			(at 76.2 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 )

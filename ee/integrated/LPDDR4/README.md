@@ -1,24 +1,25 @@
-# Nanya 2GB LPDDR4
+# A523 LPDDR4
 
-`LPDDR4:NT6AN512T32AV-J2` represents the 16Gb, two-channel, single-rank-per-channel
-device listed in Allwinner's A523 DRAM Support List V1.3. The working capture
-assumes 2GB; capacity has not been confirmed by the user.
+The fitted U301 is **SK hynix H9HCNNNBKUMLXR-NEE**, 16 Gb (2 GB).
+The [sourcing review](sourcing.md) covers stock, the lower-cost options,
+the proposed 4 GB part and the qualification steps.
 
-The 200-ball map comes from the Nanya V1.8 datasheet, PDF page 8; package dimensions
-are on page 10. See [source provenance](../../../docs/a523/README.md).
-True and complementary clocks/strobes have explicit P/N names. All 200 balls,
-including NC and DNU, appear once across six units: channel A data, channel B data,
-command/clock/reset/ZQ, power, ground, and NC/DNU. The data units face the A523
-so each data signal can be drawn as one continuous wire.
+The original Nanya NT6AN512T32AV-J2 and selected Hynix symbols use the
+same [200-ball map](pinout.csv). Each symbol has six units for channel A
+data, channel B data, command and clock, power, ground and reserved balls.
+P and N distinguish the true and complementary strobes and clocks.
+The [data swizzle](a523-swizzle.json) follows the routed board.
 
-The footprint has a 10 × 15mm body, 0.8mm horizontal and 0.65mm vertical pitch,
-0.30mm circular copper lands and 0.05mm mask expansion. A1 is upper left in top
-view. The land pattern is derived from the package drawing, not a vendor PCB
-land-pattern recommendation; fabrication/assembly review remains necessary.
-No tracks or vias may attach to DNU pads. No 3D model is included.
+U301 uses a 10 × 15 mm footprint with 0.80 × 0.65 mm pitch, 0.30 mm
+lands, 0.05 mm radial mask expansion and A1 at the upper left when
+viewed from the package top. NC and DNU balls must stay free of tracks,
+vias and pours. The [Hynix STEP](../step/SK-hynix-H9HCNNNBKUMLXR-FBGA200.step)
+uses the manufacturer's nominal dimensions and ball grid. The internal
+layers and corner detail are illustrative.
 
-Regenerate with `python3 ee/integrated/LPDDR4/generate.py` from the repository
-root; Python and `pdftotext` are required. `capture/validate.py` checks all saved
-pin assignments, complementary-clock spot checks, KiCad round-trip, footprint
-count/orientation and every captured data connection. DRAM firmware parameters,
-timing, layout and signal integrity still require validation.
+Run `python3 verify_hynix.py` to check the manufacturer drawing against
+the saved pin table. The original `generate.py` describes the Nanya
+capture only. Regenerating it over the active library would discard the
+Hynix symbol. Keep legacy generation separate from the live project.
+See [reference documents](../../../docs/a523/README.md) and
+[the assembly review](../README.md) for outstanding checks.

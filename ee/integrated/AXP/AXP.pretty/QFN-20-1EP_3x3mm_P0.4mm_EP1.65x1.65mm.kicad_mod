@@ -29,8 +29,19 @@
  (pad "19" smd roundrect (at -0.400 -1.385) (size 0.2 0.63) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25))
  (pad "20" smd roundrect (at -0.800 -1.385) (size 0.2 0.63) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25))
  (pad "21" smd rect (at 0 0) (size 1.65 1.65) (layers "F.Cu" "F.Mask"))
- (pad "" smd rect (at -0.460 -0.460) (size 0.72 0.72) (layers "F.Paste"))
- (pad "" smd rect (at -0.460 0.460) (size 0.72 0.72) (layers "F.Paste"))
- (pad "" smd rect (at 0.460 -0.460) (size 0.72 0.72) (layers "F.Paste"))
- (pad "" smd rect (at 0.460 0.460) (size 0.72 0.72) (layers "F.Paste"))
+ (pad "" smd rect (at -0.480 -0.480) (size 0.64 0.64) (layers "F.Paste"))
+ (pad "" smd rect (at -0.480 0.480) (size 0.64 0.64) (layers "F.Paste"))
+ (pad "" smd rect (at 0.480 -0.480) (size 0.64 0.64) (layers "F.Paste"))
+ (pad "" smd rect (at 0.480 0.480) (size 0.64 0.64) (layers "F.Paste"))
+ (model "${KIPRJMOD}/step/AXP323.step"
+  (offset
+   (xyz 0 0 0.02)
+  )
+  (scale
+   (xyz 1 1 1)
+  )
+  (rotate
+   (xyz 0 0 90)
+  )
+ )
 )

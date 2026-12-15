@@ -7441,7 +7441,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C221766"
 			(at 205.74 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7465,7 +7465,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "KSC741JLFS"
+			(at 205.74 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 205.74 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "keyboard:keyboard")
 		(at 88.9 39.37 0)
@@ -7499,7 +7517,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "keyboard:keyboard_arturo182"
+		(property "Footprint" "blackpants:KeebDeck_6x13_ClearTerminals"
 			(at 91.44 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -7532,16 +7550,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
-			(at 88.9 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		
 		(pin "140"
 			(uuid "aef577c6-78dd-488b-94b3-5aa104acdfdb")
 		)
@@ -8044,7 +8053,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C221766"
 			(at 144.78 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8068,7 +8077,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "KSC741JLFS"
+			(at 144.78 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 144.78 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 83.82 147.32 270)
@@ -8078,7 +8105,7 @@
 		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "532dad4a-a0d6-4738-8bbc-d09abcfebcaf")
 		(property "Reference" "SW11"
 			(at 87.884 146.05 90)
@@ -8135,7 +8162,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C221766"
 			(at 83.82 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8159,7 +8186,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "KSC741JLFS"
+			(at 83.82 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 83.82 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 114.3 147.32 270)
@@ -8227,7 +8272,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C221766"
 			(at 114.3 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8251,7 +8296,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "KSC741JLFS"
+			(at 114.3 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 114.3 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 160.02 147.32 270)
@@ -8319,7 +8382,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C221766"
 			(at 160.02 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8343,7 +8406,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "KSC741JLFS"
+			(at 160.02 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 160.02 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 99.06 147.32 270)
@@ -8411,7 +8492,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C221766"
 			(at 99.06 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8435,7 +8516,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "KSC741JLFS"
+			(at 99.06 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 99.06 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 129.54 147.32 270)
@@ -8503,7 +8602,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C221766"
 			(at 129.54 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8527,7 +8626,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "KSC741JLFS"
+			(at 129.54 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 129.54 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 190.5 147.32 270)
@@ -8595,7 +8712,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C221766"
 			(at 190.5 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8619,7 +8736,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "KSC741JLFS"
+			(at 190.5 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 190.5 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 175.26 147.32 270)
@@ -8687,7 +8822,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C221766"
 			(at 175.26 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8711,5 +8846,23 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "KSC741JLFS"
+			(at 175.26 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 175.26 147.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 )

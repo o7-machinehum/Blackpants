@@ -80,7 +80,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/988d3614-be63-4fa1-a3b5-9d1c0e9caf0a"
-					(page "20")
+					(page "15")
 				)
 			)
 		)
@@ -124,18 +124,18 @@
 		)
 		(pin "VCC_DRAM_FB" bidirectional
 			(at 187.96 27.94 180)
-			(uuid "12fd48b3-8b4b-4b60-80c3-a7c6f819eef8")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "12fd48b3-8b4b-4b60-80c3-a7c6f819eef8")
 		)
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/988d3614-be63-4fa1-a3b5-9d1c0e9caf0a"
-					(page "19")
+					(page "14")
 				)
 			)
 		)
@@ -180,7 +180,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/988d3614-be63-4fa1-a3b5-9d1c0e9caf0a"
-					(page "18")
+					(page "13")
 				)
 			)
 		)

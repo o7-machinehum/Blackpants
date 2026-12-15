@@ -10523,7 +10523,9 @@
 			(symbol "VCC_1V8_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
+						(xy -1.27 1.27)
+						(xy 0 2.54)
+						(xy 1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -10535,7 +10537,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 2.54)
+						(xy 0 0)
+						(xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -10637,7 +10640,9 @@
 			(symbol "VCC_AVCC_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
+						(xy -1.27 1.27)
+						(xy 0 2.54)
+						(xy 1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -10649,7 +10654,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 2.54)
+						(xy 0 0)
+						(xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -10751,7 +10757,9 @@
 			(symbol "VCC_RTC_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
+						(xy -1.27 1.27)
+						(xy 0 2.54)
+						(xy 1.27 1.27)
 					)
 					(stroke
 						(width 0)
@@ -10763,7 +10771,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 2.54)
+						(xy 0 0)
+						(xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -10890,7 +10899,8 @@
 			(symbol "C_Small_0_1"
 				(polyline
 					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
+						(xy -1.524 0.508)
+						(xy 1.524 0.508)
 					)
 					(stroke
 						(width 0.3048)
@@ -10902,7 +10912,8 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
+						(xy -1.524 -0.508)
+						(xy 1.524 -0.508)
 					)
 					(stroke
 						(width 0.3048)
@@ -11065,7 +11076,10 @@
 			(symbol "Crystal_GND24_0_1"
 				(polyline
 					(pts
-						(xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
+						(xy -2.54 2.286)
+						(xy -2.54 3.556)
+						(xy 2.54 3.556)
+						(xy 2.54 2.286)
 					)
 					(stroke
 						(width 0)
@@ -11077,7 +11091,8 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 0) (xy -2.032 0)
+						(xy -2.54 0)
+						(xy -2.032 0)
 					)
 					(stroke
 						(width 0)
@@ -11089,7 +11104,10 @@
 				)
 				(polyline
 					(pts
-						(xy -2.54 -2.286) (xy -2.54 -3.556) (xy 2.54 -3.556) (xy 2.54 -2.286)
+						(xy -2.54 -2.286)
+						(xy -2.54 -3.556)
+						(xy 2.54 -3.556)
+						(xy 2.54 -2.286)
 					)
 					(stroke
 						(width 0)
@@ -11101,7 +11119,8 @@
 				)
 				(polyline
 					(pts
-						(xy -2.032 -1.27) (xy -2.032 1.27)
+						(xy -2.032 -1.27)
+						(xy -2.032 1.27)
 					)
 					(stroke
 						(width 0.508)
@@ -11124,7 +11143,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -3.81) (xy 0 -3.556)
+						(xy 0 -3.81)
+						(xy 0 -3.556)
 					)
 					(stroke
 						(width 0)
@@ -11136,7 +11156,8 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 0) (xy 2.54 0)
+						(xy 2.032 0)
+						(xy 2.54 0)
 					)
 					(stroke
 						(width 0)
@@ -11148,7 +11169,8 @@
 				)
 				(polyline
 					(pts
-						(xy 2.032 -1.27) (xy 2.032 1.27)
+						(xy 2.032 -1.27)
+						(xy 2.032 1.27)
 					)
 					(stroke
 						(width 0.508)
@@ -11459,7 +11481,12 @@
 			(symbol "GND_0_1"
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -11492,28 +11519,6 @@
 			)
 			(embedded_fonts no)
 		)
-	)
-	(text "TEST / JTAG-SEL / PLLTEST / REFCLK-OUT: unconnected.\nWREQIN grounded; no Allwinner Wi-Fi clock fanout.\nC258/C259: 1nF NMI / reset filters.\nTune crystal capacitors for CL and PCB stray capacitance."
-		(exclude_from_sim no)
-		(at 20.32 177.8 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left top)
-		)
-		(uuid "15f108ae-4a18-5fd0-a8fa-2808fa90e805")
-	)
-	(text "System clocks / reset / FEL"
-		(exclude_from_sim no)
-		(at 20.32 15.24 0)
-		(effects
-			(font
-				(size 2.032 2.032)
-			)
-			(justify left top)
-		)
-		(uuid "ae5d9a5f-7cb0-5447-8707-91f4bd089787")
 	)
 	(junction
 		(at 195.58 52.07)
@@ -11561,9 +11566,14 @@
 		(at 45.72 40.64)
 		(uuid "d6ed8690-8c73-5dd9-a046-85e8d9a4a7a4")
 	)
+	(no_connect
+		(at 106.68 35.56)
+		(uuid "091ca311-9187-49cd-b7e3-c23f03578b5c")
+	)
 	(wire
 		(pts
-			(xy 106.68 48.26) (xy 111.76 48.26)
+			(xy 106.68 48.26)
+			(xy 111.76 48.26)
 		)
 		(stroke
 			(width 0)
@@ -11573,7 +11583,8 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 53.34) (xy 111.76 53.34)
+			(xy 106.68 53.34)
+			(xy 111.76 53.34)
 		)
 		(stroke
 			(width 0)
@@ -11583,7 +11594,8 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 121.92) (xy 88.9 123.19)
+			(xy 88.9 121.92)
+			(xy 88.9 123.19)
 		)
 		(stroke
 			(width 0)
@@ -11593,7 +11605,8 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 116.84) (xy 30.48 114.3)
+			(xy 30.48 116.84)
+			(xy 30.48 114.3)
 		)
 		(stroke
 			(width 0)
@@ -11603,7 +11616,8 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 45.72) (xy 172.72 63.5)
+			(xy 172.72 45.72)
+			(xy 172.72 63.5)
 		)
 		(stroke
 			(width 0)
@@ -11613,7 +11627,8 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 45.72) (xy 111.76 45.72)
+			(xy 106.68 45.72)
+			(xy 111.76 45.72)
 		)
 		(stroke
 			(width 0)
@@ -11623,7 +11638,8 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 96.52) (xy 88.9 93.98)
+			(xy 88.9 96.52)
+			(xy 88.9 93.98)
 		)
 		(stroke
 			(width 0)
@@ -11633,7 +11649,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 52.07) (xy 200.66 64.77)
+			(xy 200.66 52.07)
+			(xy 200.66 64.77)
 		)
 		(stroke
 			(width 0)
@@ -11643,7 +11660,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 35.56) (xy 40.64 35.56)
+			(xy 45.72 35.56)
+			(xy 40.64 35.56)
 		)
 		(stroke
 			(width 0)
@@ -11653,7 +11671,8 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 68.58) (xy 220.98 71.12)
+			(xy 220.98 68.58)
+			(xy 220.98 71.12)
 		)
 		(stroke
 			(width 0)
@@ -11663,7 +11682,8 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 55.88) (xy 111.76 55.88)
+			(xy 106.68 55.88)
+			(xy 111.76 55.88)
 		)
 		(stroke
 			(width 0)
@@ -11673,7 +11693,8 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 60.96) (xy 111.76 60.96)
+			(xy 106.68 60.96)
+			(xy 111.76 60.96)
 		)
 		(stroke
 			(width 0)
@@ -11683,7 +11704,8 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 96.52) (xy 30.48 93.98)
+			(xy 30.48 96.52)
+			(xy 30.48 93.98)
 		)
 		(stroke
 			(width 0)
@@ -11693,17 +11715,8 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 162.56) (xy 30.48 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3cdddcfa-6097-5dfb-a320-02f989147f72")
-	)
-	(wire
-		(pts
-			(xy 45.72 45.72) (xy 40.64 45.72)
+			(xy 45.72 45.72)
+			(xy 40.64 45.72)
 		)
 		(stroke
 			(width 0)
@@ -11713,7 +11726,8 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 45.72) (xy 167.64 45.72)
+			(xy 191.77 45.72)
+			(xy 167.64 45.72)
 		)
 		(stroke
 			(width 0)
@@ -11723,7 +11737,8 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 52.07) (xy 195.58 50.8)
+			(xy 195.58 52.07)
+			(xy 195.58 50.8)
 		)
 		(stroke
 			(width 0)
@@ -11733,7 +11748,8 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 101.6) (xy 30.48 102.87)
+			(xy 30.48 101.6)
+			(xy 30.48 102.87)
 		)
 		(stroke
 			(width 0)
@@ -11743,7 +11759,8 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 116.84) (xy 88.9 114.3)
+			(xy 88.9 116.84)
+			(xy 88.9 114.3)
 		)
 		(stroke
 			(width 0)
@@ -11753,7 +11770,8 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 45.72) (xy 233.68 45.72)
+			(xy 220.98 45.72)
+			(xy 233.68 45.72)
 		)
 		(stroke
 			(width 0)
@@ -11763,7 +11781,8 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 52.07) (xy 190.5 52.07)
+			(xy 195.58 52.07)
+			(xy 190.5 52.07)
 		)
 		(stroke
 			(width 0)
@@ -11773,7 +11792,8 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 68.58) (xy 172.72 71.12)
+			(xy 172.72 68.58)
+			(xy 172.72 71.12)
 		)
 		(stroke
 			(width 0)
@@ -11783,7 +11803,8 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 45.72) (xy 220.98 63.5)
+			(xy 220.98 45.72)
+			(xy 220.98 63.5)
 		)
 		(stroke
 			(width 0)
@@ -11793,7 +11814,8 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 137.16) (xy 30.48 134.62)
+			(xy 30.48 137.16)
+			(xy 30.48 134.62)
 		)
 		(stroke
 			(width 0)
@@ -11803,7 +11825,8 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 52.07) (xy 190.5 64.77)
+			(xy 190.5 52.07)
+			(xy 190.5 64.77)
 		)
 		(stroke
 			(width 0)
@@ -11813,7 +11836,8 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 121.92) (xy 30.48 123.19)
+			(xy 30.48 121.92)
+			(xy 30.48 123.19)
 		)
 		(stroke
 			(width 0)
@@ -11823,7 +11847,8 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 142.24) (xy 30.48 143.51)
+			(xy 30.48 142.24)
+			(xy 30.48 143.51)
 		)
 		(stroke
 			(width 0)
@@ -11833,7 +11858,8 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 137.16) (xy 88.9 134.62)
+			(xy 88.9 137.16)
+			(xy 88.9 134.62)
 		)
 		(stroke
 			(width 0)
@@ -11843,7 +11869,8 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 142.24) (xy 88.9 143.51)
+			(xy 88.9 142.24)
+			(xy 88.9 143.51)
 		)
 		(stroke
 			(width 0)
@@ -11853,17 +11880,8 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 157.48) (xy 30.48 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aeda62ad-0c25-573f-adc8-34888064db79")
-	)
-	(wire
-		(pts
-			(xy 199.39 45.72) (xy 220.98 45.72)
+			(xy 199.39 45.72)
+			(xy 220.98 45.72)
 		)
 		(stroke
 			(width 0)
@@ -11873,7 +11891,8 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 63.5) (xy 111.76 63.5)
+			(xy 106.68 63.5)
+			(xy 111.76 63.5)
 		)
 		(stroke
 			(width 0)
@@ -11883,7 +11902,8 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 101.6) (xy 88.9 102.87)
+			(xy 88.9 101.6)
+			(xy 88.9 102.87)
 		)
 		(stroke
 			(width 0)
@@ -11893,7 +11913,8 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 52.07) (xy 200.66 52.07)
+			(xy 195.58 52.07)
+			(xy 200.66 52.07)
 		)
 		(stroke
 			(width 0)
@@ -11903,7 +11924,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 50.8) (xy 40.64 50.8)
+			(xy 45.72 50.8)
+			(xy 40.64 50.8)
 		)
 		(stroke
 			(width 0)
@@ -11913,7 +11935,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 43.18) (xy 40.64 43.18)
+			(xy 45.72 43.18)
+			(xy 40.64 43.18)
 		)
 		(stroke
 			(width 0)
@@ -11923,13 +11946,34 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 45.72) (xy 243.84 45.72)
+			(xy 238.76 45.72)
+			(xy 243.84 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "fed8d792-3687-5256-8e09-f0db691b2efd")
+	)
+	(text "TEST / JTAG-SEL / PLLTEST / REFCLK-OUT: unconnected.\nWREQIN grounded; no Allwinner Wi-Fi clock fanout.\nC258/C259: 1nF NMI / reset filters.\nTune crystal capacitors for CL and PCB stray capacitance."
+		(at 20.32 177.8 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left top)
+		)
+		(uuid "15f108ae-4a18-5fd0-a8fa-2808fa90e805")
+	)
+	(text "System clocks / reset / FEL"
+		(at 20.32 15.24 0)
+		(effects
+			(font
+				(size 2.032 2.032)
+			)
+			(justify left top)
+		)
+		(uuid "ae5d9a5f-7cb0-5447-8707-91f4bd089787")
 	)
 	(label "DXIN"
 		(at 167.64 45.72 180)
@@ -11991,16 +12035,6 @@
 		)
 		(uuid "afea0871-e459-5097-a215-b6b525ef1635")
 	)
-	(label "FEL_N"
-		(at 30.48 154.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cd53e92c-0e10-5876-957e-226379994b95")
-	)
 	(hierarchical_label "AP_RESET_N"
 		(shape bidirectional)
 		(at 40.64 45.72 180)
@@ -12038,11 +12072,9 @@
 		(lib_id "power:GND")
 		(at 88.9 143.51 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "029e028c-81fa-5835-bc5b-4178d5c4d354")
 		(property "Reference" "#PWR040873300"
@@ -12097,6 +12129,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "c96f7fa6-ea38-4a10-afd9-05165c90e41e")
 		)
@@ -12113,11 +12147,9 @@
 		(lib_id "power:GND")
 		(at 30.48 143.51 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "02a1e04d-c1e0-5989-b90e-7f8ea55541b2")
 		(property "Reference" "#PWR0713414578"
@@ -12172,6 +12204,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "62e20b78-c39c-4318-9f72-44d16c167d34")
 		)
@@ -12188,11 +12222,9 @@
 		(lib_id "Device:Crystal_GND24")
 		(at 195.58 45.72 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "0cb3027a-dc48-5821-aa2d-a2175429dc36")
 		(property "Reference" "Y201"
@@ -12205,7 +12237,7 @@
 				)
 			)
 		)
-		(property "Value" "24MHz / CL20pF / 20ppm"
+		(property "Value" "24MHz / CL12pF"
 			(at 195.58 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12248,39 +12280,11 @@
 				)
 			)
 		)
-		(property "private" "KLC_S4.1"
-			(at 195.58 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "ki_keywords" "quartz ceramic resonator oscillator"
-			(at 195.58 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Crystal*"
-			(at 195.58 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
+		
+		
+		
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "039a4156-6528-46f3-b98a-581e28e7f237")
 		)
@@ -12301,16 +12305,41 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C70590"
+			(at 195.58 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "X322524MOB4SI"
+			(at 195.58 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YXC"
+			(at 195.58 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 220.98 66.04 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ccaefa4-027f-5a28-98f4-e9b783957089")
 		(property "Reference" "C251"
@@ -12371,31 +12400,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
-			(at 224.79 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 224.79 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Voltage" "10V"
+		
+		
+		(property "Voltage" "50V"
 			(at 224.79 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -12419,6 +12426,8 @@
 				(justify left)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "0d3be2cd-4ed1-4327-8a32-4585adc125e6")
 		)
@@ -12433,16 +12442,41 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C1549"
+			(at 220.98 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402CG180J500NT"
+			(at 220.98 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Fenghua"
+			(at 220.98 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 30.48 123.19 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "1079a21d-1fd5-5ae0-bc5d-d63236e44f9e")
 		(property "Reference" "#PWR0615646110"
@@ -12497,6 +12531,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "9249aeba-a1ed-4f2f-a640-59c221e809d7")
 		)
@@ -12513,11 +12549,9 @@
 		(lib_id "Device:C_Small")
 		(at 88.9 119.38 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "131ee029-5ec3-514b-98f0-fbd981ee08c4")
 		(property "Reference" "C257"
@@ -12578,7 +12612,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
+		
+		
+		(property "Voltage" "25V"
 			(at 92.71 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -12590,7 +12626,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_fp_filters" "C_*"
+		(property "Dielectric" "X5R"
 			(at 92.71 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -12602,30 +12638,8 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "10V"
-			(at 92.71 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R/X7R"
-			(at 92.71 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "e8fadf9c-9aaa-4cd9-9f8a-c38375717b97")
 		)
@@ -12640,16 +12654,41 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C76939"
+			(at 88.9 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 88.9 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 88.9 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523Power:VCC_AVCC")
 		(at 30.48 114.3 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "17cc5170-ed9f-5fbb-ab5f-c859e87f38de")
 		(property "Reference" "#PWR0169760990"
@@ -12703,6 +12742,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "9d5a0b9a-c0c6-4126-aaeb-6ea330d6e029")
 		)
@@ -12716,89 +12757,12 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 30.48 163.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1f2e453b-14b5-5f33-be06-0b559d31899c")
-		(property "Reference" "#PWR0270450588"
-			(at 30.48 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 30.48 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 30.48 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 30.48 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "62cd9c54-361c-44c1-b92e-24945bd77300")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/8b260498-25cc-4393-afd4-89d717b6a915"
-					(reference "#PWR0270450588")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "A523Power:VCC_1V8")
 		(at 30.48 93.98 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "20bd94e7-71d0-534f-8960-ee0ee6ea31c2")
 		(property "Reference" "#PWR0614351810"
@@ -12852,6 +12816,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "9c53d257-b734-4059-bd23-6202f16e2158")
 		)
@@ -12868,11 +12834,9 @@
 		(lib_id "A523Power:VCC_1V8")
 		(at 40.64 50.8 90)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "28943f7a-b22d-54a7-813d-30b3d571e2d5")
 		(property "Reference" "#PWR0107537109"
@@ -12926,6 +12890,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "f96a569d-c86c-42f5-bed1-6abed887951c")
 		)
@@ -12942,11 +12908,9 @@
 		(lib_id "A523Power:VCC_AVCC")
 		(at 111.76 48.26 270)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "2b8dd34c-8a19-58a6-ab50-ef6f084ee99a")
 		(property "Reference" "#PWR0570566042"
@@ -13000,6 +12964,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "8e49e225-fcb9-42d9-8937-26beba57dc26")
 		)
@@ -13016,11 +12982,9 @@
 		(lib_id "A523Power:VCC_AVCC")
 		(at 88.9 114.3 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "301f7139-9f56-5c75-84f2-32a1f7560670")
 		(property "Reference" "#PWR0296169584"
@@ -13074,6 +13038,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "d77dc2b1-7db6-4154-a5c3-183287b60142")
 		)
@@ -13090,11 +13056,9 @@
 		(lib_id "A523Power:VCC_RTC")
 		(at 111.76 45.72 270)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "3903dbab-b11b-5243-a13c-ecc78fef62dd")
 		(property "Reference" "#PWR031755485"
@@ -13148,6 +13112,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "6f1c48e7-fa8d-4ace-b9f7-e874a4c2a7f3")
 		)
@@ -13164,11 +13130,9 @@
 		(lib_id "power:GND")
 		(at 30.48 102.87 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d71c7f7-e37b-5645-97d3-6256c999ff68")
 		(property "Reference" "#PWR0828227944"
@@ -13223,6 +13187,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "29ba9277-f022-472a-b301-f175e008ba32")
 		)
@@ -13239,11 +13205,9 @@
 		(lib_id "power:GND")
 		(at 88.9 102.87 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "4033c403-68c3-54bf-aa59-642056f567e1")
 		(property "Reference" "#PWR0219083233"
@@ -13298,6 +13262,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "b55b1601-3046-43f9-8042-fb825d9fd91e")
 		)
@@ -13314,11 +13280,9 @@
 		(lib_id "Device:R_Small")
 		(at 236.22 45.72 90)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "4794725e-cce9-5388-b978-caaebe44057d")
 		(property "Reference" "R201"
@@ -13374,28 +13338,10 @@
 				)
 			)
 		)
-		(property "ki_keywords" "R resistor"
-			(at 236.22 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "ki_fp_filters" "R_*"
-			(at 236.22 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
+		
+		
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "85b5b6bd-d4f4-40f0-840e-13f49301ee8b")
 		)
@@ -13410,16 +13356,41 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C17168"
+			(at 236.22 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF0000TCE"
+			(at 236.22 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 236.22 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 172.72 66.04 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "4d1b35f3-dc52-5ca1-8c18-d0060fc21b1b")
 		(property "Reference" "C250"
@@ -13480,31 +13451,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
-			(at 176.53 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 176.53 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Voltage" "10V"
+		
+		
+		(property "Voltage" "50V"
 			(at 176.53 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -13528,6 +13477,8 @@
 				(justify left)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "665dc7c9-7f9e-4f27-be7d-5ef14924a0b5")
 		)
@@ -13542,16 +13493,41 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C1549"
+			(at 172.72 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402CG180J500NT"
+			(at 172.72 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Fenghua"
+			(at 172.72 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 30.48 119.38 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "53e74447-98b9-5d46-a8fa-db4963c09326")
 		(property "Reference" "C256"
@@ -13612,30 +13588,8 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
-			(at 34.29 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 34.29 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		
+		
 		(property "Voltage" "10V"
 			(at 34.29 120.65 0)
 			(hide yes)
@@ -13648,7 +13602,7 @@
 				(justify left)
 			)
 		)
-		(property "Dielectric" "X5R/X7R"
+		(property "Dielectric" "X5R"
 			(at 34.29 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -13660,6 +13614,8 @@
 				(justify left)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "d2fe2fcb-d8dc-492d-97ee-1229250fe220")
 		)
@@ -13674,16 +13630,41 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C107369"
+			(at 30.48 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A225KP5NSNC"
+			(at 30.48 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 30.48 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 88.9 99.06 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "573191ab-cd59-5c04-81a2-af73a6d3eb67")
 		(property "Reference" "C255"
@@ -13744,7 +13725,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
+		
+		
+		(property "Voltage" "25V"
 			(at 92.71 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -13756,7 +13739,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_fp_filters" "C_*"
+		(property "Dielectric" "X5R"
 			(at 92.71 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -13768,30 +13751,8 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "10V"
-			(at 92.71 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R/X7R"
-			(at 92.71 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "49006ae3-8d80-4321-89c2-39ed7a23d368")
 		)
@@ -13806,16 +13767,41 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C76939"
+			(at 88.9 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 88.9 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 88.9 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 30.48 99.06 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "619df4fc-64ce-54a7-baf7-9658c5a38042")
 		(property "Reference" "C254"
@@ -13876,7 +13862,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
+		
+		
+		(property "Voltage" "25V"
 			(at 34.29 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -13888,7 +13876,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_fp_filters" "C_*"
+		(property "Dielectric" "X5R"
 			(at 34.29 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -13900,30 +13888,8 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "10V"
-			(at 34.29 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R/X7R"
-			(at 34.29 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "093a59da-5b20-4988-a17f-bed8568b4078")
 		)
@@ -13938,16 +13904,41 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C76939"
+			(at 30.48 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM033R61E104KE14D"
+			(at 30.48 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 30.48 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 172.72 71.12 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "63fbfc2b-3175-5b12-9718-9cca08e4da71")
 		(property "Reference" "#PWR0258284145"
@@ -14002,6 +13993,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "e3201936-9574-4092-b587-8ca6b0dd3462")
 		)
@@ -14015,146 +14008,12 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 30.48 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "983ab253-1b0e-5b19-a31b-f2e79e98f82b")
-		(property "Reference" "C260"
-			(at 34.29 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1nF"
-			(at 34.29 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 34.29 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 34.29 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 34.29 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_keywords" "capacitor cap"
-			(at 34.29 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_fp_filters" "C_*"
-			(at 34.29 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Voltage" "10V"
-			(at 34.29 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R/X7R"
-			(at 34.29 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "dd3d95ee-400f-4061-943f-1eb051d443c3")
-		)
-		(pin "2"
-			(uuid "b1c53caa-fc90-4d72-b3e2-06d44573724b")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/8b260498-25cc-4393-afd4-89d717b6a915"
-					(reference "C260")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 111.76 60.96 90)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "a31cd958-f5ba-5d9b-9151-ffa3e19c99b0")
 		(property "Reference" "#PWR0306107824"
@@ -14209,6 +14068,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "a64e604e-a22e-4743-a561-54bfccb2fe4c")
 		)
@@ -14225,11 +14086,9 @@
 		(lib_id "A523Power:VCC_AVCC")
 		(at 111.76 63.5 270)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "a564cc7e-15bc-549e-baae-85666534e78c")
 		(property "Reference" "#PWR0184597900"
@@ -14283,6 +14142,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "c0ceee4d-6497-4d16-930a-e685d68c6492")
 		)
@@ -14299,11 +14160,9 @@
 		(lib_id "power:GND")
 		(at 220.98 71.12 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "bd22f668-4ade-50e2-bccf-5fdf80634726")
 		(property "Reference" "#PWR0806026534"
@@ -14358,6 +14217,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "07141998-5c28-4c3e-8c04-e5d97d0e4cc8")
 		)
@@ -14374,11 +14235,9 @@
 		(lib_id "A523:A523")
 		(at 76.2 38.1 0)
 		(unit 3)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1d5b0d4-ca0c-5634-a72a-b677714779be")
 		(property "Reference" "U201"
@@ -14434,28 +14293,10 @@
 				)
 			)
 		)
-		(property "ki_keywords" "Allwinner A523 sun55iw3 sun55i application processor"
-			(at 76.2 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Allwinner_A523_FCCSP-522_15x15mm_P0.5mm"
-			(at 76.2 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
+		
+		
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "E12"
 			(uuid "af5fff6b-ea94-4322-bb63-2385f871544b")
 		)
@@ -16030,16 +15871,32 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "A523"
+			(at 76.2 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Allwinner"
+			(at 76.2 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 30.48 139.7 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "c700bfc0-e107-57c5-b5fd-217464d5a12d")
 		(property "Reference" "C258"
@@ -16100,7 +15957,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
+		
+		
+		(property "Voltage" "50V"
 			(at 34.29 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -16112,7 +15971,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_fp_filters" "C_*"
+		(property "Dielectric" "X7R"
 			(at 34.29 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -16124,30 +15983,8 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "10V"
-			(at 34.29 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R/X7R"
-			(at 34.29 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "7e4ee331-3ef1-4203-8fce-ee1eb64f84d7")
 		)
@@ -16162,16 +15999,41 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C1523"
+			(at 30.48 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402B102K500NT"
+			(at 30.48 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Fenghua"
+			(at 30.48 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 88.9 139.7 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "dcc106d7-7de7-5634-84fa-369a6e5699a4")
 		(property "Reference" "C259"
@@ -16232,7 +16094,9 @@
 				(justify left)
 			)
 		)
-		(property "ki_keywords" "capacitor cap"
+		
+		
+		(property "Voltage" "50V"
 			(at 92.71 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -16244,7 +16108,7 @@
 				(justify left)
 			)
 		)
-		(property "ki_fp_filters" "C_*"
+		(property "Dielectric" "X7R"
 			(at 92.71 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -16256,30 +16120,8 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "10V"
-			(at 92.71 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Dielectric" "X5R/X7R"
-			(at 92.71 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "deb66dad-f170-4af7-accc-2400a56b85c8")
 		)
@@ -16294,16 +16136,41 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C1523"
+			(at 88.9 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402B102K500NT"
+			(at 88.9 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Fenghua"
+			(at 88.9 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 200.66 64.77 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "dd2eaeae-7a10-590f-9197-5520612caf96")
 		(property "Reference" "#PWR0297774486"
@@ -16358,6 +16225,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "0240636c-4448-4ae0-9859-ea958ab8d039")
 		)
@@ -16374,11 +16243,9 @@
 		(lib_id "A523Power:VCC_RTC")
 		(at 88.9 93.98 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "ddd975eb-b710-58ff-b593-ae14dee41a7b")
 		(property "Reference" "#PWR0873897083"
@@ -16432,6 +16299,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "6920bcb1-bf0e-4526-af3e-e7c293bd8db6")
 		)
@@ -16448,11 +16317,9 @@
 		(lib_id "power:GND")
 		(at 190.5 64.77 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "e06172c1-cfcc-5f01-828e-81d4d9519cfd")
 		(property "Reference" "#PWR0837745405"
@@ -16507,6 +16374,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "9df31d74-99ad-4574-b893-a3b970799c33")
 		)
@@ -16523,11 +16392,9 @@
 		(lib_id "power:GND")
 		(at 88.9 123.19 0)
 		(unit 1)
-		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
 		(dnp no)
 		(uuid "f57a3b59-95d8-5d5a-885a-eb9003f87deb")
 		(property "Reference" "#PWR0516751339"
@@ -16582,6 +16449,8 @@
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
 		(pin "1"
 			(uuid "b8fedd99-f21e-4e4a-9b5a-99268d643616")
 		)

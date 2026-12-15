@@ -151,12 +151,31 @@ def footprint(name, n, body, ep):
         sx, sy = (0.63, 0.2) if side % 2 == 0 else (0.2, 0.63)
         lines.append(f' (pad "{pin}" smd roundrect (at {x:.3f} {y:.3f}) (size {sx} {sy}) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25))')
     lines.append(f' (pad "{n+1}" smd rect (at 0 0) (size {ep} {ep}) (layers "F.Cu" "F.Mask"))')
-    # 75-76% EP stencil coverage, with 0.2mm webs; thermal vias belong to PCB layout.
-    count, aperture, spacing = (3, 1.33, 1.53) if n == 52 else (2, 0.72, 0.92)
-    for i in range(count):
-        for j in range(count):
-            x, y = (i-(count-1)/2)*spacing, (j-(count-1)/2)*spacing
-            lines.append(f' (pad "" smd rect (at {x:.3f} {y:.3f}) (size {aperture} {aperture}) (layers "F.Paste"))')
+    # Leave paste-free lanes for the GND drills on the integrated board.
+    if name == "AXP717C":
+        windows = [(-1.685, 1.09), (-0.5, 0.72), (0.5, 0.72), (1.685, 1.09)]
+        model, z, rotation = "AXP717C-QFN52", 0, 0
+    elif name == "AXP323":
+        windows = [(-0.48, 0.64), (0.48, 0.64)]
+        model, z, rotation = "AXP323", 0.02, 90
+    else:
+        raise ValueError(f"Missing thermal land pattern for {name}")
+    for x, w in windows:
+        for y, h in windows:
+            lines.append(f' (pad "" smd rect (at {x:.3f} {y:.3f}) (size {w} {h}) (layers "F.Paste"))')
+    lines.extend([
+        f' (model "${{KIPRJMOD}}/step/{model}.step"',
+        '  (offset',
+        f'   (xyz 0 0 {z})',
+        '  )',
+        '  (scale',
+        '   (xyz 1 1 1)',
+        '  )',
+        '  (rotate',
+        f'   (xyz 0 0 {rotation})',
+        '  )',
+        ' )',
+    ])
     lines.append(')')
     (HERE / "AXP.pretty" / (fp + ".kicad_mod")).write_text("\n".join(lines) + "\n")
 

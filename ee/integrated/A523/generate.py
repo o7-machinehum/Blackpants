@@ -245,6 +245,19 @@ def main():
     for p in sorted(pins, key=lambda p: (position(p["ball"])[1], position(p["ball"])[0])):
         x, y = position(p["ball"])
         fp.append(f'  (pad {q(p["ball"])} smd circle (at {x:g} {y:g}) (size 0.27 0.27) (layers "F.Cu" "F.Paste" "F.Mask"))')
+    fp.extend([
+        '  (model "${KIPRJMOD}/step/Allwinner-A523-FCCSP522.step"',
+        '    (offset',
+        '      (xyz 0 0 0)',
+        '    )',
+        '    (scale',
+        '      (xyz 1 1 1)',
+        '    )',
+        '    (rotate',
+        '      (xyz 0 0 0)',
+        '    )',
+        '  )',
+    ])
     fp.append(')')
     (HERE / "A523.pretty").mkdir(exist_ok=True)
     (HERE / "A523.pretty" / (FP + ".kicad_mod")).write_text("\n".join(fp) + "\n")

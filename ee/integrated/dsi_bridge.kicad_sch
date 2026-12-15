@@ -1543,26 +1543,8 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "40mA @ 13v"
-		(exclude_from_sim no)
-		(at 52.324 56.134 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "abe936be-50c1-4ce9-9e4c-83ad232fecca")
-	)
-	(text "Keeb backlight DC-DC"
-		(exclude_from_sim no)
-		(at 57.404 53.848 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "be0ad466-13c9-4eef-95d1-9e98aa9f2ab5")
-	)
+	
+	
 	(text "1%"
 		(exclude_from_sim no)
 		(at 101.854 87.63 0)
@@ -2046,7 +2028,17 @@
 		)
 		(uuid "f43718e4-f6f6-40c6-89e7-280ea679a989")
 	)
-	(symbol
+	
+  (text "Keyboard backlight"
+    (at 29.21 25.4 0)
+    (effects (font (size 1.7 1.7)) (justify left bottom))
+    (uuid "617a7b25-dd73-4ed1-b573-b7f3c3ad06ba")
+  )
+  (text "R23 sets 20 mA total at full duty. Verify current sharing between the two strings.\nUse the same LED lot for both strings and check brightness at minimum duty."
+    (at 29.21 31.75 0)
+    (effects (font (size 1.08 1.08)) (justify left bottom))
+    (uuid "2ace0797-0161-4dd1-b996-2e64cd98386c")
+  )(symbol
 		(lib_id "Device:LED")
 		(at 102.87 63.5 90)
 		(unit 1)
@@ -2110,17 +2102,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
-			(at 102.87 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		
 		(property "MPN" "LTW-010DCG"
 			(at 102.87 63.5 90)
 			(hide yes)
@@ -2146,7 +2128,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Manufacturer" "Lite-On"
+			(at 102.87 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 87.63 73.66 0)
@@ -2365,7 +2356,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C264086"
 			(at 59.69 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2413,7 +2404,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 59.69 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 97.79 88.9 0)
@@ -2556,17 +2556,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
-			(at 57.15 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		
 		(property "MPN" "IFSC1515AHER6R8M01"
 			(at 57.15 63.5 90)
 			(hide yes)
@@ -2592,7 +2582,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Manufacturer" "Vishay"
+			(at 57.15 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:LED")
 		(at 92.71 63.5 90)
@@ -2657,17 +2656,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
-			(at 92.71 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		
 		(property "MPN" "LTW-010DCG"
 			(at 92.71 63.5 90)
 			(hide yes)
@@ -2693,7 +2682,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Manufacturer" "Lite-On"
+			(at 92.71 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:LED")
 		(at 92.71 52.07 90)
@@ -2758,17 +2756,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
-			(at 92.71 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		
 		(property "MPN" "LTW-010DCG"
 			(at 92.71 52.07 90)
 			(hide yes)
@@ -2794,7 +2782,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Manufacturer" "Lite-On"
+			(at 92.71 52.07 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:LED")
 		(at 92.71 40.64 90)
@@ -2859,17 +2856,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
-			(at 92.71 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		
 		(property "MPN" "LTW-010DCG"
 			(at 92.71 40.64 90)
 			(hide yes)
@@ -2895,7 +2882,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Manufacturer" "Lite-On"
+			(at 92.71 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 31.75 68.58 0)
@@ -2962,7 +2958,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C962136"
 			(at 31.75 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -2973,7 +2969,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A106MA8NRNC"
+		(property "MPN" "CL10A106KO8NQNC"
 			(at 31.75 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -2998,7 +2994,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "Dielectric" "X5R"
+			(at 31.75 68.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 31.75 68.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 31.75 68.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 44.45 80.01 0)
@@ -3065,7 +3088,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C25741"
 			(at 44.45 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -3076,7 +3099,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-13100KL"
+		(property "MPN" "0402WGF1003TCE"
 			(at 44.45 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -3101,7 +3124,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 44.45 80.01 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 44.45 80.01 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+24V")
 		(at 81.28 59.69 0)
@@ -3320,17 +3361,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
-			(at 92.71 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		
 		(property "MPN" "LTW-010DCG"
 			(at 92.71 73.66 90)
 			(hide yes)
@@ -3356,7 +3387,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Manufacturer" "Lite-On"
+			(at 92.71 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 87.63 68.58 0)
@@ -3390,7 +3430,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 88.5952 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3423,7 +3463,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C15849"
 			(at 87.63 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3434,7 +3474,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B105KQ5NQNC"
+		(property "MPN" "CL10A105KB8NNNC"
 			(at 87.63 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3459,7 +3499,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "Dielectric" "X5R"
+			(at 87.63 68.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 87.63 68.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 87.63 68.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 72.39 63.5 180)
@@ -3525,7 +3592,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C191023"
 			(at 72.39 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3561,7 +3628,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Manufacturer" "Guangdong Hottech"
+			(at 72.39 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R")
 		(at 97.79 83.82 0)
@@ -3585,7 +3661,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4R7"
+		(property "Value" "10"
 			(at 100.33 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3629,18 +3705,8 @@
 				)
 			)
 		)
-		(property "LCSC" ""
-			(at 97.79 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "0402WGF470KTCE"
+		
+		(property "MPN" "RC0402FR-0710RL"
 			(at 97.79 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3665,7 +3731,25 @@
 				)
 			)
 		)
-	)
+	
+		(property "Manufacturer" "Yageo"
+			(at 97.79 83.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 97.79 83.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:LED")
 		(at 102.87 52.07 90)
@@ -3730,17 +3814,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
-			(at 102.87 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		
 		(property "MPN" "LTW-010DCG"
 			(at 102.87 52.07 90)
 			(hide yes)
@@ -3766,7 +3840,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Manufacturer" "Lite-On"
+			(at 102.87 52.07 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+5V")
 		(at 40.64 59.69 0)
@@ -3909,17 +3992,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
-			(at 102.87 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		
 		(property "MPN" "LTW-010DCG"
 			(at 102.87 40.64 90)
 			(hide yes)
@@ -3945,7 +4018,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Manufacturer" "Lite-On"
+			(at 102.87 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:+24V")
 		(at 97.79 29.21 0)
@@ -4164,17 +4246,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
-			(at 102.87 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		
 		(property "MPN" "LTW-010DCG"
 			(at 102.87 74.93 90)
 			(hide yes)
@@ -4200,7 +4272,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Manufacturer" "Lite-On"
+			(at 102.87 74.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 81.28 59.69 0)

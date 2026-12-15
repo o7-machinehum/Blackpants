@@ -1,0 +1,38 @@
+(footprint "D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Texas Instruments X2SON-2 (DPL), 0.60 x 0.30 mm. Bidirectional ESD clamp. TI drawing 4217903/A, www.ti.com/lit/ds/symlink/tpd1e01b04.pdf pp. 24-25.")
+  (attr smd)
+  (pad "1" smd rect (at -0.22 0) (size 0.28 0.25) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (pad "2" smd rect (at 0.22 0) (size 0.28 0.25) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (fp_rect
+    (start -0.61 -0.4)
+    (end 0.61 0.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "a648ca8d-5ae4-467b-a2a2-b6abfd45d8fa")
+  )
+  (fp_line
+    (start -0.58 -0.145)
+    (end -0.58 0.145)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "0f6a052b-ae65-456b-abb6-2f06fe8bdeef")
+  )
+  (fp_poly (pts (xy -0.3000 -0.0300) (xy -0.1800 -0.1500) (xy 0.3000 -0.1500) (xy 0.3000 0.1500) (xy -0.3000 0.1500)) (stroke (width 0.1) (type solid)) (fill none) (layer "F.Fab"))
+  (fp_text reference "REF**" (at 0.0000 -1.3750 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm" (at 0.0000 1.3750 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/TI-X2SON-DPL0002.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
+)

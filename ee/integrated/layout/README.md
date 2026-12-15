@@ -1,9 +1,16 @@
-# A523 layout — routing in progress
+# A523 board review
 
-The active [KiCad project](../blackpants.kicad_pro) contains 319 physical
-footprints and six copper layers. All **65 SoC-to-RAM signals are connected**.
-There are **139 open connections overall**, measured with KiCad's full
-connectivity API. Routing is incomplete; the board is not ready for fabrication.
+The [active project](../blackpants.kicad_pro) has 286 references on six copper
+layers. The 15 December 2026 review found zero unrouted connections. **Keep
+BT2 empty and leave F2 off.** See [current geometry and open checks](battery-and-models.md),
+[3D model assignments](models.csv) and the [fitted assembly](../blackpants.step).
+
+## Earlier routing snapshot
+
+The drawings, reports, counts and commands below describe the September
+migration with 319 footprints and 139 open connections. They predate the
+current keyboard, battery bays and peripheral routing. Preserve the DDR
+baseline. Run historical reproduction scripts only on a disposable copy.
 
 - [Bottom/component-side preview](bottom.svg), viewed from the bottom.
 - [Top/keyboard-side preview](top.svg).
@@ -21,7 +28,7 @@ AXP323, and Nanya 2GB LPDDR4. The existing outline, mounting holes, keyboard,
 battery holder and external connector positions are retained. The SoC is on
 B.Cu at (65, 54) mm, rotated 45 degrees. RAM placement follows Allwinner's
 single-package template. The Wi-Fi module and BGA bypass capacitors are on F.Cu.
-Existing STEP/mechanical exports predate this placement.
+The original R2 panels predate this placement.
 
 The DQ mapping now follows the verified reference's within-byte permutations.
 27 RAM DQ assignments changed; byte lanes, DQS, DMI and command/address mapping
@@ -96,7 +103,7 @@ thermal adequacy, firmware DRAM initialization and the PMIC factory profile
 are not approved. The [neck-down review](ddr-neckdown-review.md) records what
 was calculated and what remains unvalidated.
 
-## Reproducing checks
+## Reproducing the earlier checks
 
 From the repository root:
 
@@ -108,7 +115,7 @@ kicad-cli pcb drc --refill-zones --save-board --all-track-errors --format json \
   -o ee/integrated/layout/drc.json ee/integrated/blackpants.kicad_pcb
 ```
 
-The completion gate currently fails because routing is incomplete. `start.py`
+The completion gate failed for this historical snapshot. `start.py`
 is a one-time migration: do not run it on the active A523 board. `import_ddr.py`
 rejects a second import and now preserves reference widths with metric vias;
 it does not reproduce subsequent routing repairs. `planes.py` only applies to

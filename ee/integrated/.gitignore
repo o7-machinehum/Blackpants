@@ -29,5 +29,9 @@ fp-info-cache
 # Exported local prod files
 production/
 *.csv
+!/layout/key-matrix.csv
+!/layout/models.csv
+!/layout/tps61230-leads.csv
+!/step/cad-sources.csv
 *.xml
 pdfs/

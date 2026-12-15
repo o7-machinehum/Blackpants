@@ -1,0 +1,305 @@
+(footprint "BH-18650-B1BA002_KeebDeck"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "MYOUNG BH-18650-B1BA002, WD-CP-088. Stock locating post, 2.40 mm NPTH. Keep BT2 empty and F2 open for mechanical review.")
+  (tags "18650 1S SMT KeebDeck NPTH")
+  (attr smd)
+  (pad "1" smd rect (at 39.63 0) (size 7.77 7.35) (layers "F.Cu" "F.Mask" "F.Paste")  )
+  (pad "2" smd rect (at -39.63 0) (size 7.77 7.35) (layers "F.Cu" "F.Mask" "F.Paste")  )
+  (pad "" np_thru_hole circle (at 35.84 8) (size 2.4 2.4) (layers "*.Cu" "*.Mask") (drill 2.4) )
+  (fp_line
+    (start -39.05 -10.85)
+    (end 39.05 -10.85)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "6ccb74c1-ceca-4447-9842-2883bf2f4d1b")
+  )
+  (fp_line
+    (start 39.05 -10.85)
+    (end 39.05 -4.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "691444b0-83de-48a5-82bd-ccf7f9da3fd3")
+  )
+  (fp_line
+    (start 39.05 -4.05)
+    (end 43.85 -4.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "d6817d5a-9014-4a73-98f7-ffd976f448f3")
+  )
+  (fp_line
+    (start 43.85 -4.05)
+    (end 43.85 4.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "0ca48b37-86dd-45c6-9e1e-1cbb92b147b1")
+  )
+  (fp_line
+    (start 43.85 4.05)
+    (end 39.05 4.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "06d78a1b-defb-477b-8358-cc167ca566ee")
+  )
+  (fp_line
+    (start 39.05 4.05)
+    (end 39.05 10.85)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "9576c957-7529-4945-8a4e-6419bda47425")
+  )
+  (fp_line
+    (start 39.05 10.85)
+    (end -39.05 10.85)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "a6728dc7-db7b-49b3-8793-9fd726de6e09")
+  )
+  (fp_line
+    (start -39.05 10.85)
+    (end -39.05 4.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "e0f9b00b-7abd-4bb2-80c8-c18c025db0a4")
+  )
+  (fp_line
+    (start -39.05 4.05)
+    (end -43.85 4.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "662a000f-f148-4df0-8c9a-65144c70b687")
+  )
+  (fp_line
+    (start -43.85 4.05)
+    (end -43.85 -4.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "71fc5607-3b85-48e3-8613-e667a55d37ad")
+  )
+  (fp_line
+    (start -43.85 -4.05)
+    (end -39.05 -4.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "90b89c38-77a0-453b-9782-594621ce47e8")
+  )
+  (fp_line
+    (start -39.05 -4.05)
+    (end -39.05 -10.85)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "3ee53ea1-0852-493b-a061-cce709c60498")
+  )
+  (fp_line
+    (start -38.78 -4.12)
+    (end -38.78 -10.57)
+    (stroke
+      (width 0.16)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "567e7e16-8c31-42da-9f75-4a7ce726f2d4")
+  )
+  (fp_line
+    (start -38.78 -10.57)
+    (end -31 -10.57)
+    (stroke
+      (width 0.16)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "8a4482f8-b629-4297-a62f-7aecaf0ee949")
+  )
+  (fp_line
+    (start -38.78 4.12)
+    (end -38.78 10.57)
+    (stroke
+      (width 0.16)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "3d9d01a0-e8fd-492c-bf8b-2502cddab028")
+  )
+  (fp_line
+    (start -38.78 10.57)
+    (end -31 10.57)
+    (stroke
+      (width 0.16)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "63727e38-c109-47c5-ba24-cdd6f73e520b")
+  )
+  (fp_line
+    (start -39.45 6.35)
+    (end -41.65 6.35)
+    (stroke
+      (width 0.27)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "f687ba3e-03c9-41dd-8f3e-a49a334ce484")
+  )
+  (fp_line
+    (start 38.78 -4.12)
+    (end 38.78 -10.57)
+    (stroke
+      (width 0.16)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "7ca38b7c-0595-4a15-b7b9-26a1ebd44b37")
+  )
+  (fp_line
+    (start 38.78 -10.57)
+    (end 31 -10.57)
+    (stroke
+      (width 0.16)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "cfffee8b-1f8b-4445-90df-0914ad2c38b1")
+  )
+  (fp_line
+    (start 38.78 4.12)
+    (end 38.78 10.57)
+    (stroke
+      (width 0.16)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "c4aeea96-9359-4c21-9349-23c71eb1852c")
+  )
+  (fp_line
+    (start 38.78 10.57)
+    (end 31 10.57)
+    (stroke
+      (width 0.16)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "8f0f6581-d04f-4f72-a091-fc366423c91f")
+  )
+  (fp_line
+    (start 39.45 6.35)
+    (end 41.65 6.35)
+    (stroke
+      (width 0.27)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "c6089bb5-da74-4376-b1eb-df4d8ccfad32")
+  )
+  (fp_line
+    (start 40.55 5.25)
+    (end 40.55 7.45)
+    (stroke
+      (width 0.27)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "9103d3bc-e9bb-48a0-8cb1-3e9d6b1ed4ff")
+  )
+  (fp_line
+    (start -39.45 -6.35)
+    (end -41.65 -6.35)
+    (stroke
+      (width 0.27)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "0ecbba0d-ae39-4c32-b893-96b378c674c5")
+  )
+  (fp_rect
+    (start -38.525 -10.325)
+    (end 38.525 10.325)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "a7c0dc8f-3941-478f-ba71-ba9792b015ea")
+  )
+  (fp_line
+    (start 30 0)
+    (end 34 0)
+    (stroke
+      (width 0.2)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "ba2f2514-6d20-4523-8da4-7979f428cc13")
+  )
+  (fp_line
+    (start 32 -2)
+    (end 32 2)
+    (stroke
+      (width 0.2)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "a7c6369b-b01a-48b1-9ae6-528d65a2173a")
+  )
+  (fp_line
+    (start -30 0)
+    (end -34 0)
+    (stroke
+      (width 0.2)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "e10c975b-712f-47a7-9965-ea5c246c2d51")
+  )
+  (fp_text reference "REF**" (at 0.0000 -4.9250 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "BH-18650-B1BA002_KeebDeck" (at 0.0000 10.4500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/BT1-OnePost-Black.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

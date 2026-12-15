@@ -89,7 +89,8 @@ def power_input():
 def peripheral_supplies():
     s=Sheet('peripheral_power.kicad_sch','Peripheral 5V boost and 3.3V regulator')
     p=s.symbol('Regulator_Switching:TPS61230DRC','U901','TPS61230DRCR',81.28,50.8,
-        footprint='Package_SON:Texas_S-PVSON-N10')
+        footprint='blackpants:Texas_S-PVSON-N10_DRC0010G_Thermal',
+        fields={'Datasheet':'https://www.ti.com/lit/ds/symlink/tps61230.pdf'})
     s.wire(p['10'],(45.72,45.72));s.power('VSYS',(45.72,45.72))
     cap(s,'C910','22uF','VSYS',30.48,48.26)
     l=s.symbol('Device:L_Small','L901','1uH / Isat >= 7A',81.28,25.4,angle=90,

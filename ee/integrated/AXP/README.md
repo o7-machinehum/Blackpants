@@ -11,12 +11,17 @@ Every physical pin is explicit. Switching nodes are passive in the ERC model;
 the schematic marks the regulated side of each output inductor with a power flag.
 AXP717C FB3 is a power input because it also supplies CPUSLDO.
 
-Footprints use the Allwinner reference-library land dimensions: 0.4mm pitch,
-0.63 × 0.20mm perimeter lands, 4.6 × 4.6mm exposed pad for AXP717C and
-1.65 × 1.65mm for AXP323. Perimeter lands use rounded rectangles rather than the
-vendor's corner polygons; segmented exposed-pad paste gives about 75% coverage.
-The original offset paste geometry is not reproduced. Thermal vias and final
-stencil approval belong to PCB layout and assembly review. No 3D models are included.
+The footprints use Allwinner’s 0.4 mm pitch and 0.63 × 0.20 mm rounded
+perimeter lands. AXP717C has a 4.6 × 4.6 mm exposed pad with 16 paste
+openings covering 61.93%. AXP323 has a 1.65 × 1.65 mm exposed pad with
+four openings covering 60.18%. The integrated board places the thermal
+holes in the gaps. Recheck their alignment if reusing these footprints.
+The earlier `layout/pmic-thermal-proposal.json` is historical.
+
+The project includes the [AXP717C model](../step/AXP717C-QFN52.step) and
+[AXP323 model](../step/AXP323.step). See the
+[stencil checks](../layout/battery-and-models.md#thermal-pads-and-stencil)
+before agreeing the stencil and via process with the assembler.
 
 These generic part names do **not** specify the required factory configuration.
 Procurement must obtain the A523 voltage/sequence profile and AXP323 EN/parallel

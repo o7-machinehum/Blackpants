@@ -2,7 +2,16 @@
 
 Open [blackpants.kicad_pro](../blackpants.kicad_pro). The main project now contains
 the A523, AXP717C + AXP323, 2GB LPDDR4 and the migrated product peripherals.
-[review.pdf](review.pdf) is the complete 33-page project export.
+[review.pdf](review.pdf) is the current 27-page project export. See the
+[15 December 2026 review](../layout/battery-and-models.md) for the present
+signal mapping, F2 population, revised keyboard and unresolved checks.
+
+## Original capture notes
+
+The interface table, earlier ERC report and scripts below describe the
+September design. In particular, the expansion and console headers and
+the module standby clock connection have changed. Regenerating this older
+capture over the current files would discard hand edits.
 
 The former A33 GPIO, power and RAM sheets, DDR3 sheet and old PMIC sheet have been
 removed, along with the A33/DDR3 libraries and their table entries. There is no
@@ -10,9 +19,7 @@ separate A523 draft project. The keyboard matrix and its user edits are preserve
 The root STM32, USB multiplexer, hub, USB-A connectors, display and keyboard
 backlight remain in the product hierarchy.
 
-**The PCB has an initial six-layer A523 placement and partial DDR routing.** See
-[layout status](../layout/README.md). Routing, timing and manufacturing checks
-remain open; this is not a fabrication release.
+See [layout status](../layout/README.md) for the active board.
 
 ## Circuit and interface changes
 
@@ -44,9 +51,9 @@ The original USB-A footprint was recovered from the PCB into the project
 blackpants footprint library because its old installed-library name was missing.
 Its pad geometry is preserved.
 
-## Verification
+## Earlier verification
 
-KiCad 10.0.6 exports the active project with **0 ERC errors and 31 warnings**, with
+KiCad 10.0.6 exported the original capture with **0 ERC errors and 31 warnings**, with
 no ERC exclusions added. [erc.json](erc.json) records 29 library-copy
 mismatches and two existing unused STM32 USART labels. These warnings remain
 open; library refreshes must check pin compatibility before replacing caches.
@@ -85,7 +92,7 @@ grounded for the unused interface per the reference.
 - Complete the PCB stackup, escape, placement, routing and thermal design;
   approve final inductor/capacitor selections and assembly footprints.
 
-## Regeneration
+## Historical regeneration commands
 
 The generators overwrite their named sheets; reconcile manual edits first.
 The main root, USB hub, display and keyboard/backlight sheets are maintained

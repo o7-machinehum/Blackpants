@@ -208,4 +208,15 @@
 (pad "AB10" smd circle (at 2.800 6.825) (size 0.3 0.3) (layers "F.Cu" "F.Mask" "F.Paste"))
 (pad "AB11" smd circle (at 3.600 6.825) (size 0.3 0.3) (layers "F.Cu" "F.Mask" "F.Paste"))
 (pad "AB12" smd circle (at 4.400 6.825) (size 0.3 0.3) (layers "F.Cu" "F.Mask" "F.Paste"))
+(model "${KIPRJMOD}/step/SK-hynix-H9HCNNNBKUMLXR-FBGA200.step"
+(offset
+(xyz 0 0 0)
+)
+(scale
+(xyz 1 1 1)
+)
+(rotate
+(xyz 0 0 0)
+)
+)
 )

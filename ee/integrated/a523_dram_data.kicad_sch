@@ -10455,7 +10455,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LPDDR4:NT6AN512T32AV-J2"
+		(symbol "LPDDR4:H9HCNNNBKUMLXR-NEE"
 			(pin_names
 				(offset 1.016)
 			)
@@ -10474,7 +10474,7 @@
 					)
 				)
 			)
-			(property "Value" "NT6AN512T32AV-J2"
+			(property "Value" "H9HCNNNBKUMLXR-NEE"
 				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10495,7 +10495,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "${KIPRJMOD}/../../docs/a523/NT6AN512T32AV_LPDDR4_V1.8.pdf"
+			(property "Datasheet" "${KIPRJMOD}/../../docs/a523/H9HCNNNBKUMLXR-NEE_LPDDR4_V1.0.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10506,7 +10506,7 @@
 					)
 				)
 			)
-			(property "Description" "Nanya 16Gb (2GB) LPDDR4, dual die, 2 x 16-bit channels, FBGA-200"
+			(property "Description" "SK hynix 16Gb (2GB) LPDDR4, dual die, 2 x 16-bit channels, FBGA-200"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10517,7 +10517,7 @@
 					)
 				)
 			)
-			(symbol "NT6AN512T32AV-J2_1_1"
+			(symbol "H9HCNNNBKUMLXR-NEE_1_1"
 				(rectangle
 					(start -17.78 7.62)
 					(end 17.78 -55.88)
@@ -10934,7 +10934,7 @@
 					)
 				)
 			)
-			(symbol "NT6AN512T32AV-J2_2_1"
+			(symbol "H9HCNNNBKUMLXR-NEE_2_1"
 				(rectangle
 					(start -17.78 7.62)
 					(end 17.78 -55.88)
@@ -11351,7 +11351,7 @@
 					)
 				)
 			)
-			(symbol "NT6AN512T32AV-J2_3_1"
+			(symbol "H9HCNNNBKUMLXR-NEE_3_1"
 				(rectangle
 					(start -22.86 7.62)
 					(end 22.86 -30.48)
@@ -11804,7 +11804,7 @@
 					)
 				)
 			)
-			(symbol "NT6AN512T32AV-J2_4_1"
+			(symbol "H9HCNNNBKUMLXR-NEE_4_1"
 				(rectangle
 					(start -22.86 7.62)
 					(end 22.86 -66.04)
@@ -12761,7 +12761,7 @@
 					)
 				)
 			)
-			(symbol "NT6AN512T32AV-J2_5_1"
+			(symbol "H9HCNNNBKUMLXR-NEE_5_1"
 				(rectangle
 					(start -22.86 7.62)
 					(end 22.86 -73.66)
@@ -13826,7 +13826,7 @@
 					)
 				)
 			)
-			(symbol "NT6AN512T32AV-J2_6_1"
+			(symbol "H9HCNNNBKUMLXR-NEE_6_1"
 				(rectangle
 					(start -22.86 7.62)
 					(end 22.86 -27.94)
@@ -14246,7 +14246,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Vendor-qualified clock target: 1200MHz.\nUse NT6AN512T32AV-J2 parameters in the DRAM firmware.\nFinal clock and timings require board validation."
+	(text "A523 list V1.3 includes the SK hynix NEX family at 1200 MHz.\nSet 1 requires H9HCNNNBKUMLXR-NEE parameters.\nValidate training and margins before use."
 		(exclude_from_sim no)
 		(at 25.4 147.32 0)
 		(effects
@@ -15171,7 +15171,7 @@
 		(uuid "fd9c8ada-3b9f-55ba-b84a-8b3c634537c8")
 	)
 	(symbol
-		(lib_id "LPDDR4:NT6AN512T32AV-J2")
+		(lib_id "LPDDR4:H9HCNNNBKUMLXR-NEE")
 		(at 48.26 43.18 0)
 		(unit 1)
 		(body_style 1)
@@ -15191,7 +15191,7 @@
 				)
 			)
 		)
-		(property "Value" "NT6AN512T32AV-J2"
+		(property "Value" "H9HCNNNBKUMLXR-NEE"
 			(at 48.26 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15212,7 +15212,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/../../docs/a523/NT6AN512T32AV_LPDDR4_V1.8.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../../docs/a523/H9HCNNNBKUMLXR-NEE_LPDDR4_V1.0.pdf"
 			(at 48.26 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -15223,7 +15223,7 @@
 				)
 			)
 		)
-		(property "Description" "Nanya 16Gb (2GB) LPDDR4, dual die, 2 x 16-bit channels, FBGA-200"
+		(property "Description" "SK hynix 16Gb (2GB) LPDDR4, dual die, 2 x 16-bit channels, FBGA-200"
 			(at 48.26 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -15842,7 +15842,43 @@
 				)
 			)
 		)
-	)
+	
+		(property "Assembly" "Use A523 parameter set 1 for SK hynix. Validate training before release."
+			(at 48.26 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21912322"
+			(at 48.26 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "H9HCNNNBKUMLXR-NEE"
+			(at 48.26 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SK hynix"
+			(at 48.26 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523:A523")
 		(at 147.32 45.72 0)
@@ -15907,28 +15943,8 @@
 				)
 			)
 		)
-		(property "ki_keywords" "Allwinner A523 sun55iw3 sun55i application processor"
-			(at 147.32 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "ki_fp_filters" "Allwinner_A523_FCCSP-522_15x15mm_P0.5mm"
-			(at 147.32 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
+		
+		
 		(pin "AA24"
 			(uuid "2c2c73b0-3642-4d5b-990c-e453105411d5")
 		)
@@ -17503,9 +17519,27 @@
 				)
 			)
 		)
-	)
+	
+		(property "MPN" "A523"
+			(at 147.32 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Allwinner"
+			(at 147.32 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
-		(lib_id "LPDDR4:NT6AN512T32AV-J2")
+		(lib_id "LPDDR4:H9HCNNNBKUMLXR-NEE")
 		(at 246.38 43.18 0)
 		(unit 2)
 		(body_style 1)
@@ -17525,7 +17559,7 @@
 				)
 			)
 		)
-		(property "Value" "NT6AN512T32AV-J2"
+		(property "Value" "H9HCNNNBKUMLXR-NEE"
 			(at 246.38 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17546,7 +17580,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/../../docs/a523/NT6AN512T32AV_LPDDR4_V1.8.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../../docs/a523/H9HCNNNBKUMLXR-NEE_LPDDR4_V1.0.pdf"
 			(at 246.38 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -17557,7 +17591,7 @@
 				)
 			)
 		)
-		(property "Description" "Nanya 16Gb (2GB) LPDDR4, dual die, 2 x 16-bit channels, FBGA-200"
+		(property "Description" "SK hynix 16Gb (2GB) LPDDR4, dual die, 2 x 16-bit channels, FBGA-200"
 			(at 246.38 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -18176,5 +18210,41 @@
 				)
 			)
 		)
-	)
+	
+		(property "Assembly" "Use A523 parameter set 1 for SK hynix. Validate training before release."
+			(at 246.38 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21912322"
+			(at 246.38 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "H9HCNNNBKUMLXR-NEE"
+			(at 246.38 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SK hynix"
+			(at 246.38 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 )
