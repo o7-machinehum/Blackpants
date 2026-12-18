@@ -1,0 +1,135 @@
+(footprint "TI_DRL0005A"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Texas Instruments SOT-5X3 DRL0005A. Land pattern 0.67 x 0.30, 1.48 span and 0.50 pitch. https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf")
+  (attr smd)
+  (pad "1" smd roundrect (at -0.74 -0.5) (size 0.67 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.16666667))
+  (pad "2" smd roundrect (at -0.74 0) (size 0.67 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.16666667))
+  (pad "3" smd roundrect (at -0.74 0.5) (size 0.67 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.16666667))
+  (pad "4" smd roundrect (at 0.74 0.5) (size 0.67 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.16666667))
+  (pad "5" smd roundrect (at 0.74 -0.5) (size 0.67 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.16666667))
+  (fp_line
+    (start -1.33 -1.1)
+    (end 1.33 -1.1)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "4d4b9809-1db5-42ba-b5c8-de2f572ca8e3")
+  )
+  (fp_line
+    (start 1.33 -1.1)
+    (end 1.33 1.1)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "0b506947-9524-4287-bd86-1026e8afdbcb")
+  )
+  (fp_line
+    (start 1.33 1.1)
+    (end -1.33 1.1)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "7f51e0ff-f762-44d2-9806-8ff4a2105c3c")
+  )
+  (fp_line
+    (start -1.33 1.1)
+    (end -1.33 -1.1)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "fb6a892c-c726-47f1-8a9b-b60e3eda1c18")
+  )
+  (fp_line
+    (start -1.1 -0.96)
+    (end 0.6 -0.96)
+    (stroke
+      (width 0.13)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "f7cad8b6-b585-401e-84d4-a8ce9f28b959")
+  )
+  (fp_line
+    (start -0.6 0.96)
+    (end 0.6 0.96)
+    (stroke
+      (width 0.13)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "4763ce27-4a48-419d-9105-9a5a5a6d38a5")
+  )
+  (fp_line
+    (start -0.6 -0.5)
+    (end -0.3 -0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "59561c00-a6ce-4b07-9b53-4c42374694b3")
+  )
+  (fp_line
+    (start -0.3 -0.8)
+    (end 0.6 -0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "5c25bad0-4371-4dae-9d4a-13f4273a1539")
+  )
+  (fp_line
+    (start 0.6 -0.8)
+    (end 0.6 0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "d26369f8-b0d4-483d-aad1-0d7b6117bea0")
+  )
+  (fp_line
+    (start 0.6 0.8)
+    (end -0.6 0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "74077623-1d85-47a4-8da4-5f68283af74e")
+  )
+  (fp_line
+    (start -0.6 0.8)
+    (end -0.6 -0.5)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "4f8b41e7-22b8-4d05-bc3a-a948c1aa338a")
+  )
+  (fp_text reference "REF**" (at 0.0000 -1.9000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "TI_DRL0005A" (at 0.0000 1.9000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-553.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

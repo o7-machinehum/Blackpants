@@ -291,7 +291,7 @@
   )
   (fp_text reference "REF**" (at 0.0000 -4.9250 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
   (fp_text value "BH-18650-B1BA002_KeebDeck" (at 0.0000 10.4500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
-  (model "${KIPRJMOD}/step/BT1-OnePost-Black.step"
+  (model "${KIPRJMOD}/step/MYOUNG-BH-18650-B1BA002.step"
     (offset
       (xyz 0 0 0)
     )
@@ -299,7 +299,7 @@
       (xyz 1 1 1)
     )
     (rotate
-      (xyz 0 0 0)
+      (xyz 0 0 90)
     )
   )
 )

@@ -652,7 +652,7 @@
       },
       {
         "clearance": 0.15,
-        "diff_pair_gap": 0.15,
+        "diff_pair_gap": 0.152,
         "diff_pair_width": 0.11,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -667,27 +667,27 @@
         "via_drill": 0.2
       },
       {
-        "clearance": 0.15,
-        "diff_pair_gap": 0.2,
-        "diff_pair_width": 0.1,
-        "name": "DSI 100Ω",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.1,
-        "tuning_profile": "",
-        "via_diameter": 0.4,
-        "via_drill": 0.2
-      },
-      {
         "clearance": 0.0762,
-        "diff_pair_gap": 0.127,
+        "diff_pair_gap": 0.1651,
         "diff_pair_width": 0.127,
-        "name": "LPDDR4",
+        "name": "DDR3L",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.1143,
+        "tuning_profile": "",
+        "via_diameter": 0.35,
+        "via_drill": 0.15
+      },
+      {
+        "clearance": 0.15,
+        "diff_pair_gap": 0.205,
+        "diff_pair_width": 0.095,
+        "name": "DSI 100Ω",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.095,
         "tuning_profile": "",
         "via_diameter": 0.4,
         "via_drill": 0.2
@@ -736,7 +736,7 @@
       },
       {
         "netclass": "DSI 100Ω",
-        "pattern": "/A523 system/DSI_*"
+        "pattern": "/A523 Display DSI/DSI.*"
       },
       {
         "netclass": "90Ω",
@@ -751,8 +751,8 @@
         "pattern": "/Power & USB/D*"
       },
       {
-        "netclass": "LPDDR4",
-        "pattern": "*/DDR_*"
+        "netclass": "DDR3L",
+        "pattern": "*/Data bytes/DDR_*"
       },
       {
         "netclass": "90Ω",
@@ -793,6 +793,42 @@
       {
         "netclass": "90Ω",
         "pattern": "Net-(J101-D--PadA7)"
+      },
+      {
+        "netclass": "DDR3L",
+        "pattern": "*/Command and supplies/DDR_*"
+      },
+      {
+        "netclass": "90Ω",
+        "pattern": "*/USB0.DP"
+      },
+      {
+        "netclass": "90Ω",
+        "pattern": "*/USB0.DM"
+      },
+      {
+        "netclass": "90Ω",
+        "pattern": "*/USB_HOST.DP"
+      },
+      {
+        "netclass": "90Ω",
+        "pattern": "*/USB_HOST.DM"
+      },
+      {
+        "netclass": "90Ω",
+        "pattern": "Net-(J4-D+)"
+      },
+      {
+        "netclass": "90Ω",
+        "pattern": "Net-(J4-D-)"
+      },
+      {
+        "netclass": "90Ω",
+        "pattern": "Net-(J5-D+)"
+      },
+      {
+        "netclass": "90Ω",
+        "pattern": "Net-(J5-D-)"
       }
     ]
   },

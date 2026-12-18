@@ -1,0 +1,153 @@
+(footprint "TI_DCK0003A"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Texas Instruments SC-70 DCK0003A. Example copper and paste pattern, 0.95 x 0.40, 2.20 span, 0.65 pitch. https://www.ti.com/lit/ds/symlink/tlv809e.pdf")
+  (attr smd)
+  (pad "1" smd roundrect (at -1.1 -0.65) (size 0.95 0.4) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.125))
+  (pad "2" smd roundrect (at -1.1 0.65) (size 0.95 0.4) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.125))
+  (pad "3" smd roundrect (at 1.1 0) (size 0.95 0.4) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.125))
+  (fp_line
+    (start -1.84 -1.32)
+    (end 1.84 -1.32)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "ec3b0561-dea5-4460-a57c-a8b95dc7ace6")
+  )
+  (fp_line
+    (start 1.84 -1.32)
+    (end 1.84 1.32)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "377b7f4f-7e9e-4e02-85b7-a9f659dd491c")
+  )
+  (fp_line
+    (start 1.84 1.32)
+    (end -1.84 1.32)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "602fa158-37d7-4d86-ab18-a593da42224e")
+  )
+  (fp_line
+    (start -1.84 1.32)
+    (end -1.84 -1.32)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "5d76e560-f818-48a5-b88d-2a08f5f09149")
+  )
+  (fp_line
+    (start -1.48 -1.13)
+    (end 0.76 -1.13)
+    (stroke
+      (width 0.14)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "a5809da6-5259-436d-9c4c-241d3aa60a0d")
+  )
+  (fp_line
+    (start 0.76 -1.13)
+    (end 0.76 -0.5)
+    (stroke
+      (width 0.14)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "1d38b06e-885b-444d-b8ca-89002570da63")
+  )
+  (fp_line
+    (start -0.46 1.13)
+    (end 0.76 1.13)
+    (stroke
+      (width 0.14)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "3f3fd021-992e-449a-bb24-332b7360f4de")
+  )
+  (fp_line
+    (start 0.76 1.13)
+    (end 0.76 0.5)
+    (stroke
+      (width 0.14)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "afbe473c-fbe7-4e93-96b1-e6c065ccb34e")
+  )
+  (fp_line
+    (start -0.625 -0.65)
+    (end -0.275 -1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "0f74d2e0-fd0a-4aab-b0e5-42339f03e8fa")
+  )
+  (fp_line
+    (start -0.275 -1)
+    (end 0.625 -1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "50c53632-3cca-4cc0-a130-2495d1fcf765")
+  )
+  (fp_line
+    (start 0.625 -1)
+    (end 0.625 1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "1ac00852-9579-48d5-a599-e5ad03caf138")
+  )
+  (fp_line
+    (start 0.625 1)
+    (end -0.625 1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "07f258b4-682a-44d2-84a0-2e37ca892a13")
+  )
+  (fp_line
+    (start -0.625 1)
+    (end -0.625 -0.65)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "cb90d00f-1d5a-44de-9755-7b446a26628f")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.1000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "TI_DCK0003A" (at 0.0000 2.1000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-323_SC-70.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

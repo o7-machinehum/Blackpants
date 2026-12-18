@@ -5,8 +5,9 @@ footprint is **A523:Allwinner_A523_FCCSP-522_15x15mm_P0.5mm**.
 
 [review.pdf](review.pdf) shows all 14 symbol units followed by the footprint.
 [pinout.csv](pinout.csv) lists every ball, pin type, unit, supply domain, alternate
-function, and source correction. No A523 instance has been placed in the product
-schematics or PCB as part of this work.
+function and source correction. D3-01 uses this part at U201. See the
+[board schematic](../capture/review.pdf) and the [assembly check](../assembly/README.md#a523-ball-array)
+for the fitted orientation and local mask setting.
 
 ## Symbol
 
@@ -55,10 +56,12 @@ schematic capture.
 - Courtyard: 16.1 × 16.1 mm, allowing 0.5 mm around the maximum 15.1 mm body.
 - Nominal fabrication outline, silkscreen outline, and A1 markers included.
 
-Land and aperture sizes reproduce the vendor footprint. Its PADS BASIC export
-has small coordinate quantization errors; ball centers are snapped to the exact
-0.5 mm package grid after checking every coordinate within 0.0002 mm. Final
-stencil/process approval belongs to the assembly stage. The footprint links the
+The library uses the vendor land and aperture sizes. D3-01 overrides
+U201's solder-mask expansion to 0.04 mm per side, giving **0.35 mm**
+openings to clear the 0.0762 mm escapes. Retain this override after
+a library refresh. Copper and paste sizes are unchanged. The library
+generator checks each coordinate in the PADS BASIC export within
+0.0002 mm before snapping centres to the exact 0.5 mm grid. It links the
 [522-ball model](../step/Allwinner-A523-FCCSP522.step) in the integrated project.
 
 ## Source corrections to review
@@ -83,7 +86,7 @@ Primary inputs are in [docs/a523](../../../docs/a523/README.md):
 
 ## Regeneration and validation
 
-From the repository root:
+Run the library tools from the repository root.
 
 ```sh
 python3 ee/integrated/A523/generate.py
@@ -93,12 +96,9 @@ python3 ee/integrated/A523/validate.py
 Generation requires Python's standard library and the downloaded source files.
 Validation additionally requires KiCad CLI and its `pcbnew` Python module.
 
-Validated with KiCad 10.0.6: all 522 corrected assignments agree with the vendor
-ball map; every pad agrees with the vendor geometry; all symbol pins survive a
-KiCad save/load round-trip; the footprint loads with the expected pad count,
-positions, layers, copper sizes, mask/paste margins, and library association.
-All units and the footprint were rendered for visual inspection. No board-level
-ERC/DRC or electrical validation has been performed at this part-only stage.
-
-This installation's `pcbnew` module emits three `PROPERTY_ENUM` initialization
-diagnostics; it loads the footprint and completes all validation checks.
+The original library validation with KiCad 10.0.6 checked 522 assignments
+against the vendor map, pad geometry, symbol round-trip and library
+association. That installation emitted three `PROPERTY_ENUM` diagnostics
+at module initialization. The separate D3-01 process checks the placed
+part in KiCad 10.0.9 plots. See [assembly](../assembly/README.md) for the
+export commands and physical tests.

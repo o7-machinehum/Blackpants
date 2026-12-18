@@ -5,8 +5,11 @@
 	(uuid "e223640c-1a02-512a-ae27-53dfaf7b0164")
 	(paper "A4")
 	(title_block
-		(title "A523 - main buck regulators")
-		(rev "A523 capture")
+		(title "Blackpants / Buck regulators")
+		(rev "D3-01")
+	
+		(company "Rootkit Labs")
+		(date "2026-12-16")
 	)
 	(lib_symbols
 		(symbol "A523Power:VCC_DRAM"
@@ -2113,7 +2116,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "FB3 also supplies CPUSLDO: allow at least 30mA.\nDo not pick up feedback at the inductor output.\nKeep each VIN bypass capacitor close to its pin.\nInductors: 1uH, DCR < 100mOhm; check saturation margin."
+	(text "FB3 also feeds CPUSLDO. Route for at least 30 mA.\nSense at C516. Keep FB3 clear of all switch nodes.\nPlace the input bypass capacitors at the VIN pins.\nUse 1 µH inductors with adequate saturation margin."
 		(exclude_from_sim no)
 		(at 152.4 125.73 0)
 		(effects
@@ -2135,7 +2138,7 @@
 		)
 		(uuid "16306494-922a-589b-a225-fb37dd24250c")
 	)
-	(text "FB1 -> SoC VDD-CPULFB (V16)\nFB2 -> SoC VDD-SYSFB (L15)\nFB3 -> VCC_DRAM at the load, through NT301"
+	(text "FB1    SoC VDD-CPULFB (V16)\nFB2    SoC VDD-SYSFB (L15)\nFB3    DCDC3_AUX at C516"
 		(exclude_from_sim no)
 		(at 25.4 133.35 0)
 		(effects
@@ -2146,7 +2149,7 @@
 		)
 		(uuid "60627ba2-6a00-59a9-b469-fb0c571f5df5")
 	)
-	(text "1.1V / LPDDR4\n1.5A converter"
+	(text "1.1 V  /  CPUSLDO feed\nDDR3L uses U302"
 		(exclude_from_sim no)
 		(at 190.5 88.9 0)
 		(effects
@@ -2635,17 +2638,7 @@
 		)
 		(uuid "f90dde40-2d53-51f3-8ab4-948f733aea06")
 	)
-	(hierarchical_label "VCC_DRAM_FB"
-		(shape input)
-		(at 111.76 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8d5ea91f-7f20-5be0-8932-855cc378f58a")
-	)
+	
 	(hierarchical_label "VDD_SYS_FB"
 		(shape input)
 		(at 111.76 68.58 0)
@@ -3392,80 +3385,7 @@
 				)
 			)
 		))
-	(symbol
-		(lib_id "A523Power:VCC_DRAM")
-		(at 139.7 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "464fdb6a-1646-5c2b-bfcb-4554959254b8")
-		(property "Reference" "#PWR0473339576"
-			(at 139.7 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "VCC_DRAM"
-			(at 139.7 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 139.7 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 139.7 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f3d287e8-5d58-4f10-b0c4-6f0c7ebd3972")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/bc563ee5-697f-4e97-a452-cd81f10dfc62"
-					(reference "#PWR0473339576")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "power:GND")
 		(at 154.94 69.85 0)
@@ -3915,7 +3835,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Changjiang_FTC322520S"
+		(property "Footprint" "blackpants:L_Samsung_CIGT252010TM"
 			(at 121.92 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -3926,7 +3846,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20260226/5DB53970F8B27A1E338EE799453BF9F9.pdf"
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CIGT252010TM_Series.pdf"
 			(at 121.92 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -3937,7 +3857,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor, small symbol"
+		(property "Description" "Shielded inductor, 1 uH, 5 A, 5.3 A saturation, 23 mOhm max, 1 mm high"
 			(at 121.92 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -3950,7 +3870,7 @@
 		)
 		
 		
-		(property "MPN" "APH322520C1R0MP03"
+		(property "MPN" "CIGT252010TM1R0MLE"
 			(at 121.92 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -3976,7 +3896,8 @@
 			)
 		)
 	
-		(property "LCSC" "C55562686"
+		
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 121.92 30.48 0)
 			(hide yes)
 			(effects
@@ -3985,7 +3906,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "APV"
+		(property "LCSC" "C5968831"
 			(at 121.92 30.48 0)
 			(hide yes)
 			(effects
@@ -4686,7 +4607,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Changjiang_FTC322520S"
+		(property "Footprint" "blackpants:L_Samsung_CIGT252010TM"
 			(at 121.92 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -4697,7 +4618,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20260226/5DB53970F8B27A1E338EE799453BF9F9.pdf"
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CIGT252010TM_Series.pdf"
 			(at 121.92 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -4708,7 +4629,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor, small symbol"
+		(property "Description" "Shielded inductor, 1 uH, 5 A, 5.3 A saturation, 23 mOhm max, 1 mm high"
 			(at 121.92 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -4721,7 +4642,7 @@
 		)
 		
 		
-		(property "MPN" "APH322520C1R0MP03"
+		(property "MPN" "CIGT252010TM1R0MLE"
 			(at 121.92 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -4747,7 +4668,7 @@
 			)
 		)
 	
-		(property "LCSC" "C55562686"
+		(property "LCSC" "C5968831"
 			(at 121.92 60.96 0)
 			(hide yes)
 			(effects
@@ -4756,7 +4677,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "APV"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 121.92 60.96 0)
 			(hide yes)
 			(effects
@@ -4870,7 +4791,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Changjiang_FTC322520S"
+		(property "Footprint" "blackpants:L_Samsung_CIGT252010TM"
 			(at 121.92 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -4881,7 +4802,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20260226/5DB53970F8B27A1E338EE799453BF9F9.pdf"
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CIGT252010TM_Series.pdf"
 			(at 121.92 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -4892,7 +4813,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor, small symbol"
+		(property "Description" "Shielded inductor, 1 uH, 5 A, 5.3 A saturation, 23 mOhm max, 1 mm high"
 			(at 121.92 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -4905,7 +4826,7 @@
 		)
 		
 		
-		(property "MPN" "APH322520C1R0MP03"
+		(property "MPN" "CIGT252010TM1R0MLE"
 			(at 121.92 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -4931,7 +4852,8 @@
 			)
 		)
 	
-		(property "LCSC" "C55562686"
+		
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 121.92 91.44 0)
 			(hide yes)
 			(effects
@@ -4940,7 +4862,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "APV"
+		(property "LCSC" "C5968831"
 			(at 121.92 91.44 0)
 			(hide yes)
 			(effects
@@ -5461,4 +5383,6 @@
 				)
 			)
 		))
-)
+(label "DCDC3_AUX" (at 139.7 88.9 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "c6661abe-a67e-42f0-a536-8d1c4ca758a4"))
+	(label "DCDC3_AUX" (at 111.76 99.06 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "f7dbe859-06ce-4bd2-8af9-135ec61c5f9d"))
+	)

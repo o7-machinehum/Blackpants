@@ -1,0 +1,102 @@
+(footprint "C_Murata_GRM033_0201"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Murata GRM033 0.60 x 0.30 mm with 0.03 mm body tolerance. Reflow lands from GRM0335C1H3R3BA01 reference sheet table 2.")
+  (attr smd)
+  (pad "1" smd roundrect (at -0.27 0) (size 0.3 0.35) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.15))
+  (pad "2" smd roundrect (at 0.27 0) (size 0.3 0.35) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.15))
+  (fp_line
+    (start -0.58 -0.33)
+    (end 0.58 -0.33)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "62f5f4dc-f1f1-4935-b2d7-68e90874d688")
+  )
+  (fp_line
+    (start 0.58 -0.33)
+    (end 0.58 0.33)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "c2b7cd90-f173-4955-b2c2-727a5f4808ea")
+  )
+  (fp_line
+    (start 0.58 0.33)
+    (end -0.58 0.33)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "73cb4cbe-04f8-4b1b-9e3a-7377e2d5d81f")
+  )
+  (fp_line
+    (start -0.58 0.33)
+    (end -0.58 -0.33)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "2f5a5caf-5990-4920-922e-004f475076cf")
+  )
+  (fp_line
+    (start -0.3 -0.15)
+    (end 0.3 -0.15)
+    (stroke
+      (width 0.08)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "e3adeeb4-bd3f-4b98-b864-c4fe662b5659")
+  )
+  (fp_line
+    (start 0.3 -0.15)
+    (end 0.3 0.15)
+    (stroke
+      (width 0.08)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "34890cb3-e01f-4448-912f-095427372b54")
+  )
+  (fp_line
+    (start 0.3 0.15)
+    (end -0.3 0.15)
+    (stroke
+      (width 0.08)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "ab2d203e-a699-4d12-9c3d-93a91774090f")
+  )
+  (fp_line
+    (start -0.3 0.15)
+    (end -0.3 -0.15)
+    (stroke
+      (width 0.08)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "4bfd5014-5165-4230-9f92-b09536c96304")
+  )
+  (fp_text reference "REF**" (at 0.0000 -1.4250 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "C_Murata_GRM033_0201" (at 0.0000 1.4250 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

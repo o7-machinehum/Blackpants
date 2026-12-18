@@ -5,9 +5,9 @@
 	(uuid "f3d86fab-5744-45a3-a365-b0c0c36d0bf2")
 	(paper "A4")
 	(title_block
-		(title "Blackpants")
-		(date "2025-09-18")
-		(rev "R0.1")
+		(title "Blackpants / Keyboard matrix")
+		(date "2026-12-16")
+		(rev "D3-01")
 		(company "Rootkit Labs")
 	)
 	(lib_symbols

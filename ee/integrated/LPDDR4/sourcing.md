@@ -1,6 +1,9 @@
-# U301 purchasing and substitution review
+# Archive · U301 purchasing and substitution review
 
-**Keep SK hynix H9HCNNNBKUMLXR-NEE, 2 GB, for the first prototype.** The
+This study predates D3-01. Use the [current DDR3L design](../DDR3L/README.md)
+and [assembly BOM](../assembly/bom.csv) for the integrated board.
+
+**This price study selected SK hynix H9HCNNNBKUMLXR-NEE, 2 GB, for the earlier LPDDR4 board.** The
 least expensive 2 GB alternative I found saves $2.47 per unit, and the
 distributor listed one piece. I found no cheaper 4 GB part in stock with
 a verified electrical match. The first choice for a **4 GB evaluation**
@@ -67,3 +70,6 @@ the fitted capacity and full-address operation, including address aliasing,
 on hardware at cold and warm reset and across the intended voltage and
 temperature range. Record the bootloader and memory test results before
 releasing any substitute.
+
+See the [DDR3L SO-DIMM study](ddr3l-study.md) for module capacities,
+projected cost, placement conflicts and boot requirements for a new layout.

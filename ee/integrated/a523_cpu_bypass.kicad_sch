@@ -5,8 +5,11 @@
 	(uuid "9354ebe4-6df9-58d3-99f0-bbda43ee6fab")
 	(paper "A4")
 	(title_block
-		(title "A523 - CPU and DNR bypass capacitors")
-		(rev "A523 capture")
+		(title "Blackpants / CPU and DNR bypass")
+		(rev "D3-01")
+	
+		(company "Rootkit Labs")
+		(date "2026-12-16")
 	)
 	(lib_symbols
 		(symbol "A523Power:VDD_CPUB"

@@ -1,0 +1,136 @@
+(footprint "Texas_DMQ0006A"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Texas Instruments DMQ0006A 1.5 mm VSON 6 lands, recommended land pattern")
+  (attr smd)
+  (pad "1" smd roundrect (at -0.65 -0.5) (size 0.6 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.2))
+  (pad "2" smd roundrect (at -0.65 0) (size 0.6 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.2))
+  (pad "3" smd roundrect (at -0.65 0.5) (size 0.6 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.2))
+  (pad "4" smd roundrect (at 0.45 0.5) (size 1 0.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "5" smd roundrect (at 0.45 0) (size 1 0.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "6" smd roundrect (at 0.45 -0.5) (size 1 0.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (fp_line
+    (start -1.2 -1)
+    (end -1.2 1)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "31665a77-c313-47d8-a4aa-210c9511e12a")
+  )
+  (fp_line
+    (start -1.2 1)
+    (end 1.2 1)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "dbe2a4df-9582-43b8-9ac0-d0d929f4bf13")
+  )
+  (fp_line
+    (start 1.2 1)
+    (end 1.2 -1)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "28139342-63b6-4cbf-bbcd-9e88dcc09309")
+  )
+  (fp_line
+    (start 1.2 -1)
+    (end -1.2 -1)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "beee8524-19a1-44ea-b375-051abf172952")
+  )
+  (fp_line
+    (start -0.93 -0.9)
+    (end -0.42 -0.9)
+    (stroke
+      (width 0.13)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "b9ffabd9-f9ab-4c02-8cf8-b14670cabd3d")
+  )
+  (fp_line
+    (start -0.7 0.9)
+    (end 0.7 0.9)
+    (stroke
+      (width 0.13)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "fca549fd-74b8-415e-8c0d-0ee208066bb8")
+  )
+  (fp_line
+    (start -0.75 -0.4)
+    (end -0.4 -0.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "ca5cfa20-9799-4a9b-ba17-ade806145d97")
+  )
+  (fp_line
+    (start -0.4 -0.75)
+    (end 0.75 -0.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "a34e7b01-f2bc-448a-bbd9-a24a5e39b80f")
+  )
+  (fp_line
+    (start 0.75 -0.75)
+    (end 0.75 0.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "b293b88c-199e-4574-99c4-a466fb8f573a")
+  )
+  (fp_line
+    (start 0.75 0.75)
+    (end -0.75 0.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "3ce0e746-27a6-44c2-affe-421a9860da9f")
+  )
+  (fp_line
+    (start -0.75 0.75)
+    (end -0.75 -0.4)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "b823825f-66bb-45a1-a590-712e2c6ba601")
+  )
+  (fp_text reference "REF**" (at 0.0000 -1.8750 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "Texas_DMQ0006A" (at 0.0000 1.8750 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/TI-DMQ0006A.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

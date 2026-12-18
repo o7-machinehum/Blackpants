@@ -1,0 +1,122 @@
+(footprint "Vishay_WSL0603"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Vishay WSL0603 power metal strip, 10 to 100 mOhm. Drawing 30100, recommended 0.040 inch lands and 0.020 inch gap.")
+  (attr smd)
+  (pad "1" smd roundrect (at -0.762 0) (size 1.016 1.016) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.07874016))
+  (pad "2" smd roundrect (at 0.762 0) (size 1.016 1.016) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.07874016))
+  (fp_line
+    (start -1.51 -0.755)
+    (end 1.51 -0.755)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "2a64ffeb-897a-4663-bfff-468ec7b8d391")
+  )
+  (fp_line
+    (start 1.51 -0.755)
+    (end 1.51 0.755)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "f4d455fa-fc63-4186-937c-27a16d305373")
+  )
+  (fp_line
+    (start 1.51 0.755)
+    (end -1.51 0.755)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "f5012098-0234-4fae-9926-284aadbcb178")
+  )
+  (fp_line
+    (start -1.51 0.755)
+    (end -1.51 -0.755)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "953559fc-9ca3-498f-a0c1-997ea3117447")
+  )
+  (fp_line
+    (start -0.205 -0.729)
+    (end 0.205 -0.729)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "55183247-cd1e-4b8a-8efe-6affb4f4e028")
+  )
+  (fp_line
+    (start -0.205 0.729)
+    (end 0.205 0.729)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "11460e98-940c-4b7c-9be1-9c7b33af3d0d")
+  )
+  (fp_line
+    (start -0.76 -0.38)
+    (end 0.76 -0.38)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "4a6be460-7efc-44fb-885e-379be2ca2b5c")
+  )
+  (fp_line
+    (start 0.76 -0.38)
+    (end 0.76 0.38)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "76e012b5-bae2-4f5e-b03d-b38724653477")
+  )
+  (fp_line
+    (start 0.76 0.38)
+    (end -0.76 0.38)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "a7d59637-615a-4fff-92a6-f750fe154e47")
+  )
+  (fp_line
+    (start -0.76 0.38)
+    (end -0.76 -0.38)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "aaf4aedb-16ad-4958-872c-eb79641b819a")
+  )
+  (fp_text reference "REF**" (at 0.0000 -1.7580 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "Vishay_WSL0603" (at 0.0000 1.7580 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/Vishay-WSL0603.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

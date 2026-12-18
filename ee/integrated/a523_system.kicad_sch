@@ -5,8 +5,11 @@
 	(uuid "ad8fb905-cd17-5aea-abbf-45325397e121")
 	(paper "A4")
 	(title_block
-		(title "A523 - clocks, reset and boot controls")
-		(rev "A523 capture")
+		(title "Blackpants / System clocks, reset and FEL")
+		(rev "D3-01")
+	
+		(company "Rootkit Labs")
+		(date "2026-12-16")
 	)
 	(lib_symbols
 		(symbol "A523:A523"

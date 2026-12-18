@@ -5,9 +5,9 @@
 	(uuid "c85c9c3b-3a63-4c24-9a1b-7279ed92d087")
 	(paper "A4")
 	(title_block
-		(title "Blackpants")
-		(date "2025-09-18")
-		(rev "R0.1")
+		(title "Blackpants / Keyboard lighting")
+		(date "2026-12-16")
+		(rev "D3-01")
 		(company "Rootkit Labs")
 	)
 	(lib_symbols

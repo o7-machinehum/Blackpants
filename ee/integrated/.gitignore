@@ -19,6 +19,11 @@ fp-info-cache
 ~*.lck
 \#auto_saved_files#
 
+# Local analysis and assembly script caches
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
 # Netlist files (exported from Eeschema)
 *.net
 
@@ -29,7 +34,16 @@ fp-info-cache
 # Exported local prod files
 production/
 *.csv
+!/assembly/*.csv
+!/DDR3L/routes.csv
+!/capture/rail_offsets.csv
+!/capture/ldo_offsets.csv
 !/layout/key-matrix.csv
+!/layout/pairs.csv
+!/layout/pair-spacing.csv
+!/layout/impedance.csv
+!/layout/planes.csv
+!/layout/ground-access.csv
 !/layout/models.csv
 !/layout/tps61230-leads.csv
 !/step/cad-sources.csv

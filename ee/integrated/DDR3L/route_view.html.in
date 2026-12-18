@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DDR3L copper · Blackpants D3-01</title>
+<style>
+:root {color-scheme:dark;--bg:#09141e;--panel:#122433;--line:#2b4253;--bright:#f0f6fc;--faint:#a7becd;--mint:#6befc6;--gold:#ffca73}
+* {box-sizing:border-box}
+body {background:var(--bg);color:var(--bright);font:15px/1.48 system-ui,sans-serif; margin:0}
+main {max-width:1660px;margin:auto;padding:28px clamp(14px,3.6vw,66px) 44px}
+header,.row,.toolbar,.key {display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+header {margin-bottom:21px}
+h1,h2,h3,p {margin:0}
+h1 {font-size:clamp(26px,2.7vw,40px);letter-spacing:-.037em;line-height:1.22;margin:5px 0 2px}
+h2 {font-size:22px;letter-spacing:-.03em}
+h3 {font-size:13px;color:var(--faint);font-weight:500}
+.eyebrow {font-size:12px;letter-spacing:.15em;font-weight:700;color:var(--mint)}
+small,.note {font-size:13px;color:var(--faint)}
+.warn {color:var(--gold)}
+.card,.surface {border-radius:14px;background:var(--panel);border:1px solid var(--line);overflow:hidden}
+button,input,select {font:inherit;background:#172d3d;color:inherit;border:1px solid #3d5868;border-radius:7px;padding:6px 10px;min-height:36px}
+button,select {cursor:pointer}
+button:hover,select:hover,button:focus-visible,input:focus-visible {border-color:var(--mint)}
+button[aria-pressed=true] {background:#174941;color:#cefff1;border-color:#49bda3}
+select {min-width:126px}
+.views {display:grid;grid-template-columns:minmax(0,1fr) minmax(272px,21%);gap:16px;align-items:start}
+.toolbar {padding:12px 15px}
+.toolbar .row {gap:5px}
+.key {justify-content:start;gap:10px 18px;margin-top:6px;font-size:13px;color:var(--faint)}
+.key i {width:17px;height:3px;display:inline-block;vertical-align:middle;margin:0 7px 2px 0;border-radius:5px;background:var(--c)}
+.key span {white-space:nowrap}
+.surface {border-radius:0;border-width:1px 0;background:#091722;position:relative}
+svg {width:100%;height:clamp(390px,47vw,69vh);display:block;touch-action:none;cursor:grab}
+svg.drag {cursor:grabbing}
+svg line,svg path {stroke-linecap:round;stroke-linejoin:round}
+.route {cursor:pointer}
+#hover {pointer-events:none;position:absolute;padding:5px 9px;background:#061017e8;border-radius:5px;font:13px ui-monospace,monospace}
+.caption {padding:11px 15px 14px}
+#focus {padding:16px}
+.readout {border-bottom:1px solid var(--line);padding:10px 0 13px}
+.readout:last-child {border:0}
+.readout .row {align-items:baseline}
+.lg {font-size:26px;letter-spacing:-.035em;font-weight:660;font-variant-numeric:tabular-nums}
+.lg small {color:inherit;font-weight:500;font-size:.6em}
+.meter {margin:10px 0 8px;display:flex;overflow:hidden;background:#091722;height:7px;border-radius:5px}
+#delta {padding-top:12px}
+#delta p {font-variant-numeric:tabular-nums;font-size:14px}
+#delta button {width:100%;margin-top:10px}
+.fine {color:var(--faint);font-size:13px;line-height:1.55;max-width:77ch}
+#checks {padding:19px;margin-top:18px}
+#checks .cols {display:grid;grid-template-columns:1fr 1fr;gap:7px 28px}
+.check {display:grid;grid-template-columns:minmax(85px,1.3fr) minmax(70px,1fr) 150px;align-items:center;text-align:left;gap:13px;width:100%;border-width:0 0 1px;border-radius:0;padding:8px 0;background:none;border-color:var(--line)}
+.check b {font-size:14px;font-weight:560}
+.check:hover {background:#193547}
+.check small {display:block;font-size:12px}
+.check .num {text-align:right;white-space:nowrap;font:13px ui-monospace,monospace}
+.check .rail {height:5px;background:#294455;border-radius:30px}
+.rail i {display:block;background:#86b9eb;border-radius:30px;height:100%}
+#checks .row {padding-bottom:11px}
+footer {margin-top:18px;display:grid;gap:12px;grid-template-columns:1fr 1fr}
+footer p {padding:0 4px}
+#mode {min-width:105px}
+#select {min-width:110px}
+#zoomout,#zoomin {width:37px;padding-inline:0;font-size:18px;line-height:1}
+@media(max-width:1080px){.views {grid-template-columns:1fr}#focus {display:flex;flex-wrap:wrap;align-items:start;gap:15px}#focus>section {flex:1 1 210px;border:0;padding:0}#checks .cols {grid-template-columns:1fr 1fr;gap:6px 20px}.check {grid-template-columns:1fr 135px}.rail {display:none}}
+@media(max-width:785px){#checks .cols,footer {grid-template-columns:1fr}main {padding-top:16px}.toolbar {padding:10px}#checks {padding:15px}svg {height:56vh} #focus>section {flex-basis:42%} .lg {font-size:22px}.toolbar .row {gap:4px}.toolbar button {font-size:14px}.toolbar select {min-width:0;max-width:110px}.check {grid-template-columns:1.1fr .7fr 146px}.rail {display:block}}
+@media(max-width:490px){.check {grid-template-columns:1fr 125px}.rail {display:none}.check .num {font-size:12px}#focus>section {flex-basis:100%}.caption {padding:10px}svg {height:48vh}}
+</style>
+<main>
+<header><div><div class="eyebrow">BLACKPANTS &nbsp;/&nbsp; D3-01 &nbsp;·&nbsp; A523</div>
+<h1>DDR3L copper paths</h1>
+<p class="note">79 routes from U201 to the SO-DIMM · Measurements from the plotted Gerber and drill files</p></div>
+<span class="note warn">Carrier geometry only · Hardware validation pending</span></header>
+<div class="views">
+<div class="card">
+<div class="toolbar">
+<div class="row"><select id="group" aria-label="Signal group"></select>
+<select id="select" aria-label="Signal"></select>
+<button id="mode" title="Switch between the selected pair, its group and all routing layers">Group</button>
+</div>
+<div class="row"><button id="flip" aria-pressed="false">Flip</button>
+<button id="zoomout" title="Zoom out" aria-label="Zoom out">−</button>
+<button id="zoomin" title="Zoom in" aria-label="Zoom in">+</button>
+<button id="fit" title="Center both endpoints">Fit path</button><button id="all">Overview</button></div></div>
+<div class="surface">
+<svg id="map" aria-label="Measured routes, controller balls and memory connector contacts" xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="dots" width="1" height="1" patternUnits="userSpaceOnUse"><circle cx=".02" cy=".02" r=".026" fill="#254254"/></pattern></defs>
+<rect x="-900" y="-900" width="1800" height="1800" fill="url(#dots)"/>
+<g id="plane"></g>
+</svg>
+<span hidden id="hover"></span></div>
+<div class="caption">
+<div class="row"><span id="direction" class="note"></span><small>Drag to pan · Scroll to zoom · Select a trace</small></div>
+<div class="key" id="key"></div>
+</div>
+</div>
+<aside id="focus" class="card" aria-live="polite"></aside>
+</div>
+<div class="card" id="checks">
+<div class="row"><div><h2>Measured length differences</h2>
+<p class="fine">Select a comparison to see both traces. Each bar shows how much of the target is used.</p></div><small>Difference / target in mm</small></div>
+<div class="cols"></div>
+</div>
+<footer>
+<p class="fine">Length follows the centerline of each plotted track. Via length runs between the copper midplanes used by that signal. The dotted bridges mark series links. Their body spans, unused via stubs, socket contacts, module traces and silicon packages are excluded from the lengths.</p>
+<p class="fine">Targets follow table 5.2 of the A523 DRAM layout guide. Final matching also needs pin delay and signal integrity checks. The board view shows route geometry and signal pads. Adjacent nets, plane fills, bypass capacitors and pull resistor branches are hidden.</p>
+</footer>
+</main>
+<script>
+"use strict";
+const {paths,pads,checks}=@@GERBER@@;
+const $=id=>document.getElementById(id), svg=$("map"), plane=$("plane"), sel=$("select");
+const mint="#6befc6",gold="#ffca73", colors={"0":"#ff937e","2":"#a99bfd","5":"#76c0ff","7":"#78ddba","-1":"#edd69b","-2":"#eeeeef"};
+const names={"0":"F.Cu","2":"In2.Cu","5":"In5.Cu","7":"B.Cu","-1":"Via","-2":"Link"};
+const sorted=Object.keys(paths).sort((a,b)=>a.localeCompare(b,"en",{numeric:true}));
+const h=(tag,attrs={},body="")=>"<"+tag+" "+Object.entries(attrs).map(([k,v])=>k+'="'+v+'"').join(" ")+">"+body+"</"+tag+">";
+const opt=v=>h("option",{value:v},v);
+const line=(x,y,a,b,c,w)=>h("line",{x1:x,y1:y,x2:a,y2:b,stroke:c,"stroke-width":w});
+const ink=(c,t)=>h("span",{},h("i",{style:"--c:"+c})+t);
+const fixed=(num,n=3)=>Number(num).toFixed(n);
+const groupOrder=["Clock","Byte 0","Byte 1","Byte 2","Byte 3","Address","Control","SPD"];
+$("group").innerHTML=groupOrder.map(opt).join("");
+let primary="DQS0P",secondary=paths[primary].compare,mode=0,front=true;
+const label=["Pair ⇥","Group ⇥","Layers ⇥"];
+let rect=[0,0,65,40], base="";
+function padShapes(){
+    const a=[];
+    for (let [p,[x,y]] of Object.entries(pads.U201)) a.push(h("circle",{cx:x,cy:y,r:.135,fill:"#596e7e"}));
+    for (let [p,[x,y]] of Object.entries(pads.J301)) a.push(h("rect",{x:x-.175,y:y-1,width:.35,height:2,rx:.02,fill:"#51687c"}));
+    base=h("g",{},a.join(""));
+}
+function limits(which) {
+    const pts=which.flatMap(k=>paths[k].segments.flatMap(([l,x,y,a,b])=>[[x,y],[a,b]]));
+    const xx=pts.map(p=>p[0]), yy=pts.map(p=>p[1]), x=Math.min(...xx),y=Math.min(...yy);
+    const x2=Math.max(...xx),y2=Math.max(...yy);
+    rect=[x-2.1,y-2.2,x2-x+4.2,y2-y+4.4]; camera();
+}
+function camera(){
+    svg.setAttribute("viewBox",rect.join(" "));
+    plane.setAttribute("transform",front?"":"translate("+(2*rect[0]+rect[2])+" 0) scale(-1 1)");
+}
+function setCamera(){
+    if(mode===2) return limits(sorted);
+    limits(mode===1?sorted.filter(q=>paths[q].group===paths[primary].group):[primary,secondary].filter(Boolean));
+}
+function route(k,style,c,bg=false){
+    const d=paths[k];
+    let content="";
+    for (let [l,x,y,a,b,w,len] of d.segments){
+        const col=style===2?colors[l]:c;
+        if(l===-1)content+=h("circle",{cx:x,cy:y,r:.14,fill:"#07121f",stroke:col,"stroke-width":.074});
+        else if(l===-2)content+=h("line",{x1:x,y1:y,x2:a,y2:b,stroke:col,"stroke-width":.093,"stroke-dasharray":".12 .15"});
+        else content+=line(x,y,a,b,col,w);
+    }
+    if(!bg){
+        let [x,y]=pads.U201[d.ball], [a,b]=pads.J301[d.pin];
+        content+=h("circle",{cx:x,cy:y,r:.135,fill:c});
+        content+=h("rect",{x:a-.175,y:b-1,width:.35,height:2,rx:.03,fill:c});
+    }
+    return h("g",{"data-net":k,"class":"route",opacity:bg?.39:1},content);
+}
+function card(k,c){
+    const d=paths[k],stats={};
+    for(let [l,x,y,a,b,w,len] of d.segments)if(l!==-2)stats[l]=(stats[l]||0)+len;
+    let out='<section class="readout"><div class="row"><h2 style="color:'+c+'">'+k+'</h2><span class="lg">'+fixed(d.length,4)+' <small>mm</small></span></div>';
+    out+='<p class="note">U201.'+d.ball+" → J301."+d.pin+(d.links?" via "+d.links:"")+'</p><div class="meter">';
+    for(let [l,len]of Object.entries(stats))out+=h("div",{title:names[l]+" · "+fixed(len)+" mm",style:"background:"+colors[l]+";width:"+(100*len/d.length)+"%"});
+    out+="</div>";
+    for(let [l,len]of Object.entries(stats)){
+        let title=l==="-1"?d.viaCount+(d.viaCount===1?" via":" vias"):names[l];
+        out+='<div class="row note">'+ink(colors[l],title)+"<span>"+fixed(len)+" mm</span></div>";
+    }
+    if(!d.viaCount)out+='<div class="note">No vias</div>';
+    return out+"</section>";
+}
+function render(reset=false){
+    const group=paths[primary].group;
+    $("group").value=group;
+    sel.innerHTML=sorted.filter(k=>paths[k].group===group).map(opt).join("");sel.value=primary;
+    $("mode").textContent=label[mode];
+    $("flip").setAttribute("aria-pressed",String(!front));
+    $("direction").textContent=(front?"Viewed through the front":"Rear view")+" · 1 mm grid";
+    let others="",sameGroup="",active="";
+    for(let k of sorted){
+        if(k===primary||k===secondary)continue;
+        if(mode===1 && paths[k].group===group)sameGroup+=route(k,1,"#85b8e6");
+        else if(mode===2)others+=route(k,2,"#91b4c6",true);
+        else others+=route(k,0,"#36566a",true);
+    }
+    if(secondary)active+=route(secondary,mode,gold);
+    active+=route(primary,mode,mint);
+    plane.innerHTML=base+others+sameGroup+active;
+    $("key").innerHTML=mode===2?[0,2,5,7].map(l=>ink(colors[l],names[l])).join(""):ink(mint,primary)+(secondary?ink(gold,secondary):"")+(mode===1?ink("#85b8e6",group):"");
+    let panel=card(primary,mint);
+    if(secondary){
+        const diff=paths[primary].length-paths[secondary].length;
+        panel+=card(secondary,gold)+'<section id="delta"><h3>Carrier mismatch</h3><div class="lg">'+fixed(Math.abs(diff),5)+' <small>mm</small></div><p class="note">'+(Math.abs(diff)>.000002?(diff>0?primary:secondary)+" is longer":"Same routed length")+'</p><button id="swap">Swap traces</button></section>';
+    }
+    $("focus").innerHTML=panel;
+    if ($("swap"))$("swap").onclick=()=>{[primary,secondary]=[secondary,primary];render()};
+    if(reset)setCamera();else camera();
+}
+function choose(n,other,fit=true){
+    primary=n;secondary=other===undefined?paths[n].compare:other;
+    render(fit);
+}
+function zoom(factor,x,y){
+    if(rect[2]*factor<1.6||rect[2]*factor>205)return;
+    x=x??rect[0]+rect[2]/2;y=y??rect[1]+rect[3]/2;
+    rect=[x+(rect[0]-x)*factor,y+(rect[1]-y)*factor,rect[2]*factor,rect[3]*factor];camera();
+}
+const mouse=ev=>new DOMPoint(ev.clientX,ev.clientY).matrixTransform(svg.getScreenCTM().inverse());
+let drag=null;
+svg.onpointerdown=ev=>{
+    const k=ev.target.closest("[data-net]")?.dataset.net;
+    drag=[ev.clientX,ev.clientY,[...rect],svg.getScreenCTM().a,k];
+    svg.setPointerCapture(ev.pointerId);svg.classList.add("drag");
+};
+svg.onpointermove=ev=>{
+    const k=ev.target.closest("[data-net]")?.dataset.net;
+    $("hover").hidden=Boolean(drag)||!k;
+    if(drag){
+        const [x,y,box,scale]=drag;
+        rect[0]=box[0]+(x-ev.clientX)/scale*(front?1:-1);
+        rect[1]=box[1]+(y-ev.clientY)/scale;
+        camera();
+    }else if(k){
+        const r=svg.getBoundingClientRect();
+        $("hover").style.left=Math.min(r.width-95,ev.clientX-r.x+12)+"px";
+        $("hover").style.top=Math.max(0,ev.clientY-r.y-28)+"px";$("hover").textContent=k;
+    }
+};
+svg.onpointerup=ev=>{
+    if(drag&&drag[4]&&Math.hypot(ev.clientX-drag[0],ev.clientY-drag[1])<4)choose(drag[4],undefined,false);
+    svg.onpointercancel();
+};
+svg.onpointercancel=()=>{drag=null;svg.classList.remove("drag");$("hover").hidden=true};
+svg.onpointerleave=()=>{$("hover").hidden=true};
+svg.addEventListener("wheel",ev=>{ev.preventDefault();const p=mouse(ev);zoom(ev.deltaY>0?1.22:1/1.22,front?p.x:2*rect[0]+rect[2]-p.x,p.y)}, {passive:false});
+$("group").onchange=()=>choose(sorted.find(k=>paths[k].group===$("group").value));
+sel.onchange=()=>choose(sel.value);
+$("fit").onclick=setCamera;
+$("flip").onclick=()=>{front=!front;render()};
+$("zoomin").onclick=()=>zoom(1/1.4);
+$("zoomout").onclick=()=>zoom(1.4);
+$("all").onclick=()=>limits(sorted);
+$("mode").onclick=()=>{mode=(mode+1)%label.length;render(true)};
+for(let [title,left,right,diff,target]of checks){
+    const item=document.createElement("button");
+    item.className="check";item.innerHTML='<span><b>'+title+"</b><small>"+left+" / "+right+'</small></span><span class="rail"><i style="width:'+(100*diff/target)+'%"></i></span><span class="num">'+fixed(diff,5)+" / "+fixed(target)+"</span>";
+    item.onclick=()=>{mode=0;choose(left,right);svg.scrollIntoView({block:"center"})};
+    document.querySelector(".cols").appendChild(item);
+}
+padShapes();render(true);
+</script></html>

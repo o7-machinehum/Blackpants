@@ -1,0 +1,122 @@
+(footprint "L_Samsung_CIGT252010TM"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Samsung Electro-Mechanics CIGT252010TM, 2.5 x 2.0 x 1.0 mm shielded inductor. Recommended land pattern from series specification, page 1.")
+  (attr smd)
+  (pad "1" smd rect (at -1 0) (size 0.8 2) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (pad "2" smd rect (at 1 0) (size 0.8 2) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (fp_line
+    (start -1.65 -1.35)
+    (end 1.65 -1.35)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "fa824bd3-7eb2-42ef-a065-7ed324612b85")
+  )
+  (fp_line
+    (start 1.65 -1.35)
+    (end 1.65 1.35)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "ec853df1-9893-4544-97f8-15fabea7f5fd")
+  )
+  (fp_line
+    (start 1.65 1.35)
+    (end -1.65 1.35)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "192e08ed-243b-4357-b964-302c74b12b77")
+  )
+  (fp_line
+    (start -1.65 1.35)
+    (end -1.65 -1.35)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "c0c3dede-d893-4eb8-b04f-d0e4512ff5c3")
+  )
+  (fp_line
+    (start -1.28 -1.2)
+    (end 1.28 -1.2)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "96063077-3711-4eec-aa34-26727b333bd6")
+  )
+  (fp_line
+    (start -1.28 1.2)
+    (end 1.28 1.2)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "fc45ba79-bef1-4d06-84a5-689a271132a1")
+  )
+  (fp_line
+    (start -1.25 -1)
+    (end 1.25 -1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "aee601c2-20d1-4bb5-81de-5773c9753d4c")
+  )
+  (fp_line
+    (start 1.25 -1)
+    (end 1.25 1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "e82ca71b-5299-42d9-9614-90a07983f43a")
+  )
+  (fp_line
+    (start 1.25 1)
+    (end -1.25 1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "1c4ad074-cf6f-4984-b867-6d5658228af1")
+  )
+  (fp_line
+    (start -1.25 1)
+    (end -1.25 -1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "2fc78a03-6696-4348-bfc0-38a0f7d6fe63")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.2500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "L_Samsung_CIGT252010TM" (at 0.0000 2.2500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/Samsung-CIGT252010TM.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

@@ -5,8 +5,11 @@
 	(uuid "0a7049aa-bc2e-5abb-b62f-c8336a43fa06")
 	(paper "A4")
 	(title_block
-		(title "A523 - analog rails and boot selection")
-		(rev "A523 capture")
+		(title "Blackpants / Audio and boot straps")
+		(rev "D3-01")
+	
+		(company "Rootkit Labs")
+		(date "2026-12-16")
 	)
 	(lib_symbols
 		(symbol "A523:A523"
@@ -11221,7 +11224,7 @@
 		)
 		(uuid "24c3dcf4-84c8-534e-a68f-2ca2ed14424f")
 	)
-	(text "BOOT_ADC uses 10k and 3.9k for SD boot.\nDDR_ADC is 0.383 V. PH16 and PH17 low select set 1.\nUse SK hynix 16 Gb LPDDR4 settings.\nKeep unused audio and ADC functions disabled."
+	(text "BOOT_ADC sets SD boot. Keep R211 and R212 fitted.\nGPADC1 reads 0.608 V at 1.8 V AVCC.\nPH16 and PH17 low select DDR parameter set 2.\nRead SPD before DDR3L initialization."
 		(exclude_from_sim no)
 		(at 20.32 175.26 0)
 		(effects
@@ -14274,7 +14277,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.7k / 1%"
+		(property "Value" "5.1k / 1%"
 			(at 102.87 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14338,7 +14341,7 @@
 			)
 		)
 	
-		(property "LCSC" "C25885"
+		(property "LCSC" "C25905"
 			(at 99.06 149.86 0)
 			(hide yes)
 			(effects
@@ -14347,7 +14350,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF2701TCE"
+		(property "MPN" "0402WGF5101TCE"
 			(at 99.06 149.86 0)
 			(hide yes)
 			(effects

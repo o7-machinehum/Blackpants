@@ -1,0 +1,138 @@
+(footprint "TI_DCU0008A"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Texas Instruments DCU0008A, VSSOP-8. TI example land pattern, 0.85 x 0.30 mm, 3.10 mm row spacing, 0.50 mm pitch. https://www.ti.com/lit/ds/symlink/txu0202.pdf")
+  (attr smd)
+  (pad "1" smd roundrect (at -1.55 -0.75) (size 0.85 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.16666667))
+  (pad "2" smd roundrect (at -1.55 -0.25) (size 0.85 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.16666667))
+  (pad "3" smd roundrect (at -1.55 0.25) (size 0.85 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.16666667))
+  (pad "4" smd roundrect (at -1.55 0.75) (size 0.85 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.16666667))
+  (pad "5" smd roundrect (at 1.55 0.75) (size 0.85 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.16666667))
+  (pad "6" smd roundrect (at 1.55 0.25) (size 0.85 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.16666667))
+  (pad "7" smd roundrect (at 1.55 -0.25) (size 0.85 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.16666667))
+  (pad "8" smd roundrect (at 1.55 -0.75) (size 0.85 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.16666667))
+  (fp_line
+    (start -2.25 -1.35)
+    (end 2.25 -1.35)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "c09c6b2b-c7a2-459a-97a6-1be5c0223d09")
+  )
+  (fp_line
+    (start 2.25 -1.35)
+    (end 2.25 1.35)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "c69db635-32df-47ef-851c-aa088bcc634e")
+  )
+  (fp_line
+    (start 2.25 1.35)
+    (end -2.25 1.35)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "524b2d61-be5c-4e5b-83e5-aa1e75ad35d7")
+  )
+  (fp_line
+    (start -2.25 1.35)
+    (end -2.25 -1.35)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "7da9f46b-b9e8-49d1-b053-64476ecd68be")
+  )
+  (fp_line
+    (start -1.95 -1.17)
+    (end 1.17 -1.17)
+    (stroke
+      (width 0.125)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "d1853087-062c-431d-9c2c-a9f7e48a187a")
+  )
+  (fp_line
+    (start -1.17 1.17)
+    (end 1.17 1.17)
+    (stroke
+      (width 0.125)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "8e7b59ad-8b6e-45b6-b4b7-22375ed4fdf3")
+  )
+  (fp_line
+    (start -1.15 -0.54)
+    (end -0.69 -1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "40c8206a-8d6b-4ac9-80d3-669a4dc7e42a")
+  )
+  (fp_line
+    (start -0.69 -1)
+    (end 1.15 -1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "c0e04f57-1076-4caa-bd27-2fc05915f67c")
+  )
+  (fp_line
+    (start 1.15 -1)
+    (end 1.15 1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "2f7eb041-f94c-421b-b0a8-776d404b91c0")
+  )
+  (fp_line
+    (start 1.15 1)
+    (end -1.15 1)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "50f4467b-7f80-46f8-bf29-f6f3c9eac387")
+  )
+  (fp_line
+    (start -1.15 1)
+    (end -1.15 -0.54)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "9ac7b649-a591-4f42-a645-52dae83a96e7")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.1500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "TI_DCU0008A" (at 0.0000 2.1500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/VSSOP-8_2.3x2mm_P0.5mm.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

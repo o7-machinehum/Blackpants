@@ -1,0 +1,136 @@
+(footprint "TI_DDC0006A"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "TI SOT-23-THIN DDC0006A, 0.95 mm pitch, 1.10 x 0.60 mm lands spaced 2.70 mm centre to centre. https://www.ti.com/lit/ds/symlink/tps3700.pdf")
+  (attr smd)
+  (pad "1" smd roundrect (at -1.35 -0.95) (size 1.1 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.0833))
+  (pad "2" smd roundrect (at -1.35 0) (size 1.1 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.0833))
+  (pad "3" smd roundrect (at -1.35 0.95) (size 1.1 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.0833))
+  (pad "4" smd roundrect (at 1.35 0.95) (size 1.1 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.0833))
+  (pad "5" smd roundrect (at 1.35 0) (size 1.1 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.0833))
+  (pad "6" smd roundrect (at 1.35 -0.95) (size 1.1 0.6) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.0833))
+  (fp_line
+    (start -2.15 -1.8)
+    (end 2.15 -1.8)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "6bbfc1ec-5e71-4136-afff-cb042af3c935")
+  )
+  (fp_line
+    (start 2.15 -1.8)
+    (end 2.15 1.8)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "6995aaad-ea24-41c2-928e-4b1ec22290b1")
+  )
+  (fp_line
+    (start 2.15 1.8)
+    (end -2.15 1.8)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "2aff1c28-e91a-4805-971f-2b6a9f5096a1")
+  )
+  (fp_line
+    (start -2.15 1.8)
+    (end -2.15 -1.8)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "a781dcdf-cc60-4540-bdef-c44b61573da4")
+  )
+  (fp_line
+    (start -1.66 -1.58)
+    (end 0.85 -1.58)
+    (stroke
+      (width 0.14)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "cc8ea47f-c7fc-4248-b3e7-54341bb0e74a")
+  )
+  (fp_line
+    (start -0.85 1.58)
+    (end 0.85 1.58)
+    (stroke
+      (width 0.14)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "befe0d72-cbb2-4c5b-8132-97a974c773b4")
+  )
+  (fp_line
+    (start -0.8 -1.05)
+    (end -0.4 -1.45)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "29ae62f3-b9d1-4487-9cca-d108bf3ebb0d")
+  )
+  (fp_line
+    (start -0.4 -1.45)
+    (end 0.8 -1.45)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "90d47e78-bed2-4d8c-96e2-c06cc9c69102")
+  )
+  (fp_line
+    (start 0.8 -1.45)
+    (end 0.8 1.45)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "3afa201a-88be-49ea-9952-8a0a204c44fe")
+  )
+  (fp_line
+    (start 0.8 1.45)
+    (end -0.8 1.45)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "964c2779-f0b2-44ca-bc94-7b90b6be75a2")
+  )
+  (fp_line
+    (start -0.8 1.45)
+    (end -0.8 -1.05)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "e1a5ab2e-1af2-40f7-a6f0-bd708fdbabbe")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.5000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "TI_DDC0006A" (at 0.0000 2.5000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TSOT-23-6.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

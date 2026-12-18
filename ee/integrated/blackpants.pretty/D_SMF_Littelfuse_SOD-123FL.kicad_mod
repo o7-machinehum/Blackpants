@@ -1,0 +1,142 @@
+(footprint "D_SMF_Littelfuse_SOD-123FL"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Littelfuse SMF6.0A, SOD-123FL, land pattern 1.3 x 1.4 mm with 1.6 mm gap. Cathode at pad 1.")
+  (attr smd)
+  (pad "1" smd roundrect (at -1.45 0) (size 1.3 1.4) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.1))
+  (pad "2" smd roundrect (at 1.45 0) (size 1.3 1.4) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.1))
+  (fp_line
+    (start -2.4 -1.28)
+    (end 2.4 -1.28)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "94ec6b88-6555-499b-8229-4f06522a517e")
+  )
+  (fp_line
+    (start 2.4 -1.28)
+    (end 2.4 1.28)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "bd57e008-feea-4a00-9979-7899aa9f8b0e")
+  )
+  (fp_line
+    (start 2.4 1.28)
+    (end -2.4 1.28)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "3730bee0-3b04-4db9-8d25-9a7b7f4733a1")
+  )
+  (fp_line
+    (start -2.4 1.28)
+    (end -2.4 -1.28)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "153b1949-d676-4ae8-816e-2e5057d94831")
+  )
+  (fp_line
+    (start 1.46 -1.08)
+    (end -2.36 -1.08)
+    (stroke
+      (width 0.15)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "e17a646e-6683-4977-a2c2-82df7f4dc2cc")
+  )
+  (fp_line
+    (start -2.36 -1.08)
+    (end -2.36 1.08)
+    (stroke
+      (width 0.15)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "4219f64d-62b5-470b-a194-c57bf0e4db00")
+  )
+  (fp_line
+    (start -2.36 1.08)
+    (end 1.46 1.08)
+    (stroke
+      (width 0.15)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "02893fac-bc5a-49a5-a4b8-37b7e8e5d49f")
+  )
+  (fp_line
+    (start -1.4 -0.875)
+    (end 1.4 -0.875)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "f4d84ce1-17af-4009-8054-e703664e22eb")
+  )
+  (fp_line
+    (start 1.4 -0.875)
+    (end 1.4 0.875)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "b4638144-2ba2-45fc-bec6-f62ab370728c")
+  )
+  (fp_line
+    (start 1.4 0.875)
+    (end -1.4 0.875)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "73a310da-6f58-4ea4-b963-24e807ac6b02")
+  )
+  (fp_line
+    (start -1.4 0.875)
+    (end -1.4 -0.875)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "a0331bce-3672-45b3-9d81-102567c7599c")
+  )
+  (fp_line
+    (start -1.04 -0.875)
+    (end -1.04 0.875)
+    (stroke
+      (width 0.22)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "28f5e7d4-be4c-4fd6-ae1a-31bb5a7aacb5")
+  )
+  (fp_text reference "REF**" (at 0.0000 -1.9500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "D_SMF_Littelfuse_SOD-123FL" (at 0.0000 1.9500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123F.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

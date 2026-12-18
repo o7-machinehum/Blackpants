@@ -5,8 +5,11 @@
 	(uuid "e24f5ec2-83fe-5a02-9b7f-1bf2df95ede5")
 	(paper "A4")
 	(title_block
-		(title "A523 - Wi-Fi, Bluetooth and DDR strap GPIO")
-		(rev "A523 capture")
+		(title "Blackpants / Radio and board ID pins")
+		(rev "D3-01")
+	
+		(company "Rootkit Labs")
+		(date "2026-12-16")
 	)
 	(lib_symbols
 		(symbol "A523:A523"
@@ -11663,7 +11666,7 @@
 		)
 		(uuid "047add65-2f02-5661-ba19-9799f366ab2b")
 	)
-	(text "PG uses 3.3 V SDIO and UART in mux 2. PH uses 3.3 V controls.\nKeep PG9 as an input. Do not drive a grounded module pad.\nPH16 and PH17 low with GPADC1 select parameter set 1.\nUse H9HCNNNBKUMLXR-NEE timings."
+	(text "PG uses 3.3 V SDIO and UART in mux 2. PH uses 3.3 V controls.\nKeep PG9 as an input. The module grounds that pad.\nR204 and R205 hold PH16 and PH17 low. Omit R206 and R207.\nUse GPADC1 to identify D3-01. Read SPD at 0x50 on TWI4."
 		(at 20.32 160.02 0)
 		(effects
 			(font
@@ -14665,7 +14668,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "888f0284-4775-4a74-a092-98fdcb4b2fd7")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR09100"
 			(at 48.26 76.2 0)
 			(hide yes)
 			(effects
@@ -14712,7 +14715,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/7b29c749-8ab5-43b5-aee9-52b112811e58"
-					(reference "#PWR01")
+					(reference "#PWR09100")
 					(unit 1)
 				)
 			)
@@ -14726,7 +14729,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "eb3106ed-5c87-4227-847f-297925c6e77b")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR09109"
 			(at 33.02 83.82 0)
 			(hide yes)
 			(effects
@@ -14773,7 +14776,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/7b29c749-8ab5-43b5-aee9-52b112811e58"
-					(reference "#PWR02")
+					(reference "#PWR09109")
 					(unit 1)
 				)
 			)

@@ -1,0 +1,7 @@
+layer,area,face_regions,face_barrels,longest_mm,x_mm,y_mm
+F.Cu,Full face,31,744,13.94,57.8,144.78
+F.Cu,Keyboard end,31,744,13.94,57.8,144.78
+F.Cu,Near DQ8,31,744,6.07,80.76,49.54
+B.Cu,Full face,40,744,13.91,43.78,126.72
+B.Cu,Keyboard end,40,744,13.91,43.78,126.72
+B.Cu,Near DSI,40,744,8.84,63.36,62.34

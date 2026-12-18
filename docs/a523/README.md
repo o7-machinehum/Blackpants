@@ -1,6 +1,6 @@
 # A523 redesign reference documents
 
-Downloaded on 2026-09-08 to support the proposed A33-to-A523 redesign in
+Downloaded on 2026-09-08 to support the A33-to-A523 redesign in
 `ee/integrated/`. Parts and the integrated schematic are described in
 [the capture notes](../../ee/integrated/capture/README.md).
 
@@ -66,15 +66,16 @@ There are now 95 source files in the manifest.
 | [AXP323 datasheet V1.1](pmu_xpowers/AXP323_Datasheet_V1.1_en.pdf) | 31 pages, English. |
 | [AXP717B datasheet V1.0](pmu_xpowers/AXP717B_Datasheet_V1.0_en.pdf) | 40 pages, English; alternate PMIC reference. |
 
-## Remaining design inputs
+## Active board
 
-The A523 datasheet identifies a 522-ball, 15 x 15 mm FCCSP package with 0.5 mm
-pitch. The reference templates provide a starting point for package escape and
-memory routing, but do not establish that the existing Blackpants stackup or
-placement can be retained.
+Blackpants D3-01 uses a 522-ball, 15 × 15 mm A523 with 0.5 mm pitch.
+The original layouts in this archive provide pin, bypass, routing and
+initialization references. Their LPDDR4 templates describe another
+memory interface.
 
-The schematic uses Nanya 2GB LPDDR4 and retains the existing product peripherals.
-Exact PMIC factory configuration, whole-system power/thermal limits, cell/NTC
-selection, bootloader DRAM initialization, mechanical constraints, and a
-fabricator-supported stackup/via geometry remain design inputs. See the capture
-notes for the current status. ERC/DRC alone do not validate those requirements.
+The [active eight-layer board](../../ee/integrated/README.md) connects
+four byte lanes to an unmodified [DDR3L SO-DIMM](../../ee/integrated/DDR3L/README.md).
+The vendor support list does not establish compatibility with this
+configuration. See the [power sequence](../../ee/integrated/capture/power.md)
+for the required PMIC factory settings, and the [assembly notes](../../ee/integrated/assembly/README.md)
+for the process and qualification work still open.

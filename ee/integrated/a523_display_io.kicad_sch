@@ -5,8 +5,10 @@
 	(uuid "18804726-9400-59ea-b534-77f6e322e1c2")
 	(paper "A4")
 	(title_block
-		(title "A523 - DSI display IO")
-		(rev "A523 capture")
+		(title "Blackpants / MIPI DSI interface")
+		(rev "D3-01")
+		(company "Rootkit Labs")
+		(date "2026-12-16")
 	)
 	(lib_symbols
 		(symbol "A523:A523"
@@ -11282,10 +11284,6 @@
 		(uuid "25e6af4a-9937-5e29-a6f8-00013b600452")
 	)
 	(no_connect
-		(at 123.19 120.65)
-		(uuid "307e0217-8569-53cc-9139-ad375137a758")
-	)
-	(no_connect
 		(at 123.19 90.17)
 		(uuid "30fc133f-065b-5bb8-8080-99c23a2bf154")
 	)
@@ -11320,10 +11318,6 @@
 	(no_connect
 		(at 123.19 115.57)
 		(uuid "65e1cf17-3296-5d21-a990-1b4992e633a6")
-	)
-	(no_connect
-		(at 123.19 87.63)
-		(uuid "6e74ebe3-46fa-5b5e-8127-8d03b9d455cb")
 	)
 	(no_connect
 		(at 184.15 92.71)
@@ -11397,6 +11391,10 @@
 		(at 184.15 100.33)
 		(uuid "f62f358f-7829-5735-867e-03ab682f0660")
 	)
+	(no_connect
+		(at 123.19 87.63)
+		(uuid "86dd804d-dcd4-4335-915f-c46821505ee6")
+	)
 	(wire
 		(pts
 			(xy 222.25 99.06)
@@ -11407,28 +11405,6 @@
 			(type default)
 		)
 		(uuid "022ac493-1c49-5146-a8fa-bf91c00c216a")
-	)
-	(wire
-		(pts
-			(xy 113.03 128.27)
-			(xy 113.03 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06f83cfc-39e7-4d04-a75c-5711d601f8a1")
-	)
-	(wire
-		(pts
-			(xy 113.03 130.81)
-			(xy 123.19 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0dfecd27-a9b5-48e4-b56b-41265cd3ecf0")
 	)
 	(wire
 		(pts
@@ -11451,17 +11427,6 @@
 			(type default)
 		)
 		(uuid "44a3bcf2-fc4c-5557-ac9b-ec0c26c83e00")
-	)
-	(wire
-		(pts
-			(xy 118.11 124.46)
-			(xy 118.11 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "508ed882-c185-4339-ad9e-d021f8291251")
 	)
 	(wire
 		(pts
@@ -11639,6 +11604,34 @@
 		)
 		(uuid "fdab39f2-6eec-4697-9b09-f1b42a60ebd6")
 	)
+	(wire
+		(pts
+			(xy 123.19 120.65)
+			(xy 109.22 120.65)
+		)
+		(uuid "35afe7ed-5d63-4d8f-ae8a-39a50760b173")
+	)
+	(wire
+		(pts
+			(xy 118.11 127)
+			(xy 118.11 128.27)
+		)
+		(uuid "493afbd8-9133-469e-ad60-2628e0690a0b")
+	)
+	(wire
+		(pts
+			(xy 106.68 129.54)
+			(xy 106.68 130.81)
+		)
+		(uuid "5e63d4e3-3c32-4b77-baa1-0e5b0d7088bf")
+	)
+	(wire
+		(pts
+			(xy 106.68 130.81)
+			(xy 123.19 130.81)
+		)
+		(uuid "4e5d8ddf-575f-480b-830c-d992729a19d8")
+	)
 	(label "DSI.D0N"
 		(at 121.92 69.85 180)
 		(effects
@@ -11699,6 +11692,17 @@
 		)
 		(uuid "dda6e3e9-d306-46e8-96bc-9790a8e3a5f2")
 	)
+	(global_label "CHARGE_EN"
+		(shape output)
+		(at 109.22 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0f044dc0-41f6-4528-96d0-a64664d0b407")
+	)
 	(hierarchical_label "DSI{DSI}"
 		(shape bidirectional)
 		(at 93.98 58.42 180)
@@ -11712,7 +11716,7 @@
 	)
 	(symbol
 		(lib_id "A523Power:VCC_3V3")
-		(at 118.11 124.46 0)
+		(at 118.11 127 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -11720,7 +11724,7 @@
 		(dnp no)
 		(uuid "0c3a3469-be39-5646-811c-c5ff578299e0")
 		(property "Reference" "#PWR0180313568"
-			(at 118.11 124.46 0)
+			(at 118.11 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11731,7 +11735,7 @@
 			)
 		)
 		(property "Value" "VCC_3V3"
-			(at 118.364 120.904 0)
+			(at 118.364 123.444 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11741,7 +11745,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 118.11 124.46 0)
+			(at 118.11 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11751,7 +11755,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 124.46 0)
+			(at 118.11 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11761,7 +11765,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 118.11 124.46 0)
+			(at 118.11 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12000,8 +12004,6 @@
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "25V"
 			(at 276.86 102.87 0)
 			(hide yes)
@@ -12026,23 +12028,6 @@
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "ccd2d6cf-baee-4538-8dc8-76a1f8bcd535")
-		)
-		(pin "2"
-			(uuid "d1aa8fdc-00df-4be4-acf2-dafdfd7c5879")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/9a57dc4c-c52c-4694-b419-f0eeecdbb748"
-					(reference "C265")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C76939"
 			(at 273.05 101.6 0)
 			(hide yes)
@@ -12069,7 +12054,24 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "ccd2d6cf-baee-4538-8dc8-76a1f8bcd535")
+		)
+		(pin "2"
+			(uuid "d1aa8fdc-00df-4be4-acf2-dafdfd7c5879")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/9a57dc4c-c52c-4694-b419-f0eeecdbb748"
+					(reference "C265")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 217.17 68.58 0)
@@ -12207,8 +12209,24 @@
 				)
 			)
 		)
-		
-		
+		(property "MPN" "A523"
+			(at 153.67 69.85 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Allwinner"
+			(at 153.67 69.85 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(body_style 1)
 		(in_pos_files yes)
 		(pin "A24"
@@ -13785,25 +13803,7 @@
 				)
 			)
 		)
-	
-		(property "MPN" "A523"
-			(at 153.67 69.85 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Allwinner"
-			(at 153.67 69.85 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "A523Power:VCC_1V8")
 		(at 222.25 96.52 0)
@@ -13880,7 +13880,7 @@
 	)
 	(symbol
 		(lib_id "A523Power:VCC_1V8")
-		(at 113.03 128.27 0)
+		(at 106.68 129.54 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -13888,7 +13888,7 @@
 		(dnp no)
 		(uuid "b796e54b-5c09-53ff-a265-8c353d8cf7c2")
 		(property "Reference" "#PWR0853362114"
-			(at 113.03 128.27 0)
+			(at 106.68 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13899,7 +13899,7 @@
 			)
 		)
 		(property "Value" "VCC_1V8"
-			(at 113.03 124.46 0)
+			(at 106.68 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13909,7 +13909,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 113.03 128.27 0)
+			(at 106.68 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13919,7 +13919,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 128.27 0)
+			(at 106.68 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13929,7 +13929,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 113.03 128.27 0)
+			(at 106.68 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14019,8 +14019,6 @@
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "25V"
 			(at 226.06 102.87 0)
 			(hide yes)
@@ -14045,23 +14043,6 @@
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "c1941d30-e580-4088-848a-76f955623ad0")
-		)
-		(pin "2"
-			(uuid "82122799-4125-441c-b4f1-295264c2221f")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/9a57dc4c-c52c-4694-b419-f0eeecdbb748"
-					(reference "C264")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C76939"
 			(at 222.25 101.6 0)
 			(hide yes)
@@ -14088,7 +14069,24 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "c1941d30-e580-4088-848a-76f955623ad0")
+		)
+		(pin "2"
+			(uuid "82122799-4125-441c-b4f1-295264c2221f")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/9a57dc4c-c52c-4694-b419-f0eeecdbb748"
+					(reference "C264")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 232.41 63.5 0)
@@ -14156,8 +14154,6 @@
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "25V"
 			(at 236.22 64.77 0)
 			(hide yes)
@@ -14182,23 +14178,6 @@
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "78283e4d-f3a9-4afa-8f63-6a233b70eac2")
-		)
-		(pin "2"
-			(uuid "20825c71-e6e0-49ac-b9b5-088a3f852b4c")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/9a57dc4c-c52c-4694-b419-f0eeecdbb748"
-					(reference "C263")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C76939"
 			(at 232.41 63.5 0)
 			(hide yes)
@@ -14225,7 +14204,24 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "78283e4d-f3a9-4afa-8f63-6a233b70eac2")
+		)
+		(pin "2"
+			(uuid "20825c71-e6e0-49ac-b9b5-088a3f852b4c")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/9a57dc4c-c52c-4694-b419-f0eeecdbb748"
+					(reference "C263")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 222.25 105.41 0)
@@ -14368,8 +14364,6 @@
 				(justify left)
 			)
 		)
-		
-		
 		(property "Voltage" "10V"
 			(at 220.98 64.77 0)
 			(hide yes)
@@ -14394,23 +14388,6 @@
 				(justify left)
 			)
 		)
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "16d2d579-d8b8-4f5c-8369-5136e3d20083")
-		)
-		(pin "2"
-			(uuid "bb7c31b9-5fab-468c-847b-3f1c381afb5e")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/9a57dc4c-c52c-4694-b419-f0eeecdbb748"
-					(reference "C262")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C77000"
 			(at 217.17 63.5 0)
 			(hide yes)
@@ -14437,7 +14414,24 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "16d2d579-d8b8-4f5c-8369-5136e3d20083")
+		)
+		(pin "2"
+			(uuid "bb7c31b9-5fab-468c-847b-3f1c381afb5e")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/9a57dc4c-c52c-4694-b419-f0eeecdbb748"
+					(reference "C262")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:+3V3")
 		(at 273.05 96.52 0)

@@ -3,14 +3,21 @@
 (rule "Through vias only"
   (constraint disallow micro_via blind_via buried_via))
 
-(rule "No via drill in an SMD solder pad"
-  (condition "A.Type == 'Via' && B.Type == 'Pad' && B.Pad_Type == 'SMD' && (B.existsOnLayer('F.Cu') || B.existsOnLayer('B.Cu')) && !(A.NetName == 'GND' && B.NetName == 'GND' && ((B.Reference == 'U501' && B.Pad_Number == '53') || (B.Reference == 'U502' && B.Pad_Number == '21') || (B.Reference == 'U901' && B.Pad_Number == '11') || (B.Reference == 'U1' && B.Pad_Number == '49')))")
-  (constraint physical_hole_clearance (min 0.075mm)))
+(rule "No via drill in an SMD solder pad" (condition "A.Type == 'Via' && B.Type == 'Pad' && B.Pad_Type == 'SMD' && (B.existsOnLayer('F.Cu') || B.existsOnLayer('B.Cu')) && !(A.NetName == 'GND' && B.NetName == 'GND' && ((B.Reference == 'U501' && B.Pad_Number == '53') || (B.Reference == 'U502' && B.Pad_Number == '21') || (B.Reference == 'U901' && B.Pad_Number == '11') || (B.Reference == 'U1' && B.Pad_Number == '49') || (B.Reference == 'U303' && B.Pad_Number == '11') || (B.Reference == 'U3' && B.Pad_Number == '37')))") (constraint physical_hole_clearance (min 0.075mm)))
 
 # User-approved thermal through vias in the PMIC, boost and STM32 exposed ground pads.
 # BGA pads and all other SMD pads retain the no-via-in-pad restriction.
 
 # Allwinner A523 PCB guide: 3 mil trace / clearance in the BGA escape.
-(rule "A523 and LPDDR4 BGA escape clearance"
-  (condition "A.intersectsCourtyard('U201') || B.intersectsCourtyard('U201') || A.intersectsCourtyard('U301') || B.intersectsCourtyard('U301')")
-  (constraint clearance (min 0.0762mm)))
+(rule "A523 BGA escape clearance" (condition "(A.Type != 'Zone' && B.Type != 'Zone' && (A.intersectsCourtyard('U201') || B.intersectsCourtyard('U201'))) || ((A.Type == 'Via' || A.Type == 'Pad') && A.intersectsCourtyard('U201')) || ((B.Type == 'Via' || B.Type == 'Pad') && B.intersectsCourtyard('U201'))") (constraint clearance (min 0.0762mm)))
+
+(rule "DDR3L reference plane via relief"
+    (condition "(A.Type == 'Via' && A.NetClass == 'DDR3L' && B.Type == 'Zone' && B.NetName == 'GND' && (B.Name == 'Front reference plane' || B.Name == 'Back reference plane')) || (B.Type == 'Via' && B.NetClass == 'DDR3L' && A.Type == 'Zone' && A.NetName == 'GND' && (A.Name == 'Front reference plane' || A.Name == 'Back reference plane'))")
+    (constraint clearance (min 0.0762mm)))
+
+# U201 solder lands
+(rule "A523 ground ball relief"
+    (condition "A.Type == 'Pad' && A.Reference == 'U201' && A.NetName == 'GND'")
+    (constraint zone_connection thermal_reliefs)
+    (constraint thermal_relief_gap (min 0.090mm))
+    (constraint thermal_spoke_width (min 0.11mm)))

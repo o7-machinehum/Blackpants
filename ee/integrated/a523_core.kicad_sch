@@ -5,8 +5,11 @@
 	(uuid "22c7f406-d0ec-5ca5-8355-9e6bc8145037")
 	(paper "A4")
 	(title_block
-		(title "A523 - core supplies and sense")
-		(rev "A523 capture")
+		(title "Blackpants / A523 core supplies and sense")
+		(rev "D3-01")
+	
+		(company "Rootkit Labs")
+		(date "2026-12-16")
 	)
 	(lib_symbols
 		(symbol "A523:A523"

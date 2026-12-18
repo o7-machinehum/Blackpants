@@ -5,8 +5,11 @@
 	(uuid "92326d3a-d0ab-5fcf-9e7b-24a9a66b6b30")
 	(paper "A4")
 	(title_block
-		(title "A523 - always-on IO and PMIC bus")
-		(rev "A523 capture")
+		(title "Blackpants / Always-on I/O and PMIC bus")
+		(rev "D3-01")
+	
+		(company "Rootkit Labs")
+		(date "2026-12-16")
 	)
 	(lib_symbols
 		(symbol "A523:A523"
@@ -10683,7 +10686,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "A523Power:VDD18_LPDDR"
+		(symbol "A523Power:VCC_PM_1V8"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -10705,7 +10708,7 @@
 					)
 				)
 			)
-			(property "Value" "VDD18_LPDDR"
+			(property "Value" "VCC_PM_1V8"
 				(at 0 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -10748,7 +10751,7 @@
 					)
 				)
 			)
-			(symbol "VDD18_LPDDR_0_1"
+			(symbol "VCC_PM_1V8_0_1"
 				(polyline
 					(pts
 						(xy -1.27 1.27) (xy 0 2.54) (xy 1.27 1.27)
@@ -10774,12 +10777,12 @@
 					)
 				)
 			)
-			(symbol "VDD18_LPDDR_1_1"
+			(symbol "VCC_PM_1V8_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
 					(hide yes)
-					(name "VDD18_LPDDR"
+					(name "VCC_PM_1V8"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -12007,7 +12010,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A523Power:VDD18_LPDDR")
+		(lib_id "A523Power:VCC_PM_1V8")
 		(at 119.38 93.98 270)
 		(unit 1)
 		(body_style 1)
@@ -12028,7 +12031,7 @@
 				)
 			)
 		)
-		(property "Value" "VDD18_LPDDR"
+		(property "Value" "VCC_PM_1V8"
 			(at 128.225 93.98 270)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13740,7 +13743,7 @@
 			)
 		))
 	(symbol
-		(lib_id "A523Power:VDD18_LPDDR")
+		(lib_id "A523Power:VCC_PM_1V8")
 		(at 228.6 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -13761,7 +13764,7 @@
 				)
 			)
 		)
-		(property "Value" "VDD18_LPDDR"
+		(property "Value" "VCC_PM_1V8"
 			(at 228.6 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)

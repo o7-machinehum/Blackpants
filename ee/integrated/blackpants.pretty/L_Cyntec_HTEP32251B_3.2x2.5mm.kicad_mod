@@ -1,0 +1,122 @@
+(footprint "L_Cyntec_HTEP32251B_3.2x2.5mm"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Cyntec HTEP32251B-1R0MIR, 1 uH, 1.20 mm maximum, land pattern per HTEP32251B-000 A0")
+  (attr smd)
+  (pad "1" smd rect (at -1 0) (size 1.2 2.5) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (pad "2" smd rect (at 1 0) (size 1.2 2.5) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (fp_line
+    (start -1.85 -1.5)
+    (end 1.85 -1.5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "a03bc519-0cb0-411d-aac1-3882b558dff6")
+  )
+  (fp_line
+    (start 1.85 -1.5)
+    (end 1.85 1.5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "2ee6d1a6-6083-4006-bbd8-1f64a7366c5e")
+  )
+  (fp_line
+    (start 1.85 1.5)
+    (end -1.85 1.5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "920d7e67-839a-46cd-a4c8-0faaa318a394")
+  )
+  (fp_line
+    (start -1.85 1.5)
+    (end -1.85 -1.5)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "3bd9608a-fe38-4a12-937f-18534c3632e0")
+  )
+  (fp_line
+    (start -1.4 -1.47)
+    (end 1.4 -1.47)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "8a38796e-e4b3-4119-8f78-503f1fac1e3c")
+  )
+  (fp_line
+    (start -1.4 1.47)
+    (end 1.4 1.47)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "4de2ebca-af2b-43e7-a124-d338c80e3f67")
+  )
+  (fp_line
+    (start -1.6 -1.25)
+    (end 1.6 -1.25)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "a33c7f4d-6b57-43ad-970f-b86782673895")
+  )
+  (fp_line
+    (start 1.6 -1.25)
+    (end 1.6 1.25)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "ec8097bd-7f3c-4c64-83eb-84aa01e48228")
+  )
+  (fp_line
+    (start 1.6 1.25)
+    (end -1.6 1.25)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "7298899a-1596-4976-a9bd-bfef2d291f0e")
+  )
+  (fp_line
+    (start -1.6 1.25)
+    (end -1.6 -1.25)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "ab39cda8-3154-4850-ab03-d458019d166a")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.5000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "L_Cyntec_HTEP32251B_3.2x2.5mm" (at 0.0000 2.5000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/Cyntec-HTEP32251B.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

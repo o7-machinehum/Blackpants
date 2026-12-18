@@ -1,0 +1,46 @@
+Reference,Treatment
+FID1,Global fiducial
+FID2,Global fiducial
+FID3,Global fiducial
+FID4,Global fiducial
+FID5,Global fiducial
+FID6,Global fiducial
+FID7,Local fiducial for U201
+FID8,Local fiducial for U201
+H1,Plated mounting hole
+H2,Plated mounting hole
+H3,Plated mounting hole
+H4,Plated mounting hole
+H6,Plated mounting hole
+H7,Plated mounting hole
+J3,Tag-Connect SWD lands
+JP4,Etched solder link
+JP5,Etched solder link
+JP6,Etched solder link
+S1,Artwork
+TP2,Probe pad
+TP3,Probe pad
+TP201,Probe pad
+TP202,Probe pad
+TP203,Probe pad
+TP204,Probe pad
+TP205,Probe pad
+TP301,Probe pad
+TP302,Probe pad
+TP303,Probe pad
+TP304,Probe pad
+TP305,Probe pad
+TP901,Probe pad
+TP902,Probe pad
+TP903,Probe pad
+TP904,Probe pad
+U14,"Keyboard contacts, requires separate KeebDeck parts"
+SW11,Schematic key only
+SW12,Schematic key only
+SW13,Schematic key only
+SW14,Schematic key only
+SW15,Schematic key only
+SW16,Schematic key only
+SW17,Schematic key only
+SW18,Schematic key only
+SW19,Schematic key only

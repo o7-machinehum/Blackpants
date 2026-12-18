@@ -1,0 +1,112 @@
+(footprint "NTC_Remote_P2.8mm"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Remote cell NTC, insulated 0.23 mm leads. Hand solder after assembly. No paste.")
+  (attr smd)
+  (pad "1" smd roundrect (at -1.4 0) (size 1.5 1.8) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.03333333))
+  (pad "2" smd roundrect (at 1.4 0) (size 1.5 1.8) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.03333333))
+  (fp_line
+    (start -2.4 -1.15)
+    (end 2.4 -1.15)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "c46d2aa0-bd70-4240-b2fe-7c71f2862b16")
+  )
+  (fp_line
+    (start 2.4 -1.15)
+    (end 2.4 1.15)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "5211173c-bb9b-4dc8-8982-ae0ce0bcf8f1")
+  )
+  (fp_line
+    (start 2.4 1.15)
+    (end -2.4 1.15)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "27e24707-7b8b-414e-9381-2bab494dc07b")
+  )
+  (fp_line
+    (start -2.4 1.15)
+    (end -2.4 -1.15)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "b455f5dd-3d54-4738-8577-f84a48cb1e79")
+  )
+  (fp_line
+    (start -0.4 0)
+    (end 0.4 0)
+    (stroke
+      (width 0.14)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "5c33e179-75a6-4eed-8292-880a036011d8")
+  )
+  (fp_line
+    (start -2.15 -0.9)
+    (end 2.15 -0.9)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "fa242457-fd1b-48fb-9bae-6028acdfe712")
+  )
+  (fp_line
+    (start 2.15 -0.9)
+    (end 2.15 0.9)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "deac297b-190d-4b1a-9682-80904d37a724")
+  )
+  (fp_line
+    (start 2.15 0.9)
+    (end -2.15 0.9)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "571aa0ca-7d04-4d0b-9f9b-2f7c32e71fee")
+  )
+  (fp_line
+    (start -2.15 0.9)
+    (end -2.15 -0.9)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "9ad86315-0a71-4e5f-abfe-3fa6a73c141f")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.1500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "NTC_Remote_P2.8mm" (at 0.0000 2.1500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/NTC-Lead-Exits-2.8.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

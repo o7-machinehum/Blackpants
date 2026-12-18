@@ -1,0 +1,136 @@
+(footprint "TI_DSE0006A"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Texas Instruments DSE0006A WSON-6. TI land pattern, asymmetric pin 1. 1.20 mm row spacing, 0.50 mm pitch, no exposed die pad. https://www.ti.com/lit/ds/symlink/tps3890.pdf")
+  (attr smd)
+  (pad "1" smd roundrect (at -0.55 -0.5) (size 0.8 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.2))
+  (pad "2" smd roundrect (at -0.6 0) (size 0.7 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.2))
+  (pad "3" smd roundrect (at -0.6 0.5) (size 0.7 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.2))
+  (pad "4" smd roundrect (at 0.6 0.5) (size 0.7 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.2))
+  (pad "5" smd roundrect (at 0.6 0) (size 0.7 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.2))
+  (pad "6" smd roundrect (at 0.6 -0.5) (size 0.7 0.25) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.2))
+  (fp_line
+    (start -1.2 -1)
+    (end 1.2 -1)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "bb30e852-43e8-45c0-b550-55fc3bea3723")
+  )
+  (fp_line
+    (start 1.2 -1)
+    (end 1.2 1)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "eee9c72d-f2cb-4c03-8e46-6f554f97110e")
+  )
+  (fp_line
+    (start 1.2 1)
+    (end -1.2 1)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "63119609-802c-4f16-b468-b30ef667ba1e")
+  )
+  (fp_line
+    (start -1.2 1)
+    (end -1.2 -1)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "408e0a9a-00c7-4d0f-96c7-16ffdcf9fca1")
+  )
+  (fp_line
+    (start -1.1 -0.9)
+    (end 0.75 -0.9)
+    (stroke
+      (width 0.125)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "c3698884-28e2-440a-8b16-917f49923a59")
+  )
+  (fp_line
+    (start -0.75 0.9)
+    (end 0.75 0.9)
+    (stroke
+      (width 0.125)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "5b2a54ae-359a-41c0-b580-82023802f931")
+  )
+  (fp_line
+    (start -0.75 -0.32)
+    (end -0.32 -0.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "e007baf4-5bdf-467d-960f-b45536ce4951")
+  )
+  (fp_line
+    (start -0.32 -0.75)
+    (end 0.75 -0.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "ae75fc2a-550b-4aa7-af12-5ce06558d738")
+  )
+  (fp_line
+    (start 0.75 -0.75)
+    (end 0.75 0.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "89c95c73-e791-42a6-9522-95861ed5be53")
+  )
+  (fp_line
+    (start 0.75 0.75)
+    (end -0.75 0.75)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "53038b7d-8107-400f-bbbf-c6279b1a35d2")
+  )
+  (fp_line
+    (start -0.75 0.75)
+    (end -0.75 -0.32)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "1ad2a418-4e98-454d-b6d3-bf18b5bfc5d2")
+  )
+  (fp_text reference "REF**" (at -0.0000 -1.8750 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "TI_DSE0006A" (at -0.0000 1.8750 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-6_1.5x1.5mm_P0.5mm.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

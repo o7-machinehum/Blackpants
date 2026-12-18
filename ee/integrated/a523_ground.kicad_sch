@@ -5,8 +5,11 @@
 	(uuid "0c696df4-4a7a-5912-b05b-3e5bcaf8e5df")
 	(paper "A4")
 	(title_block
-		(title "A523 - digital and analog ground balls")
-		(rev "A523 capture")
+		(title "Blackpants / A523 ground connections")
+		(rev "D3-01")
+	
+		(company "Rootkit Labs")
+		(date "2026-12-16")
 	)
 	(lib_symbols
 		(symbol "A523:A523"

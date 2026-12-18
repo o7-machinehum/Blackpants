@@ -1,113 +1,67 @@
-# A523 schematic capture
+# D3-01 schematic review
 
-Open [blackpants.kicad_pro](../blackpants.kicad_pro). The main project now contains
-the A523, AXP717C + AXP323, 2GB LPDDR4 and the migrated product peripherals.
-[review.pdf](review.pdf) is the current 27-page project export. See the
-[15 December 2026 review](../layout/battery-and-models.md) for the present
-signal mapping, F2 population, revised keyboard and unresolved checks.
+Open [the project](../blackpants.kicad_pro) or the [28-sheet PDF](review.pdf).
+The main board has an A523, two PMICs, a rear DDR3L SO-DIMM, two removable
+cell bays and a KeebDeck. [Board drawings](../layout/README.md),
+[parts](../assembly/README.md) and [reference documents](../../../docs/a523/README.md)
+supplement the schematic. The engineering build is on hold. Keep the bays
+empty. Use current-limited emulators for electrical qualification.
 
-## Original capture notes
+## Signals to follow
 
-The interface table, earlier ERC report and scripts below describe the
-September design. In particular, the expansion and console headers and
-the module standby clock connection have changed. Regenerating this older
-capture over the current files would discard hand edits.
-
-The former A33 GPIO, power and RAM sheets, DDR3 sheet and old PMIC sheet have been
-removed, along with the A33/DDR3 libraries and their table entries. There is no
-separate A523 draft project. The keyboard matrix and its user edits are preserved.
-The root STM32, USB multiplexer, hub, USB-A connectors, display and keyboard
-backlight remain in the product hierarchy.
-
-See [layout status](../layout/README.md) for the active board.
-
-## Circuit and interface changes
-
-The capture follows Allwinner STD V2.4 (2024-07-12), using Nanya
-NT6AN512T32AV-J2, a 16Gb/2GB LPDDR4 part. The power architecture uses one Li-ion
-cell. Sources and hashes are in [docs/a523](../../../docs/a523/README.md).
-
-| Function | Captured connection |
+| PDF sheets | Connections |
 | --- | --- |
-| SoC/DRAM power | AXP717C + AXP323; dedicated SoC feedback pins; load-side DRAM feedback through NT301 |
-| Battery | AXP717C replaces IP5306; BT1, F1, cell-attached TH901, power key and charge LED are connected |
-| Peripheral power | VSYS → TPS61230 → +5V → AOZ1280 → +3V3; separate from PMIC rails and connector VBUS |
-| Boot storage | PF0..PF5 SDC0 → J105 microSD; PF6 detect; R203 clock termination |
-| Display | PD0..PD5 DSI0 → J801; PB7 reset, PB6 TE, PB8 PWM → existing AP3036B |
-| Wi-Fi | PG0..PG5 SDIO1 → RTL8723DS; PH0/PH1 enable/wake; module VBAT on filtered +3V3 and VDD_IO on VCC_PG |
-| Bluetooth | PG6..PG9 UART1, TX/RX and RTS/CTS crossed; PH2..PH4 reset/wake |
-| Standby clock | X32KFOUT → module LPO, with VCC_PG pull-up |
-| Host USB | USB1 → USB2514B upstream; downstream 1/3 retain USB-A, port 2 retains STM32 mux, port 4 serves CH340C |
-| Recovery | J101 → ESD → USB0; separate sense-only VBUS divider → PB11; SW101 grounds FEL |
-| Console | UART0 PB9/PB10 → CH340C and J102; open JP101 before an external adapter drives RX |
-| Charge/keyboard USB | J8 retains STM32 mux and charger; PMIC DP/DM sense uses 470-ohm resistors, CC uses 1k series resistors |
-| Expansion | PB4/PB5 I2C1 → J103, with 3.3V pull-ups |
+| [1](review.pdf#page=1), [4–7](review.pdf#page=4), [28](review.pdf#page=28) | U501 AXP717C manages the system input. U502 AXP323 supplies the big cores. The two fused, switched branches join at VBAT. U913 and U914 have separate temperature inputs and charge paths. Review the [USB-C interlock](cc-interlock.md) and [per-bay sensing](charge-sense.md). |
+| [3](review.pdf#page=3), [8–11](review.pdf#page=8), [17](review.pdf#page=17) | A523 straps, bypass, oscillators and power. Verify both PMIC factory settings, voltage at the load and the wired reset conditions using the [power procedure](power.md) and [capacitor and inductor review](bypass.md). |
+| [12–15](review.pdf#page=12) | J301 has four wired data bytes, independent rank selects and ODT controls, two clock branches and two CKE branches. U302 supplies [J301 and the memory rail](socket.md). U303, U305 and U306 control the [termination supply](termination.md). PB13/PB14 carry SPD on TWI4 at 0x50. Read the [module and firmware requirements](../DDR3L/README.md). |
+| [18](review.pdf#page=18), [23](review.pdf#page=23) | SDC0 uses PF0–PF5. U201.B12 drives R203, 33 Ω, then J105.5. PF6 detects the card. J105.4 is on VCC_3V3. |
+| [16](review.pdf#page=16), [22](review.pdf#page=22) | J801 gets DSI0 D0+/− on pins 4/3, CK+/− on 7/6 and D1+/− on 10/9. U802 translates reset and TE at 12/13. CLDO4 feeds 14/15, PB8 controls the backlight. Read the [display checks](display.md). Check the [flex and panel](../../../mech/dual-18650/README.md). |
+| [19](review.pdf#page=19), [1](review.pdf#page=1) | J101 is the USB0 and 5 V input. C121, U101, D124 and U501.49 share VBUS. R123/R124 and C122 feed U102, then R125 feeds PB11. The two REXT returns use R209 and R210. |
+| [2](review.pdf#page=2), [21](review.pdf#page=21), [25](review.pdf#page=25) | USB1 feeds U3. Downstream ports 1 and 3 go to J4 and J5 via U6 and U5. Port 2 connects to the STM32. Check the port numbering against the hub pins. U901 generates +5V and U7 generates +3V3 from VSYS. |
+| [20](review.pdf#page=20), [24](review.pdf#page=24) | SDC1 uses PG0–PG5. R208 sits between U201.R1 and U701.17. PG6–PG9 carry UART1. PH0–PH4 control Wi-Fi and Bluetooth. See the [FCS950R notes](radio.md) for flow control, supply measurements and the unused sleep clock. |
+| [25–27](review.pdf#page=25) | U1 scans the [keyboard matrix](../layout/key-matrix.csv). SW1 controls BOOT0. J3 carries SWD. The unused STM32 USART routes were removed. |
 
-Regulator loops, oscillators and RAM data use direct wires. Local labels and
-hierarchical ports identify signals between blocks. New capture contains no
-global labels. Circuit pages use A4; larger hierarchy overviews use A3.
+The similar rail names matter. VCC_3V3 runs the SD card and display logic.
++3V3 runs the hub, keyboard MCU and radio I/O. VCC_WIFI is the filtered
+module supply. Check sequencing before enabling I/O. U201.AG11, J27 and J28
+and U701.24 are intentionally unused. The former console and expansion
+headers are absent.
 
-The original USB-A footprint was recovered from the PCB into the project
-blackpants footprint library because its old installed-library name was missing.
-Its pad geometry is preserved.
+## Probe map
 
-## Earlier verification
+| Pad | Purpose |
+| --- | --- |
+| TP201, TP202, TP204 | UART0 TX (PB9), RX (PB10), GND. Directions are from the processor. Verify the I/O voltage before connecting an adapter. |
+| TP203, TP205 | FEL_N, GND |
+| TP301, TP302, TP303 | Combined DRAM power-good, actual VCC_DRAM, GND |
+| TP304, TP305 | VCC_PM_1V8, AP_RESET_N |
+| TP901, TP902, TP903 | +5V, GND, +3V3 |
+| TP904 | 3V3_PG sense node. See the [reset margins](power.md#reset-margins) before loading it. |
 
-KiCad 10.0.6 exported the original capture with **0 ERC errors and 31 warnings**, with
-no ERC exclusions added. [erc.json](erc.json) records 29 library-copy
-mismatches and two existing unused STM32 USART labels. These warnings remain
-open; library refreshes must check pin compatibility before replacing caches.
+## Repeat the checks
 
-The validators check vendor pin tables and geometry, KiCad symbol round-trips
-and footprints, all 796 SoC/RAM/PMIC pins, power/feedback/reset nets, 44 DRAM data
-and 21 command/control connections, clocks and ground balls. They also check
-physical pad-to-pad paths through USB hub/mux/ESD, SD, DSI, Wi-Fi/BT, console,
-battery controls and peripheral converters. These checks pass.
+[verify_exports.py](verify_exports.py) compares the schematic XML netlist,
+IPC-2581 and X2 pin attributes. [design_checks.py](design_checks.py) tests
+specific pin connections, values and population options. The saved
+project has 658 nets, 2,403 logical pins and 2,385 matching on-board pin
+assignments. Nine extra two-pin keys exist only in the schematic. Duplicate
+physical lands and mechanical holes also account for differences in counts.
 
-CPVDD is modeled as a charge-pump output: the reference connects only a capacitor
-and the guide specifies measuring its internal 1.0V rail. VRP uses the datasheet
-function table's analog-output type. Dedicated PCIe reference clocks are inputs,
-grounded for the unused interface per the reference.
+From `ee/integrated`, keep the private `work` directory from the
+[assembly export steps](../assembly/README.md#prepare-a-matching-set).
 
-## Items requiring resolution before fabrication
-
-- Obtain the exact A523 PMIC factory profile: voltages/sequence, AXP323 EN mode
-  and parallel operation. Generic part numbers do not establish these defaults.
-- Set BLDO1 to 3.3V before enabling Wi-Fi/BT I/O. Prevent PH outputs from driving
-  the module before its I/O rail is ready.
-- Build and verify Nanya DRAM initialization for strap set 1; the index does not
-  establish that the bootloader already contains the correct timing data.
-- Finish the **whole-system** power and thermal budget. Peripheral allocation is
-  1.6A at 5V: two 500mA USB ports, 0.4A equivalent logic/radio and 0.2A backlights.
-  This is a design allocation, not a measured load or guaranteed simultaneous
-  operating point. Add SoC/DRAM demand and losses, check AXP717C power-path limits,
-  and reconcile with the provisional 4A cell fuse, holder, protected cell and
-  minimum battery voltage. USB-power and DVFS limits must follow that budget.
-- Select the protected cell and NTC curve, then set charge voltage/current and
-  TS thresholds together. TH901's wire pads connect a remote NTC bonded to the
-  cell. Confirm the factory TS/charging configuration before battery power-up.
-- Verify USB-C surge protection and signal integrity against the guide. The
-  inherited USBLC6 protection is captured; compliance/surge testing is pending.
-  Validate startup, shutoff, backfeeding, load steps and capacitor derating.
-- Complete the PCB stackup, escape, placement, routing and thermal design;
-  approve final inductor/capacitor selections and assembly footprints.
-
-## Historical regeneration commands
-
-The generators overwrite their named sheets; reconcile manual edits first.
-The main root, USB hub, display and keyboard/backlight sheets are maintained
-directly in KiCad. Run from the repository root:
-
-```sh
-python3 ee/integrated/AXP/generate.py
-python3 ee/integrated/LPDDR4/generate.py
-python3 ee/integrated/capture/power.py
-python3 ee/integrated/capture/soc.py
-python3 ee/integrated/capture/memory.py
-python3 ee/integrated/capture/peripherals.py
-python3 ee/integrated/capture/review.py
-python3 ee/integrated/A523/validate.py
-python3 ee/integrated/capture/validate.py
-kicad-cli sch erc --format json -o ee/integrated/capture/erc.json ee/integrated/blackpants.kicad_sch
-kicad-cli sch export pdf -o ee/integrated/capture/review.pdf ee/integrated/blackpants.kicad_sch
+```bash
+kicad-cli sch export netlist --format kicadxml -o "$work/schematic.xml" blackpants.kicad_sch
+export SCHEMATIC_XML="$work/schematic.xml" IPC_2581="$work/board.xml" GERBER_JOB_DIR="$work/plots"
+python3 -B capture/verify_exports.py "$SCHEMATIC_XML" "$IPC_2581" "$GERBER_JOB_DIR"
+(cd capture && python3 -B -m unittest test_exports test_cc_interlock test_cell_drop test_rail_limits test_charge_sense test_termination test_contacts test_core_drop)
 ```
+
+Use the [layout checks](../layout/README.md) for the copper itself.
+Check the [memory paths](../DDR3L/routes.csv) and [receiver margins](../DDR3L/channel/README.md)
+before bringing up either rank. None of these checks establishes a working
+boot sequence or cell safety.
+
+The September generators `soc.py`, `power.py`, `memory.py`, `peripherals.py`,
+`review.py` and their old `validate.py` describe the former LPDDR4 system.
+Do not run them over the current sheets.

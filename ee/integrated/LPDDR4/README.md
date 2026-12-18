@@ -1,6 +1,9 @@
-# A523 LPDDR4
+# Archive · A523 LPDDR4
 
-The fitted U301 is **SK hynix H9HCNNNBKUMLXR-NEE**, 16 Gb (2 GB).
+This study predates D3-01. Use the [current DDR3L design](../DDR3L/README.md)
+and [assembly BOM](../assembly/bom.csv) for the integrated board.
+
+The former U301 was **SK hynix H9HCNNNBKUMLXR-NEE**, 16 Gb (2 GB).
 The [sourcing review](sourcing.md) covers stock, the lower-cost options,
 the proposed 4 GB part and the qualification steps.
 
@@ -23,3 +26,6 @@ capture only. Regenerating it over the active library would discard the
 Hynix symbol. Keep legacy generation separate from the live project.
 See [reference documents](../../../docs/a523/README.md) and
 [the assembly review](../README.md) for outstanding checks.
+
+See the [DDR3L SO-DIMM study](ddr3l-study.md) for module capacities,
+projected cost, placement conflicts and boot requirements for a new layout.

@@ -5,8 +5,11 @@
 	(uuid "d93d7628-b216-5d2d-8211-65e72e0fd1af")
 	(paper "A4")
 	(title_block
-		(title "A523 - SD card, console and unused storage IO")
-		(rev "A523 capture")
+		(title "Blackpants / SD, console and GPIO")
+		(rev "D3-01")
+	
+		(company "Rootkit Labs")
+		(date "2026-12-16")
 	)
 	(lib_symbols
 		(symbol "A523:A523"
@@ -10742,10 +10745,7 @@
 		(at 114.3 60.96)
 		(uuid "3f964cf8-162b-5d80-9b75-c660a3169165")
 	)
-	(no_connect
-		(at 53.34 73.66)
-		(uuid "4a9c2567-229f-5d94-a231-213c30ab7996")
-	)
+	
 	(no_connect
 		(at 114.3 40.64)
 		(uuid "4ce6e309-9e8a-53f3-ae92-a5b5e2c34304")
@@ -10762,10 +10762,7 @@
 		(at 53.34 45.72)
 		(uuid "6bc1ea6f-be0c-53af-b898-129a35ded1cd")
 	)
-	(no_connect
-		(at 53.34 71.12)
-		(uuid "72a4c882-5993-53ac-8580-8fbdee6fe19d")
-	)
+	
 	(no_connect
 		(at 114.3 58.42)
 		(uuid "805f6d5a-c495-5f7b-bf8c-ec8a9b0ba915")
@@ -10993,7 +10990,7 @@
 		)
 		(uuid "827660c8-ed3c-5fc8-987b-0aa24045f177")
 	)
-	(text "PB9 / PB10 carry UART0, mux 2.\nSDC0 uses PF0 to PF5, mux 2, with PF6 detect.\nPB8 drives LCD PWM, mux 6. Reset and TE use GPIO.\nPB11 senses divided USB0 VBUS.\nPB4 and PB5 are spare inputs."
+	(text "PB9 / PB10 carry UART0, mux 2.\nSDC0 uses PF0 to PF5, mux 2, with PF6 detect.\nPB8 drives LCD PWM, mux 6. Reset and TE use GPIO.\nPB11 senses VBUS through U102, active high.\nPB4 and PB5 are spare inputs."
 		(at 152.4 116.84 0)
 		(effects
 			(font
@@ -13086,4 +13083,8 @@
 		)
 		(uuid "c6778cd0-98c5-4f98-abeb-7a9a6561a836")
 	)
-)
+(wire (pts (xy 53.34 71.12) (xy 45.72 71.12)) (stroke (width 0) (type default)) (uuid "3fdc8efd-7f2a-4859-9796-2f54940197b8"))
+	(global_label "SPD_SCL" (shape bidirectional) (at 45.72 71.12 180) (effects (font (size 1.016 1.016)) (justify right)) (uuid "5f349950-bfde-459a-bbfa-d889a6b4e83d"))
+	(wire (pts (xy 53.34 73.66) (xy 45.72 73.66)) (stroke (width 0) (type default)) (uuid "49c43e8a-490f-4dfe-97e6-8a025038452c"))
+	(global_label "SPD_SDA" (shape bidirectional) (at 45.72 73.66 180) (effects (font (size 1.016 1.016)) (justify right)) (uuid "e446e561-8189-4652-83e7-114c2c48c42b"))
+	)

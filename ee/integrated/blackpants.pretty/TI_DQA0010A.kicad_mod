@@ -1,0 +1,142 @@
+(footprint "TI_DQA0010A"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Texas Instruments DQA0010A, USON-10, 1 x 2.5 mm, 0.5 mm pitch. TI 4220328/A. Pin 3 and 8 use 0.36 mm paste height.")
+  (attr smd)
+  (pad "1" smd roundrect (at -0.4175 -1) (size 0.565 0.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "2" smd roundrect (at -0.4175 -0.5) (size 0.565 0.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "3" smd roundrect (at -0.4175 0) (size 0.565 0.4) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.125))
+  (pad "" smd roundrect (at -0.4175 0) (size 0.565 0.36) (layers "F.Paste") (roundrect_rratio 0.13888889))
+  (pad "4" smd roundrect (at -0.4175 0.5) (size 0.565 0.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "5" smd roundrect (at -0.4175 1) (size 0.565 0.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "6" smd roundrect (at 0.4175 1) (size 0.565 0.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "7" smd roundrect (at 0.4175 0.5) (size 0.565 0.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "8" smd roundrect (at 0.4175 0) (size 0.565 0.4) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.125))
+  (pad "" smd roundrect (at 0.4175 0) (size 0.565 0.36) (layers "F.Paste") (roundrect_rratio 0.13888889))
+  (pad "9" smd roundrect (at 0.4175 -0.5) (size 0.565 0.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (pad "10" smd roundrect (at 0.4175 -1) (size 0.565 0.2) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.25))
+  (fp_line
+    (start -1.02 -1.56)
+    (end 1.02 -1.56)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "cf26cb66-daf7-4aa1-85f7-5992f74bc2dc")
+  )
+  (fp_line
+    (start 1.02 -1.56)
+    (end 1.02 1.56)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "b111ccad-0757-4141-a9d2-db76a55771a0")
+  )
+  (fp_line
+    (start 1.02 1.56)
+    (end -1.02 1.56)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "bd23ac63-6c36-4ec9-aa5c-04d5d864353c")
+  )
+  (fp_line
+    (start -1.02 1.56)
+    (end -1.02 -1.56)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "bc3e13b9-4581-4cc8-a4d6-0368c7ad7165")
+  )
+  (fp_line
+    (start -0.95 -0.97)
+    (end -0.95 -1.402)
+    (stroke
+      (width 0.13)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "f8f852f2-9f6e-4dcd-8216-c76a9426fc0d")
+  )
+  (fp_line
+    (start -0.95 -1.402)
+    (end -0.32 -1.402)
+    (stroke
+      (width 0.13)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "a15100a1-aa29-4d67-afb2-4f03951e59cd")
+  )
+  (fp_line
+    (start -0.5 -0.88)
+    (end -0.13 -1.25)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "e90a9720-3fd0-4989-bc2e-8e57518e7546")
+  )
+  (fp_line
+    (start -0.13 -1.25)
+    (end 0.5 -1.25)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "10d30248-757d-46d2-8edd-296a3689fc46")
+  )
+  (fp_line
+    (start 0.5 -1.25)
+    (end 0.5 1.25)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "93748c4c-82c5-4bce-9747-7f919a8ef2bd")
+  )
+  (fp_line
+    (start 0.5 1.25)
+    (end -0.5 1.25)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "e5eed75b-cf30-416a-9f63-e1fb9353491c")
+  )
+  (fp_line
+    (start -0.5 1.25)
+    (end -0.5 -0.88)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "78164a4e-0ef1-4a16-a678-c4e40434d170")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.3500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "TI_DQA0010A" (at 0.0000 2.3500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/TI-DQA0010A.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

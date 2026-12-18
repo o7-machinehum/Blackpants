@@ -1,6 +1,9 @@
-# A523 LPDDR4 bit swizzle
+# Archive · A523 LPDDR4 bit swizzle
 
-The active schematic and PCB use the exact DQ permutation in Allwinner's
+This study predates D3-01. Use the [current DDR3L design](../DDR3L/README.md)
+and [assembly BOM](../assembly/bom.csv) for the integrated board.
+
+The earlier LPDDR4 schematic and PCB used the exact DQ permutation in Allwinner's
 `A523-REF-LPDDR4-4X-32X1-S6L-V2-0(C0402)` reference. All 32 SoC/RAM
 ball pairs were checked against the PCB's route endpoints and independently
 against the net labels beside RAM balls in its schematic PDF, page 1.

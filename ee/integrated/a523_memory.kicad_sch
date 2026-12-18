@@ -5,40 +5,83 @@
 	(uuid "ddefc8b4-f8d7-57ee-b2c3-72cf9fe94a29")
 	(paper "A4")
 	(title_block
-		(title "A523 - 2GB LPDDR4")
-		(rev "A523 capture")
+		(title "Blackpants / DDR3L SO-DIMM")
+		(rev "D3-01")
+	
+		(company "Rootkit Labs")
+		(date "2026-12-16")
 	)
 	(lib_symbols)
 	(wire
 		(pts
-			(xy 166.37 27.94) (xy 187.96 27.94)
+			(xy 162.56 31.75)
+			(xy 187.96 31.75)
 		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ab4b61d-ab53-5060-bd0d-2a9a23b5b61f")
+		(uuid "87a83f8e-696f-486b-92b1-c03436de77d2")
 	)
-	(label "VCC_DRAM_FB"
-		(at 180.34 27.94 180)
+	(text "Memory     /     204-pin DDR3L SO-DIMM"
+		(at 55.88 17.78 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 2 2)
+				(bold yes)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "466c113a-eb67-5e1d-918b-f50ee8dc859a")
+		(uuid "aec3134d-dc46-4e46-9f72-dc3514ef965a")
 	)
-	(hierarchical_label "VCC_DRAM_FB"
+	(text "32-bit interface"
+		(at 187.96 81.28 0)
+		(effects
+			(font
+				(size 1.67 1.67)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "630cc3f7-bd73-4c38-8cd3-02a111b5645e")
+	)
+	(text "4 GB 1Rx8     /     2 GB on rank 0\n8 GB 2Rx8     /     4 GB with both ranks\n\nCapacity assumes successful training."
+		(at 187.96 97.79 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left bottom)
+		)
+		(uuid "3ace7b2a-85db-404a-b419-aac29bd3a527")
+	)
+	(text "Bring-up conditions"
+		(at 55.88 137.16 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "369994ba-6482-46f7-9af4-5dd3df5043e6")
+	)
+	(text "Measure VDD at TP302, VTT and both references. Power off before fitting a known 4 GB 1Rx8 stick.\nUse the A523 DDR3 pin map and the actual SPD timings. Train each rank. Test above 0xFFFFFFFF on rank 1.\nKeep BLDO2, VCC_3V3, VCC_PL, +3V3 and VCC_DRAM valid. Verify reset and retention through suspend."
+		(at 55.88 148.59 0)
+		(effects
+			(font
+				(size 1.26 1.26)
+			)
+			(justify left bottom)
+		)
+		(uuid "ec12fefa-07c0-46e1-a542-8bf89dfc3bb1")
+	)
+	(hierarchical_label "AP_RESET_N"
 		(shape bidirectional)
-		(at 166.37 27.94 180)
+		(at 162.56 31.75 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "92e3d100-588c-56ca-ac60-fb6583997fc5")
+		(uuid "0cd97785-6383-4103-aab5-734075e73de2")
 	)
 	(sheet
 		(at 55.88 76.2)
@@ -55,7 +98,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "05336049-e552-50c4-bf4a-445c33ed992d")
-		(property "Sheetname" "DRAM power / ground"
+		(property "Sheetname" "Socket and SPD"
 			(at 55.88 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100,7 +143,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "3863caa2-e617-5204-8634-5ba2755eedac")
-		(property "Sheetname" "Command / DRAM supply"
+		(property "Sheetname" "Command and supplies"
 			(at 187.96 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -122,15 +165,9 @@
 				(justify left top)
 			)
 		)
-		(pin "VCC_DRAM_FB" bidirectional
-			(at 187.96 27.94 180)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-			(uuid "12fd48b3-8b4b-4b60-80c3-a7c6f819eef8")
+		(pin "AP_RESET_N" bidirectional
+			(at 187.96 31.75 180)
+			(uuid "68b09147-9258-49da-a59a-784b41d56c8c")
 		)
 		(instances
 			(project "blackpants"
@@ -155,7 +192,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "ce58b14d-05b5-575d-bf15-859494ef33bf")
-		(property "Sheetname" "Data channels"
+		(property "Sheetname" "Data bytes"
 			(at 55.88 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)

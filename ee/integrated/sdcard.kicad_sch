@@ -5,8 +5,11 @@
 	(uuid "789a5031-61e5-5c1b-9614-158fc83e9fe9")
 	(paper "A4")
 	(title_block
-		(title "MicroSD boot socket")
-		(rev "A523 capture")
+		(title "Blackpants / MicroSD boot socket")
+		(rev "D3-01")
+	
+		(company "Rootkit Labs")
+		(date "2026-12-16")
 	)
 	(lib_symbols
 		(symbol "A523Power:VCC_3V3"
@@ -4593,7 +4596,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8180c133-7b55-4eba-a21e-1a17ba2d9fdc")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR09104"
 			(at 38.1 165.1 0)
 			(hide yes)
 			(effects
@@ -4640,7 +4643,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR01")
+					(reference "#PWR09104")
 					(unit 1)
 				)
 			)
@@ -4654,7 +4657,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "094d62a6-a5e2-4a7b-8aaf-a33c76775be9")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR09112"
 			(at 67.31 165.1 0)
 			(hide yes)
 			(effects
@@ -4701,7 +4704,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR02")
+					(reference "#PWR09112")
 					(unit 1)
 				)
 			)
@@ -4715,7 +4718,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c4210007-3ee5-4a9f-8493-ea35a82e88e7")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR09116"
 			(at 96.52 165.1 0)
 			(hide yes)
 			(effects
@@ -4762,7 +4765,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR03")
+					(reference "#PWR09116")
 					(unit 1)
 				)
 			)
@@ -4837,7 +4840,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cac65e89-1a6e-4bf2-8f07-35ea9dc514d0")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR09120"
 			(at 125.73 165.1 0)
 			(hide yes)
 			(effects
@@ -4884,7 +4887,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR04")
+					(reference "#PWR09120")
 					(unit 1)
 				)
 			)
@@ -4898,7 +4901,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b5e4a711-f3da-4f44-9f53-81d7fdbbd241")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR09124"
 			(at 154.94 165.1 0)
 			(hide yes)
 			(effects
@@ -4945,7 +4948,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR05")
+					(reference "#PWR09124")
 					(unit 1)
 				)
 			)
@@ -4959,7 +4962,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "65e1ceae-c84a-4f0f-b807-17c16e7932eb")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR09128"
 			(at 184.15 165.1 0)
 			(hide yes)
 			(effects
@@ -5006,7 +5009,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR06")
+					(reference "#PWR09128")
 					(unit 1)
 				)
 			)
@@ -5020,7 +5023,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bb326cdc-a6d7-48aa-a583-8c3fc40b405b")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR09132"
 			(at 213.36 165.1 0)
 			(hide yes)
 			(effects
@@ -5067,7 +5070,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR07")
+					(reference "#PWR09132")
 					(unit 1)
 				)
 			)
@@ -5081,7 +5084,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a51956c1-85a8-4947-a1ab-5cdc4ac62a6f")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR09136"
 			(at 242.57 165.1 0)
 			(hide yes)
 			(effects
@@ -5128,7 +5131,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/51bc8647-67ad-4e9e-8a09-f165a9ad95a1"
-					(reference "#PWR08")
+					(reference "#PWR09136")
 					(unit 1)
 				)
 			)

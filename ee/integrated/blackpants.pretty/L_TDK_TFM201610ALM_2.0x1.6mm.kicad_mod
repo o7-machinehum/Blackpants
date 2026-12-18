@@ -1,0 +1,122 @@
+(footprint "L_TDK_TFM201610ALM_2.0x1.6mm"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "TFM201610ALM-R47MTAA 0.47uH TDK lands 0.60 x 1.60, gap 1.20 mm")
+  (attr smd)
+  (pad "1" smd rect (at -0.9 0) (size 0.6 1.6) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (pad "2" smd rect (at 0.9 0) (size 0.6 1.6) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (fp_line
+    (start -1.45 -1.05)
+    (end 1.45 -1.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "b12760d7-f160-4fdd-896c-d025774b1435")
+  )
+  (fp_line
+    (start 1.45 -1.05)
+    (end 1.45 1.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "3c98ba98-0fd3-44c3-8c00-253f9b84559c")
+  )
+  (fp_line
+    (start 1.45 1.05)
+    (end -1.45 1.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "2d65a119-d307-4af5-b133-db8a8513b5e2")
+  )
+  (fp_line
+    (start -1.45 1.05)
+    (end -1.45 -1.05)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "3ac59ef7-17c5-471a-8dbf-a5726eb0fb2e")
+  )
+  (fp_line
+    (start -0.52 -0.92)
+    (end 0.52 -0.92)
+    (stroke
+      (width 0.13)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "1fe6e334-20c6-4162-9829-3408ea86c72c")
+  )
+  (fp_line
+    (start -0.52 0.92)
+    (end 0.52 0.92)
+    (stroke
+      (width 0.13)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "8e0e0eb7-b05a-4fd7-8974-232783c45801")
+  )
+  (fp_line
+    (start -1 -0.8)
+    (end 1 -0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "06dd5922-b4b5-4983-bef2-b63c4ca14b72")
+  )
+  (fp_line
+    (start 1 -0.8)
+    (end 1 0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "f603bc70-b895-4175-8d6f-93f01889bf8d")
+  )
+  (fp_line
+    (start 1 0.8)
+    (end -1 0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "0bde08d4-6d83-48e0-9be2-61f2e78fd680")
+  )
+  (fp_line
+    (start -1 0.8)
+    (end -1 -0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "c05a264a-a59f-4c9d-a21f-fb9cec6b711d")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.0500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "L_TDK_TFM201610ALM_2.0x1.6mm" (at 0.0000 2.0500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/TDK-TFM201610ALM.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

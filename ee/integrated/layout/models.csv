@@ -1,56 +1,64 @@
 Reference,Population,Value,Footprint,Side,Anchor X mm,Anchor Y mm,Angle deg,Model basis,STEP file,Offset X mm,Offset Y mm,Offset Z mm,Rotation X deg,Rotation Y deg,Rotation Z deg
-BT1,Fitted,18650,BH-18650-B1BA002:BH-18650-B1BA002,B.Cu,74.995,163.7,180.0,Holder envelope with one locating peg,${KIPRJMOD}/step/BT1-OnePost-Black.step,0.0,0.0,0.0,0.0,0.0,0.0
-BT2,Fitted,18650,blackpants:BH-18650-B1BA002_KeebDeck,B.Cu,75.025,139.027278,180.0,Holder envelope with one locating peg,${KIPRJMOD}/step/BT1-OnePost-Black.step,0.0,0.0,0.0,0.0,0.0,0.0
+BT1,Fitted,18650,blackpants:BH-18650-B1BA002_KeebDeck,B.Cu,74.995,163.7,180.0,EasyEDA C2988620,${KIPRJMOD}/step/MYOUNG-BH-18650-B1BA002.step,0.0,0.0,0.0,0.0,0.0,90.0
+BT2,Fitted,18650,blackpants:BH-18650-B1BA002_KeebDeck,B.Cu,75.025,139.027278,180.0,EasyEDA C2988620,${KIPRJMOD}/step/MYOUNG-BH-18650-B1BA002.step,0.0,0.0,0.0,0.0,0.0,90.0
 C6,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,80.4,114.7,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C7,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,70.35,111.47,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C8,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,79.22,110.2,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C9,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,80.4,115.95,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C10,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,72.35,119.81,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C11,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,80.4,111.95,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C12,Fitted,4.7uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,73.1275,94.32,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C12,Fitted,4.7uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,67.97,101.6,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C13,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,77.88,102.57,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C14,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,77.2,96.6,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C15,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,68.99,101.6,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C16,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,73.1275,103.75,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C17,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,68.545,98.15,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C18,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,73.1275,94.32,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C23,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,77.88,100.57,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C27,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,68.545,99.1,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C28,Fitted,10pF,Capacitor_SMD:C_0402_1005Metric,B.Cu,82.64,102.27,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C29,Fitted,10pF,Capacitor_SMD:C_0402_1005Metric,B.Cu,80.34,96.83,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C28,Fitted,18pF,Capacitor_SMD:C_0402_1005Metric,B.Cu,82.64,102.27,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C29,Fitted,18pF,Capacitor_SMD:C_0402_1005Metric,B.Cu,80.34,96.83,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C30,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,59.9,94.195,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C31,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,74.69,94.22,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C31,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,74.7975,91.13,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C32,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,54.95,110.675,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C44,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,46.83,110.45,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C102,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,100.87,79.0,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C103,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,100.5,79.0,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C121,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,43.1,60.56,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C33,Fitted,150uF,Capacitor_Tantalum_SMD:CP_EIA-7343-20_Kemet-V,B.Cu,100.63,94.08,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-20_Kemet-V.step,0.0,0.0,0.0,0.0,0.0,0.0
+C34,Fitted,150uF,Capacitor_Tantalum_SMD:CP_EIA-7343-20_Kemet-V,B.Cu,49.15,104.65,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_Tantalum_SMD.3dshapes/CP_EIA-7343-20_Kemet-V.step,0.0,0.0,0.0,0.0,0.0,0.0
+C44,Fitted,1uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,46.55,110.2,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C102,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,99.245,79.03,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C103,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,98.95,78.985,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C121,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,42.02,60.16175,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C122,Fitted,1nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,48.46,56.34,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C123,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,54.14,56.84,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C201,Fitted,2.2uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,65.0,52.75,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C202,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,65.544472,51.263497,45.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C203,Fitted,1uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,65.0,58.4,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C204,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,61.818019,55.223553,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C205,Fitted,22uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,56.4,54.04,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C206,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,58.85,55.95,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C207,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,58.88,51.9,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C206,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,58.24,55.61,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C207,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,61.63,53.265,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C208,Fitted,22uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,56.4,55.02,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C209,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,62.47,52.98,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C210,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,57.22,57.98,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C211,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,58.4,53.5,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C212,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,56.4,56.0,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C220,Fitted,22uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,65.565685,55.853452,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C210,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,63.32,58.57,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C211,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,58.4,53.6715,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C212,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,56.4,55.97,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C220,Fitted,22uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,65.62,55.853452,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C221,Fitted,22uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,63.4,54.2,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C222,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,67.46,59.5,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C223,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,68.39,59.5,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C224,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,66.25,59.5,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C224,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,66.18,59.5,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C225,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,69.32,59.5,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C226,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,64.120173,55.536934,-135.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C230,Fitted,22uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,70.26,55.65,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C231,Fitted,22uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,67.0,55.5,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C226,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,64.054173,55.470934,-135.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C230,Fitted,22uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,67.62,55.75,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C231,Fitted,22uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,66.7,55.25,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C232,Fitted,2.2uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,65.3,54.25,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C233,Fitted,2.2uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,67.002792,53.684315,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C234,Fitted,1uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,65.3,53.5,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C235,Fitted,2.2uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,68.65,55.95,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C240,Fitted,22uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,61.8,49.9,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C235,Fitted,2.2uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,68.654,56.005,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C240,Fitted,22uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,61.43,49.84,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C241,Fitted,2.2uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,62.87,51.35,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C242,Fitted,2.2uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,64.25,50.5,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C243,Fitted,2.2uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,63.19,52.5,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C244,Fitted,2.2uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,62.795,50.23,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C245,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,63.92,51.7,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C250,Fitted,18pF,Capacitor_SMD:C_0402_1005Metric,B.Cu,67.42,42.94,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C251,Fitted,18pF,Capacitor_SMD:C_0402_1005Metric,B.Cu,70.589087,40.27,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
@@ -59,7 +67,7 @@ C255,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,65.812462,49.972004,0.0,K
 C256,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,67.6,48.8,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C257,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,67.3,50.5,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C258,Fitted,1nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,67.4,46.9,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C259,Fitted,1nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,68.4,76.0,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C259,Fitted,1nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,68.6,50.03,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C262,Fitted,10uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,64.75,59.75,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C263,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,66.055,57.6,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C264,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,64.394644,57.250178,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
@@ -70,7 +78,7 @@ C268,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,65.4,48.34,0.0,KiCad pack
 C269,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,60.700253,53.326446,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C270,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,59.962887,54.412635,135.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C271,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,63.232233,56.765534,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C272,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,62.0,57.57,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C272,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,61.875,57.445,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C273,Fitted,470nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,62.621281,47.186681,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C274,Fitted,470nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,63.8568,45.5471,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C275,Fitted,470nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,61.3,48.0,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
@@ -82,207 +90,483 @@ C280,Fitted,2.2uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,65.3,49.1,0.0,KiCad packa
 C281,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,66.8,44.8,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C283,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,62.720603,48.755781,135.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C284,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,61.0,48.9,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C301,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,90.25,52.7,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C302,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,83.7,45.2,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C303,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,90.5,59.5,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C304,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,79.0,49.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C305,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,85.7,46.8,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C306,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,81.5,59.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C307,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,79.0,57.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C308,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,81.1,46.8,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C309,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,70.7,50.2,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C310,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,86.0,53.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C311,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,92.0,47.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C312,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,92.0,56.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C313,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,94.84,50.52,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C314,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,79.4,50.8,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C315,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,93.69,50.52,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C316,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,90.2,46.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C317,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,81.0,55.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C318,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,78.5,55.5,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C319,Fitted,2.2uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,68.62,54.9,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C301,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,70.33,29.06,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C302,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,81.13,29.06,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C303,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,70.26,55.65,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C304,Fitted,10uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,68.22,52.71,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C305,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,68.47,29.06,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C306,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,72.19,29.06,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C307,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,79.27,29.06,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C308,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,82.99,29.06,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C309,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,68.63,53.67,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C310,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,92.4,49.385,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C311,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,68.83,36.52,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C312,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,72.38,36.52,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C313,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,74.25,36.52,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C314,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,77.82,36.52,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C315,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,79.7,36.52,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C316,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,81.58,36.52,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C317,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,83.46,36.52,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C318,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,105.09,29.1,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C319,Fitted,2.2uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,68.8,54.84,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C320,Fitted,2.2uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,66.6,52.5,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C321,Fitted,2.2uF,Capacitor_SMD:C_0201_0603Metric,F.Cu,66.6,51.8,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C401,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,63.412823,40.15,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C323,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,F.Cu,96.07,45.35,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C324,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,90.85,49.385,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C325,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,89.3,49.385,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C326,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,103.84,34.35,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C327,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,103.84,35.91,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C328,Fitted,4.7uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,97.83,33.3,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C329,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,103.84,32.67,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C330,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,103.36,29.26,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C331,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,110.8,30.18,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C332,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,101.53,34.86,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C333,Fitted,470nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,97.83,31.7,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C334,Fitted,10nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,43.93,29.06,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C335,Fitted,10nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,83.83,34.48,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C336,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,110.8,35.42,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C337,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,94.66,54.48,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C338,Fitted,4.0pF,blackpants:C_Murata_GRM033_0201,F.Cu,76.3,32.8,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C339,Fitted,2.7pF,blackpants:C_Murata_GRM033_0201,F.Cu,76.3,38.9,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C340,Fitted,3.9pF,blackpants:C_Murata_GRM033_0201,F.Cu,76.35,51.55,45.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C341,Fitted,15nF,Capacitor_SMD:C_0603_1608Metric,F.Cu,92.03,56.12,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C342,Fitted,10nF C0G,Capacitor_SMD:C_0402_1005Metric,F.Cu,103.065,31.24,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C343,Fitted,1nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,98.14,39.96,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C344,Fitted,10nF C0G,Capacitor_SMD:C_0402_1005Metric,F.Cu,96.42,36.86,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C345,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,96.63,34.28,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C346,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,101.06,42.53,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C347,Fitted,15nF,Capacitor_SMD:C_0603_1608Metric,F.Cu,100.39,45.02,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C401,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,78.54,64.13,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C402,Fitted,4.7uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,79.56,64.13,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C501,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,98.55,67.32,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C502,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,101.595,67.32,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C502,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,102.0,67.32,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C503,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,103.2,69.6,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C504,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,95.6,69.65,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C505,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,97.9,68.9,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C506,Fitted,4.7uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,103.9,67.75,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C507,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,102.9,67.75,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C508,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,95.7,63.1,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C508,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,95.34,63.0,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C509,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,105.65,63.65,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C510,Fitted,100nF,Capacitor_SMD:C_0201_0603Metric,F.Cu,98.4,63.4,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C511,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,95.7,62.0,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C512,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,105.65,61.75,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C513,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,105.65,62.7,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C514,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,92.2,57.9,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C511,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,95.34,62.05,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C512,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,106.51,61.58,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C513,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,106.51,62.71,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C514,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,92.76,58.25,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C515,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,107.6,66.1,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C516,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,107.775,58.4,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C517,Fitted,4.7uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,107.65,67.4,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C520,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,97.3,58.18,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C521,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,101.46,58.18,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C522,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,103.54,58.18,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C525,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,98.34,58.18,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C525,Fitted,4.7uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,98.34,58.18,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C526,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,99.38,58.18,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C528,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,100.42,58.18,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C531,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,102.5,58.18,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C533,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,104.58,58.18,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C533,Fitted,4.7uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,104.58,58.18,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C534,Fitted,4.7uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,103.58,60.795,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C535,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,105.5,59.2,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C540,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,69.7,79.55,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C541,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,63.8,79.9,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C540,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,69.73,79.65,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C541,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,63.87,79.65,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C542,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,64.45,78.2,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C543,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,64.5,87.15,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C544,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,69.5,87.15,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C545,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,58.945,77.775,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C549,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,70.0,79.2,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C543,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,64.545,85.0,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C544,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,69.055,85.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C545,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,58.945,77.775,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C549,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,70.0,78.2,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C550,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,70.0,76.6,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C551,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,66.2,73.8,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C552,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,67.4,73.8,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C701,DNP,DNP,Capacitor_SMD:C_0402_1005Metric,F.Cu,38.95,45.68,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C702,DNP,DNP,Capacitor_SMD:C_0402_1005Metric,F.Cu,35.95,45.68,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C703,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,38.25,52.275,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C704,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,39.95,51.98,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C705,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,51.07,55.8,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C801,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,74.8175,31.75,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C802,Fitted,0.22uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,73.1,33.225,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C551,Fitted,2.2uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,65.87,74.45,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C552,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,67.73,74.45,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C701,DNP,1pF,Capacitor_SMD:C_0402_1005Metric,F.Cu,37.46,45.68,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C702,DNP,1pF,Capacitor_SMD:C_0402_1005Metric,F.Cu,34.110589,44.759411,-135.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C703,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,F.Cu,33.82,52.45,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C704,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,35.46,51.98,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C705,Fitted,4.7uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,50.54,52.26,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C706,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,49.76,50.68,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C707,Fitted,10pF,Capacitor_SMD:C_0402_1005Metric,F.Cu,37.46,51.98,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C708,Fitted,33pF,Capacitor_SMD:C_0402_1005Metric,F.Cu,36.46,51.98,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C801,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,B.Cu,87.75,71.7175,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C802,Fitted,0.22uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,86.275,70.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C803,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,82.5,62.27,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C804,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,76.7,62.77,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 C902,Fitted,10nF,Capacitor_SMD:C_0201_0603Metric,B.Cu,104.95,65.8,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C910,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,B.Cu,102.75,38.25,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C911,Fitted,10nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,103.955,31.95,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C912,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,B.Cu,97.31,35.68,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C913,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,B.Cu,101.16,31.64,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C914,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,B.Cu,97.31,33.6,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C920,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,95.4625,87.35,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C921,Fitted,10nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,93.55,92.3,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C922,Fitted,22uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,104.2,90.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-C923,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,104.2,92.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C910,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,B.Cu,117.15,49.22,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C911,Fitted,10nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,117.33,42.56,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C912,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,B.Cu,112.28,45.1,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C913,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,B.Cu,115.08,42.42,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C914,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,B.Cu,115.08,40.32,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C920,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,B.Cu,89.9,79.28,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C921,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,100.58,46.5,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C922,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,B.Cu,90.49,87.76,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C923,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,92.9,87.29,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C924,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,B.Cu,88.41,87.76,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C930,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,46.48,71.92,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C931,Fitted,1nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,43.18,69.125,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C932,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,42.78,66.44,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C940,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,F.Cu,51.2,172.1625,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C941,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,F.Cu,53.38,172.1625,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C942,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,49.35,169.06,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C943,Fitted,1nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,61.62,171.585,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C944,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,77.94,172.62,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C945,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,77.94,169.38,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C946,Fitted,1nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,83.56,172.04,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C947,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,62.86,173.03,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C948,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,F.Cu,62.02,168.9,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C960,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,B.Cu,36.0,120.995,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C961,Fitted,22uF,Capacitor_SMD:C_0805_2012Metric,B.Cu,38.18,120.995,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C962,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,34.76,124.24,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C963,Fitted,1nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,46.42,122.315,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C964,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,62.74,121.5,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C965,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,62.74,124.52,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C966,Fitted,1nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,68.36,122.11,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C967,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,47.66,120.87,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C968,Fitted,10uF,Capacitor_SMD:C_0603_1608Metric,B.Cu,46.82,125.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C980,Fitted,1nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,89.46,168.28,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C981,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,86.91,171.15,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C982,Fitted,1nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,81.72,123.89,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C983,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,75.79,123.42,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C984,Fitted,1nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,50.24,76.13,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C985,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,51.7325,71.51,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C986,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,57.18,63.29,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C987,Fitted,10nF,Capacitor_SMD:C_0402_1005Metric,B.Cu,56.83,66.22,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C988,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,54.69,72.73,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C989,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,50.9425,77.51,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C990,Fitted,1nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,54.63,68.76,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C991,Fitted,1nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,49.06,68.76,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C993,Fitted,100nF,Capacitor_SMD:C_0402_1005Metric,F.Cu,48.54,60.43,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+C994,Fitted,1uF,Capacitor_SMD:C_0402_1005Metric,F.Cu,50.96,60.37,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+D1,Fitted,TPD1E10B06DPYR,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,B.Cu,33.55,83.1,180.0,Drawing-based package,${KIPRJMOD}/step/TI-X1SON-DPY0002A.step,0.0,0.0,0.0,0.0,0.0,0.0
 D6,Fitted,LED,LED_SMD:LED_0603_1608Metric,B.Cu,73.2875,107.3,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 D8,Fitted,LED,LED_SMD:LED_0603_1608Metric,B.Cu,77.8,91.7,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 D13,Fitted,1N5819WS,Diode_SMD:D_SOD-323,B.Cu,47.4,111.95,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step,0.0,0.0,0.0,0.0,0.0,0.0
-D15,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,47.056202,165.554999,180.0,EasyEDA C5175311,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
-D16,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,61.065002,165.554999,180.0,EasyEDA C5175311,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
-D17,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,89.065002,165.554999,180.0,EasyEDA C5175311,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
-D18,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,102.915002,165.554999,180.0,EasyEDA C5175311,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
-D19,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,45.809754,111.792538,0.0,EasyEDA C5175311,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
-D20,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,60.400002,111.794999,0.0,EasyEDA C5175311,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
-D21,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,89.600002,111.789999,0.0,EasyEDA C5175311,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
-D22,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,104.215002,111.794999,0.0,EasyEDA C5175311,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
-D901,Fitted,MSS2P3,Diode_SMD:D_MicroSMP_LargeCathode,B.Cu,96.57,90.07,90.0,EasyEDA C466984,${KIPRJMOD}/step/MSS2P3.step,0.0,0.0,0.01,0.0,0.0,0.0
-F1,Fitted,4A hold,Fuse:Fuse_1812_4532Metric,B.Cu,44.1375,176.4,180.0,"1812 body example only, EasyEDA C7542976",${KIPRJMOD}/step/PPTC-1812.step,0.0,0.0,0.0,0.0,0.0,0.0
-F2,DNP,TBD,Fuse:Fuse_1812_4532Metric,B.Cu,33.75,130.59,-90.0,"1812 body example only, EasyEDA C7542976",${KIPRJMOD}/step/PPTC-1812.step,0.0,0.0,0.0,0.0,0.0,0.0
-H1,PCB feature,CaseScrew,MountingHole:MountingHole_2.7mm_Pad,F.Cu,33.0,30.0,0.0,"Hole only, no fastener model",,,,,,,
-H2,PCB feature,CaseScrew,MountingHole:MountingHole_2.7mm_Pad,F.Cu,117.0,30.0,0.0,"Hole only, no fastener model",,,,,,,
-H3,PCB feature,CaseScrew,MountingHole:MountingHole_2.7mm_Pad,F.Cu,117.0,177.0,0.0,"Hole only, no fastener model",,,,,,,
-H4,PCB feature,CaseScrew,MountingHole:MountingHole_2.7mm_Pad,F.Cu,33.0,177.0,0.0,"Hole only, no fastener model",,,,,,,
-H6,PCB feature,CaseScrew,MountingHole:MountingHole_2.7mm_Pad,F.Cu,33.0,108.0,0.0,"Hole only, no fastener model",,,,,,,
-H7,PCB feature,CaseScrew,MountingHole:MountingHole_2.7mm_Pad,F.Cu,117.0,108.0,0.0,"Hole only, no fastener model",,,,,,,
-J3,PCB feature,Conn_ARM_SWD_TagConnect_TC2030-NL,Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical,B.Cu,66.565,110.53,90.0,Tag-Connect lands,,,,,,,
-J4,Fitted,USB_A,blackpants:USB_A_Receptacle_GCT_1,B.Cu,114.6,98.3,-90.0,Existing project STEP,${KIPRJMOD}/step/usb1046-xx-0190-l-b-x_revb1.step,0.0,-6.8,0.0,-90.0,-0.0,-0.0
-J5,Fitted,USB_A,blackpants:USB_A_Receptacle_GCT_1,B.Cu,35.4,98.3,90.0,Existing project STEP,${KIPRJMOD}/step/usb1046-xx-0190-l-b-x_revb1.step,-0.0,-6.8,0.0,-90.0,-0.0,-0.0
+D15,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,47.056202,165.554999,180.0,EasyEDA C5175311 · representative colour variant,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
+D16,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,61.065002,165.554999,180.0,EasyEDA C5175311 · representative colour variant,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
+D17,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,89.065002,165.554999,180.0,EasyEDA C5175311 · representative colour variant,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
+D18,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,102.915002,165.554999,180.0,EasyEDA C5175311 · representative colour variant,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
+D19,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,45.809754,111.792538,0.0,EasyEDA C5175311 · representative colour variant,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
+D20,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,60.400002,111.794999,0.0,EasyEDA C5175311 · representative colour variant,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
+D21,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,89.600002,111.789999,0.0,EasyEDA C5175311 · representative colour variant,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
+D22,Fitted,LED,keyboard_leds:LTW-010DCG,F.Cu,104.215002,111.794999,0.0,EasyEDA C5175311 · representative colour variant,${KIPRJMOD}/step/LTW-010DCG-SR-G.step,0.0,-0.09,0.21,0.0,0.0,180.0
+D101,Fitted,TPD1E01B04DPLR,blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm,B.Cu,100.905,82.67,-90.0,Drawing-based package,${KIPRJMOD}/step/TI-X2SON-DPL0002.step,0.0,0.0,0.0,0.0,0.0,0.0
+D102,Fitted,TPD1E01B04DPLR,blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm,B.Cu,101.82,81.57,-90.0,Drawing-based package,${KIPRJMOD}/step/TI-X2SON-DPL0002.step,0.0,0.0,0.0,0.0,0.0,0.0
+D103,Fitted,TPD1E01B04DPLR,blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm,B.Cu,101.82,80.03,90.0,Drawing-based package,${KIPRJMOD}/step/TI-X2SON-DPL0002.step,0.0,0.0,0.0,0.0,0.0,0.0
+D104,Fitted,TPD1E01B04DPLR,blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm,B.Cu,100.905,78.79,90.0,Drawing-based package,${KIPRJMOD}/step/TI-X2SON-DPL0002.step,0.0,0.0,0.0,0.0,0.0,0.0
+D105,Fitted,TPD1E01B04DPLR,blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm,B.Cu,101.82,77.83,90.0,Drawing-based package,${KIPRJMOD}/step/TI-X2SON-DPL0002.step,0.0,0.0,0.0,0.0,0.0,0.0
+D107,Fitted,TPD1E01B04DPLR,blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm,B.Cu,101.82,76.07,-90.0,Drawing-based package,${KIPRJMOD}/step/TI-X2SON-DPL0002.step,0.0,0.0,0.0,0.0,0.0,0.0
+D108,Fitted,TPD1E01B04DPLR,blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm,B.Cu,101.82,74.53,90.0,Drawing-based package,${KIPRJMOD}/step/TI-X2SON-DPL0002.step,0.0,0.0,0.0,0.0,0.0,0.0
+D109,Fitted,TPD1E01B04DPLR,blackpants:D_TI_X2SON_DPL-2_0.6x0.3mm_P0.44mm,B.Cu,100.905,73.23,90.0,Drawing-based package,${KIPRJMOD}/step/TI-X2SON-DPL0002.step,0.0,0.0,0.0,0.0,0.0,0.0
+D121,Fitted,TPD1E10B06DPYR,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,B.Cu,40.84,62.93,0.0,Drawing-based package,${KIPRJMOD}/step/TI-X1SON-DPY0002A.step,0.0,0.0,0.0,0.0,0.0,0.0
+D122,Fitted,TPD1E10B06DPYR,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,B.Cu,40.36,57.98,90.0,Drawing-based package,${KIPRJMOD}/step/TI-X1SON-DPY0002A.step,0.0,0.0,0.0,0.0,0.0,0.0
+D123,Fitted,TPD1E10B06DPYR,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,B.Cu,115.62,66.359611,0.0,Drawing-based package,${KIPRJMOD}/step/TI-X1SON-DPY0002A.step,0.0,0.0,0.0,0.0,0.0,0.0
+D124,Fitted,SMF6.0A,blackpants:D_SMF_Littelfuse_SOD-123FL,F.Cu,38.15,60.08,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123F.step,0.0,0.0,0.0,0.0,0.0,0.0
+D501,Fitted,PMU,LED_SMD:LED_0603_1608Metric,F.Cu,113.25,63.8125,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+D701,DNP,RF ESD,Diode_SMD:D_0402_1005Metric,F.Cu,33.965,41.02,180.0,Drawing-based package,${KIPRJMOD}/step/Littelfuse-AXGD10402KR.step,0.0,0.0,0.0,0.0,0.0,0.0
+D702,Fitted,TVS,Package_SON:Texas_DPY0002A_0.6x1mm_P0.65mm,F.Cu,32.26,51.85,-90.0,Drawing-based package,${KIPRJMOD}/step/TI-X1SON-DPY0002A.step,0.0,0.0,0.0,0.0,0.0,0.0
+D901,Fitted,9V1,Diode_SMD:D_SOD-323,F.Cu,75.13,170.0275,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step,0.0,0.0,0.0,0.0,0.0,0.0
+D902,Fitted,1N5819WS,Diode_SMD:D_SOD-323,F.Cu,69.65,172.87,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step,0.0,0.0,0.0,0.0,0.0,0.0
+D903,Fitted,FAULT,LED_SMD:LED_0603_1608Metric,B.Cu,86.93,176.66,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+D904,Fitted,CHARGE,LED_SMD:LED_0603_1608Metric,B.Cu,93.63,176.66,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+D905,Fitted,9V1,Diode_SMD:D_SOD-323,B.Cu,59.93,123.8725,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step,0.0,0.0,0.0,0.0,0.0,0.0
+D906,Fitted,1N5819WS,Diode_SMD:D_SOD-323,B.Cu,54.45,121.03,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step,0.0,0.0,0.0,0.0,0.0,0.0
+D907,Fitted,FAULT,LED_SMD:LED_0603_1608Metric,B.Cu,86.93,123.28,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+D908,Fitted,CHARGE,LED_SMD:LED_0603_1608Metric,B.Cu,93.63,123.28,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+D909,Fitted,9V1,Diode_SMD:D_SOD-323,F.Cu,77.94,176.03,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step,0.0,0.0,0.0,0.0,0.0,0.0
+D910,Fitted,9V1,Diode_SMD:D_SOD-323,B.Cu,62.93,115.975,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step,0.0,0.0,0.0,0.0,0.0,0.0
+F1,Fitted,5A,blackpants:Fuse_Littelfuse_451_6.10x2.69mm,B.Cu,44.7475,176.4,180.0,Drawing-based package,${KIPRJMOD}/step/Littelfuse-0451005-MRL.step,0.0,0.0,0.0,0.0,0.0,0.0
+F2,Fitted,5A,blackpants:Fuse_Littelfuse_451_6.10x2.69mm,B.Cu,33.65,130.87,-90.0,Drawing-based package,${KIPRJMOD}/step/Littelfuse-0451005-MRL.step,0.0,0.0,0.0,0.0,0.0,0.0
+FID1,PCB feature,Fiducial,Fiducial:Fiducial_1mm_Mask2mm,F.Cu,37.25,32.25,0.0,Global fiducial,,,,,,,
+FID2,PCB feature,Fiducial,Fiducial:Fiducial_1mm_Mask2mm,F.Cu,115.0,34.75,0.0,Global fiducial,,,,,,,
+FID3,PCB feature,Fiducial,Fiducial:Fiducial_1mm_Mask2mm,F.Cu,110.25,175.0,0.0,Global fiducial,,,,,,,
+FID4,PCB feature,Fiducial,Fiducial:Fiducial_1mm_Mask2mm,B.Cu,37.25,32.25,0.0,Global fiducial,,,,,,,
+FID5,PCB feature,Fiducial,Fiducial:Fiducial_1mm_Mask2mm,B.Cu,115.0,34.75,0.0,Global fiducial,,,,,,,
+FID6,PCB feature,Fiducial,Fiducial:Fiducial_1mm_Mask2mm,B.Cu,99.75,151.5,0.0,Global fiducial,,,,,,,
+FID7,PCB feature,Fiducial,Fiducial:Fiducial_1mm_Mask2mm,B.Cu,46.5,58.25,0.0,Local fiducial for U201,,,,,,,
+FID8,PCB feature,Fiducial,Fiducial:Fiducial_1mm_Mask2mm,B.Cu,84.0,56.25,0.0,Local fiducial for U201,,,,,,,
+H1,PCB feature,CaseScrew,MountingHole:MountingHole_2.7mm_Pad,F.Cu,33.0,30.0,0.0,Plated mounting hole,,,,,,,
+H2,PCB feature,CaseScrew,MountingHole:MountingHole_2.7mm_Pad,F.Cu,117.0,30.0,0.0,Plated mounting hole,,,,,,,
+H3,PCB feature,CaseScrew,MountingHole:MountingHole_2.7mm_Pad,F.Cu,117.0,177.0,0.0,Plated mounting hole,,,,,,,
+H4,PCB feature,CaseScrew,MountingHole:MountingHole_2.7mm_Pad,F.Cu,33.0,177.0,0.0,Plated mounting hole,,,,,,,
+H6,PCB feature,CaseScrew,MountingHole:MountingHole_2.7mm_Pad,F.Cu,33.0,108.0,0.0,Plated mounting hole,,,,,,,
+H7,PCB feature,CaseScrew,MountingHole:MountingHole_2.7mm_Pad,F.Cu,117.0,108.0,0.0,Plated mounting hole,,,,,,,
+J3,PCB feature,Conn_ARM_SWD_TagConnect_TC2030-NL,Connector:Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical,B.Cu,66.565,110.53,90.0,Tag-Connect SWD lands,,,,,,,
+J4,Fitted,USB_A,blackpants:USB_A_Receptacle_GCT_1,B.Cu,114.6,98.3,-90.0,Project connector STEP,${KIPRJMOD}/step/usb1046-xx-0190-l-b-x_revb1.step,0.0,-6.8,0.0,-90.0,-0.0,-0.0
+J5,Fitted,USB_A,blackpants:USB_A_Receptacle_GCT_1,B.Cu,35.4,98.3,90.0,Project connector STEP,${KIPRJMOD}/step/usb1046-xx-0190-l-b-x_revb1.step,-0.0,-6.8,0.0,-90.0,-0.0,-0.0
 J101,Fitted,USB-C / recovery,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,B.Cu,35.0575,60.08,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step,0.0,0.0,0.0,0.0,0.0,0.0
-J105,Fitted,microSD / boot,Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5,B.Cu,111.125,79.675,-90.0,Existing project STEP,${KIPRJMOD}/step/DM3AT-SF-PEJM5.stp,-165.2,-154.0,0.0,0.0,0.0,0.0
-J701,Fitted,Antenna,Connector_Coaxial:SMA_Amphenol_901-143_Horizontal,B.Cu,34.45,38.85,-90.0,"Existing SMA model, verify actual part",${KIPRJMOD}/step/CONREVSMA002-G.step,0.0,0.0,0.0,90.0,180.0,0.0
-J801,Fitted,Conn_01x20_MountingPin,Connector_FFC-FPC:Hirose_FH12-20S-0.5SH_1x20-1MP_P0.50mm_Horizontal,B.Cu,60.682823,36.5307,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Connector_FFC-FPC.3dshapes/Hirose_FH12-20S-0.5SH_1x20-1MP_P0.50mm_Horizontal.step,0.0,0.0,0.0,0.0,0.0,0.0
-JP4,PCB feature,SolderJumper_2_Bridged,Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm,B.Cu,65.75,98.4,180.0,Bare jumper,,,,,,,
-JP5,PCB feature,SolderJumper_3_Bridged12,Jumper:SolderJumper-3_P1.3mm_Bridged2Bar12_RoundedPad1.0x1.5mm,B.Cu,73.2,89.2425,0.0,Bare jumper,,,,,,,
-JP6,PCB feature,SolderJumper_2_Bridged,Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm,B.Cu,69.4,91.32,90.0,Bare jumper,,,,,,,
+J105,Fitted,microSD / boot,Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5,B.Cu,111.125,79.675,-90.0,Project connector STEP,${KIPRJMOD}/step/DM3AT-SF-PEJM5.stp,-165.2,-154.0,0.0,0.0,0.0,0.0
+J301,Fitted,2-2013289-1,blackpants:TE_2-2013289-1_DDR3-SODIMM_H5.2mm_204P,B.Cu,75.1,32.8,0.0,Drawing-based TE 2-2013289-1 with 204 contacts,${KIPRJMOD}/step/TE-2-2013289-1.step,0.0,0.0,0.0,0.0,0.0,0.0
+J301,Fitted,2-2013289-1,blackpants:TE_2-2013289-1_DDR3-SODIMM_H5.2mm_204P,B.Cu,75.1,32.8,0.0,Drawing-based DDR3L module for fit review,${KIPRJMOD}/step/SO-DIMM-204-PC3L-8GB-2Rx8.step,0.0,0.0,0.0,0.0,0.0,0.0
+J701,Fitted,Antenna,blackpants:SMA_Amphenol_901-143_Horizontal_D1.8,B.Cu,34.45,38.85,-90.0,EasyEDA C3172899,${KIPRJMOD}/step/Amphenol-RF-901-143.step,0.0,0.0,0.64,0.0,0.0,-90.0
+J801,Fitted,FH12-20S-0.5SH(55),Connector_FFC-FPC:Hirose_FH12-20S-0.5SH_1x20-1MP_P0.50mm_Horizontal,F.Cu,75.0,67.55,0.0,Project connector STEP,${KIPRJMOD}/step/Hirose-FH12-20S-0.5SH-55.step,0.0,0.0,0.0,0.0,0.0,0.0
+JP4,PCB feature,SolderJumper_2_Bridged,Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm,B.Cu,65.75,98.4,180.0,Etched solder link,,,,,,,
+JP5,PCB feature,SolderJumper_3_Bridged12,Jumper:SolderJumper-3_P1.3mm_Bridged2Bar12_RoundedPad1.0x1.5mm,B.Cu,73.2,89.2425,0.0,Etched solder link,,,,,,,
+JP6,PCB feature,SolderJumper_2_Bridged,Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm,B.Cu,69.4,91.32,90.0,Etched solder link,,,,,,,
 L3,Fitted,6.8uH,Inductor_SMD:L_Vishay_IFSC-1515AH_4x4x1.8mm,B.Cu,51.6,114.7,180.0,Drawing-based package,${KIPRJMOD}/step/Vishay-IFSC-1515AH.step,0.0,0.0,0.0,0.0,0.0,0.0
-L501,Fitted,1uH,Inductor_SMD:L_Changjiang_FTC322520S,B.Cu,94.9,59.4,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC322520S.step,0.0,0.0,0.0,0.0,0.0,0.0
-L502,Fitted,1uH,Inductor_SMD:L_Changjiang_FTC322520S,B.Cu,107.15,63.8,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC322520S.step,0.0,0.0,0.0,0.0,0.0,0.0
-L503,Fitted,1uH,Inductor_SMD:L_Changjiang_FTC322520S,B.Cu,107.5,60.75,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC322520S.step,0.0,0.0,0.0,0.0,0.0,0.0
-L504,Fitted,1uH,Inductor_SMD:L_Changjiang_FTC322520S,B.Cu,100.2,68.5,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC322520S.step,0.0,0.0,0.0,0.0,0.0,0.0
-L505,Fitted,1uH,Inductor_SMD:L_Changjiang_FTC322520S,B.Cu,69.5,83.5,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC322520S.step,0.0,0.0,0.0,0.0,0.0,0.0
-L506,Fitted,1uH,Inductor_SMD:L_Changjiang_FTC322520S,B.Cu,64.5,83.5,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC322520S.step,0.0,0.0,0.0,0.0,0.0,0.0
-L507,Fitted,1uH,Inductor_SMD:L_Changjiang_FTC322520S,B.Cu,61.87,77.0,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC322520S.step,0.0,0.0,0.0,0.0,0.0,0.0
-L701,Fitted,120R @100MHz / >=0.6A,Inductor_SMD:L_0603_1608Metric,F.Cu,39.75,49.4,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-L801,Fitted,22uH,Inductor_SMD:L_1210_3225Metric,B.Cu,75.7375,29.6,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1210_3225Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-L901,Fitted,1uH,Inductor_SMD:L_Changjiang_FTC322520S,B.Cu,98.45,38.8,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC322520S.step,0.0,0.0,0.0,0.0,0.0,0.0
-L902,Fitted,2.2uH / Isat >= 2A,Inductor_SMD:L_Coilcraft_XAL4020-XXX,B.Cu,100.0,90.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Coilcraft_XAL4020-XXX.step,0.0,0.0,0.0,0.0,0.0,0.0
-NT301,PCB feature,DRAM sense,NetTie:NetTie-2_SMD_Pad0.5mm,F.Cu,92.55,50.5,90.0,Copper net tie,,,,,,,
+L301,Fitted,470nH,blackpants:L_Taiyo-Yuden_LSEUC2016KK_2.0x1.6mm,F.Cu,95.2,50.26,180.0,"Taiyo Yuden L_EUC2016KK, manufacturer STEP",${KIPRJMOD}/step/Taiyo-Yuden-L_EUC2016KK.step,0.0,0.0,0.0,0.0,0.0,0
+L302,Fitted,6.8nH,blackpants:L_Murata_LQG15HS_0402,F.Cu,75.3,31.63,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+L303,Fitted,6.8nH,blackpants:L_Murata_LQG15HS_0402,F.Cu,77.0,31.63,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+L304,Fitted,7.5nH,blackpants:L_Murata_LQG15HS_0402,F.Cu,75.6,33.97,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+L305,Fitted,7.5nH,blackpants:L_Murata_LQG15HS_0402,F.Cu,77.3,33.97,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+L306,Fitted,5.6nH,blackpants:L_Murata_LQG15HS_0402,F.Cu,75.8,37.77,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+L307,Fitted,5.6nH,blackpants:L_Murata_LQG15HS_0402,F.Cu,76.8,37.77,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+L501,Fitted,1uH,blackpants:L_Samsung_CIGT252010TM,B.Cu,95.18,60.03,180.0,Drawing-based package,${KIPRJMOD}/step/Samsung-CIGT252010TM.step,0.0,0.0,0.0,0.0,0.0,0.0
+L502,Fitted,1uH,blackpants:L_Samsung_CIGT252010TM,B.Cu,106.98,63.8,0.0,Drawing-based package,${KIPRJMOD}/step/Samsung-CIGT252010TM.step,0.0,0.0,0.0,0.0,0.0,0.0
+L503,Fitted,1uH,blackpants:L_Samsung_CIGT252010TM,B.Cu,106.98,60.8,0.0,Drawing-based package,${KIPRJMOD}/step/Samsung-CIGT252010TM.step,0.0,0.0,0.0,0.0,0.0,0.0
+L504,Fitted,1uH,Inductor_SMD:L_Changjiang_FTC322520S,B.Cu,100.2,68.5,-90.0,KiCad 3.2 × 2.5 × 2.0 envelope for APV APH322520C1R0MP03,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC322520S.step,0.0,0.0,0.0,0.0,0.0,0.0
+L505,Fitted,1uH,Inductor_SMD:L_Changjiang_FTC322520S,B.Cu,69.2,82.28,-90.0,KiCad 3.2 × 2.5 × 2.0 envelope for APV APH322520C1R0MP03,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC322520S.step,0.0,0.0,0.0,0.0,0.0,0.0
+L506,Fitted,1uH,Inductor_SMD:L_Changjiang_FTC322520S,B.Cu,64.4,82.28,-90.0,KiCad 3.2 × 2.5 × 2.0 envelope for APV APH322520C1R0MP03,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC322520S.step,0.0,0.0,0.0,0.0,0.0,0.0
+L507,Fitted,1uH,Inductor_SMD:L_Changjiang_FTC322520S,B.Cu,61.87,77.0,180.0,KiCad 3.2 × 2.5 × 2.0 envelope for APV APH322520C1R0MP03,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC322520S.step,0.0,0.0,0.0,0.0,0.0,0.0
+L701,Fitted,120R @100MHz / >=0.6A,Inductor_SMD:L_0603_1608Metric,F.Cu,35.46,49.04,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0603_1608Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+L801,Fitted,22uH,Inductor_SMD:L_1210_3225Metric,B.Cu,89.9,72.6375,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_1210_3225Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+L901,Fitted,1uH,Inductor_SMD:L_Changjiang_FTC322520S,B.Cu,113.35,49.9,0.0,KiCad 3.2 × 2.5 × 2.0 envelope for APV APH322520C1R0MP03,${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Changjiang_FTC322520S.step,0.0,0.0,0.0,0.0,0.0,0.0
+L902,Fitted,470nH,blackpants:L_Taiyo-Yuden_LSEUC2016KK_2.0x1.6mm,B.Cu,89.45,84.53,-90.0,"Taiyo Yuden L_EUC2016KK, manufacturer STEP",${KIPRJMOD}/step/Taiyo-Yuden-L_EUC2016KK.step,0.0,0.0,0.0,0.0,0.0,0
 PWR_BUTTON1,Fitted,Power,blackpants:PTS847MM160LSMTR2_Edge,B.Cu,118.9,66.359611,-90.0,Drawing-based package,${KIPRJMOD}/step/PTS847MM160LSMTR2.step,0.0,0.0,0.0,0.0,0.0,0.0
+Q301,Fitted,AO3400A,Package_TO_SOT_SMD:SOT-23,F.Cu,110.66,41.88,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,0.0,0.0,0.0,0.0,0.0,0.0
+Q901,Fitted,AO3401A,Package_TO_SOT_SMD:SOT-23,F.Cu,72.12,170.0275,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,0.0,0.0,0.0,0.0,0.0,0.0
+Q902,Fitted,AO3401A,Package_TO_SOT_SMD:SOT-23,F.Cu,68.09,170.0275,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,0.0,0.0,0.0,0.0,0.0,0.0
+Q903,Fitted,AO3401A,Package_TO_SOT_SMD:SOT-23,B.Cu,56.92,123.8725,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,0.0,0.0,0.0,0.0,0.0,0.0
+Q904,Fitted,AO3401A,Package_TO_SOT_SMD:SOT-23,B.Cu,52.89,123.8725,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,0.0,0.0,0.0,0.0,0.0,0.0
+Q905,Fitted,AO3401A,Package_TO_SOT_SMD:SOT-23,F.Cu,73.0575,175.875,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,0.0,0.0,0.0,0.0,0.0,0.0
+Q906,Fitted,AO3401A,Package_TO_SOT_SMD:SOT-23,B.Cu,57.55,115.8625,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,0.0,0.0,0.0,0.0,0.0,0.0
 R2,Fitted,1k,Resistor_SMD:R_0402_1005Metric,B.Cu,74.075,108.98,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 R3,Fitted,5.1K,Resistor_SMD:R_0402_1005Metric,B.Cu,72.3,91.7,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 R4,Fitted,5.1K,Resistor_SMD:R_0402_1005Metric,B.Cu,71.3,91.7,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R5,Fitted,1M,Resistor_SMD:R_0402_1005Metric,B.Cu,78.835,99.11,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R6,Fitted,100K,Resistor_SMD:R_0402_1005Metric,B.Cu,75.88,91.04,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R7,Fitted,100K,Resistor_SMD:R_0402_1005Metric,B.Cu,75.88,92.04,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R5,DNP,1M,Resistor_SMD:R_0402_1005Metric,B.Cu,78.835,99.11,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R6,Fitted,10k,Resistor_SMD:R_0402_1005Metric,B.Cu,76.05,89.14,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R7,Fitted,100K,Resistor_SMD:R_0402_1005Metric,B.Cu,77.25,89.14,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 R8,Fitted,12K,Resistor_SMD:R_0402_1005Metric,B.Cu,77.88,101.57,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R9,Fitted,100K,Resistor_SMD:R_0402_1005Metric,B.Cu,75.65,94.19,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 R10,Fitted,5.1K,Resistor_SMD:R_0402_1005Metric,B.Cu,73.3,91.7,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R13,Fitted,100K,Resistor_SMD:R_0402_1005Metric,B.Cu,78.8,94.29,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R13,Fitted,47k,Resistor_SMD:R_0402_1005Metric,B.Cu,78.8,94.29,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 R19,Fitted,1K,Resistor_SMD:R_0402_1005Metric,B.Cu,77.8,94.3,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 R22,Fitted,100K,Resistor_SMD:R_0402_1005Metric,B.Cu,56.55,109.26,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R23,Fitted,4R7,Resistor_SMD:R_0402_1005Metric,B.Cu,48.665,110.06,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R23,Fitted,10,Resistor_SMD:R_0402_1005Metric,B.Cu,48.665,110.06,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 R27,Fitted,100K,Resistor_SMD:R_0402_1005Metric,B.Cu,69.09,93.715,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 R28,Fitted,100K,Resistor_SMD:R_0402_1005Metric,B.Cu,69.09,94.985,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 R33,Fitted,1k,Resistor_SMD:R_0402_1005Metric,B.Cu,75.92,108.98,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R103,Fitted,10k,Resistor_SMD:R_0402_1005Metric,B.Cu,100.0,80.25,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R104,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,100.0,75.85,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R105,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,100.0,74.75,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R106,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,100.0,82.45,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R107,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,100.0,81.35,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R108,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,96.0,74.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R121,Fitted,5.1k,Resistor_SMD:R_0402_1005Metric,B.Cu,41.0,65.5,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R122,Fitted,5.1k,Resistor_SMD:R_0402_1005Metric,B.Cu,41.0,58.33,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R123,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,41.0,57.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R124,Fitted,150k,Resistor_SMD:R_0402_1005Metric,B.Cu,43.0,57.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R35,Fitted,10k,Resistor_SMD:R_0402_1005Metric,B.Cu,66.165,90.78,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R36,Fitted,10k,Resistor_SMD:R_0402_1005Metric,B.Cu,68.58,96.55,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R103,Fitted,10k,Resistor_SMD:R_0402_1005Metric,B.Cu,99.0,80.25,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R104,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,99.0,75.85,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R105,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,99.0,74.75,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R106,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,99.0,82.45,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R107,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,99.0,81.35,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R108,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,95.12,73.96,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R121,Fitted,100,Resistor_SMD:R_0402_1005Metric,B.Cu,41.0,63.94,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R122,Fitted,100,Resistor_SMD:R_0402_1005Metric,B.Cu,41.84,58.33,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R123,Fitted,10k,Resistor_SMD:R_0402_1005Metric,B.Cu,41.0,56.82,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R124,Fitted,30k,Resistor_SMD:R_0402_1005Metric,B.Cu,44.5,56.31,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R125,Fitted,1k,Resistor_SMD:R_0402_1005Metric,B.Cu,50.58,54.6,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 R201,Fitted,0,Resistor_SMD:R_0402_1005Metric,B.Cu,70.3,46.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 R203,Fitted,33,Resistor_SMD:R_0402_1005Metric,B.Cu,58.65,60.57,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R204,Fitted,1k,Resistor_SMD:R_0402_1005Metric,F.Cu,55.0,57.0,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R205,Fitted,1k,Resistor_SMD:R_0402_1005Metric,F.Cu,55.5,52.5,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R206,DNP,47k,Resistor_SMD:R_0402_1005Metric,F.Cu,54.0,57.0,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R207,DNP,47k,Resistor_SMD:R_0402_1005Metric,F.Cu,54.5,52.5,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R208,Fitted,33,Resistor_SMD:R_0201_0603Metric,B.Cu,58.6,47.85,-45.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R209,Fitted,200 / 1%,Resistor_SMD:R_0402_1005Metric,F.Cu,62.25,60.0,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R210,Fitted,200 / 1%,Resistor_SMD:R_0402_1005Metric,B.Cu,59.6,63.8,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R204,Fitted,1k,Resistor_SMD:R_0402_1005Metric,B.Cu,52.62,54.98,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R205,Fitted,1k,Resistor_SMD:R_0402_1005Metric,B.Cu,52.62,51.98,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R206,DNP,47k,Resistor_SMD:R_0402_1005Metric,B.Cu,52.62,53.98,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R207,DNP,47k,Resistor_SMD:R_0402_1005Metric,B.Cu,52.62,52.98,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R208,Fitted,33,Resistor_SMD:R_0201_0603Metric,B.Cu,57.989037,47.964844,-45.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R209,Fitted,200 / 1%,Resistor_SMD:R_0402_1005Metric,F.Cu,61.825,59.8133,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R210,Fitted,200 / 1%,Resistor_SMD:R_0402_1005Metric,F.Cu,60.545,58.225,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 R211,Fitted,10k / 1%,Resistor_SMD:R_0402_1005Metric,F.Cu,59.096038,44.3,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R212,Fitted,3.9k / 1%,Resistor_SMD:R_0402_1005Metric,F.Cu,57.21,45.3,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R212,Fitted,3.9k / 1%,Resistor_SMD:R_0402_1005Metric,F.Cu,57.266038,43.2,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 R213,Fitted,10k / 1%,Resistor_SMD:R_0402_1005Metric,F.Cu,60.9,45.99,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R214,Fitted,2.7k / 1%,Resistor_SMD:R_0402_1005Metric,F.Cu,60.9,44.01,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R301,Fitted,120 / 1%,Resistor_SMD:R_0402_1005Metric,F.Cu,71.6,59.2,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R302,Fitted,240 / 1%,Resistor_SMD:R_0402_1005Metric,F.Cu,80.5,60.5,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R501,Fitted,2.2k,Resistor_SMD:R_0402_1005Metric,B.Cu,79.0,65.3,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R502,Fitted,2.2k,Resistor_SMD:R_0402_1005Metric,B.Cu,80.0,65.3,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R214,Fitted,5.1k / 1%,Resistor_SMD:R_0402_1005Metric,F.Cu,60.9,44.01,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R301,Fitted,120 / 1%,Resistor_SMD:R_0402_1005Metric,F.Cu,69.425,57.87,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R302,Fitted,4.7k,Resistor_SMD:R_0402_1005Metric,F.Cu,52.57,36.54,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R307,Fitted,0,Resistor_SMD:R_0402_1005Metric,F.Cu,67.6,31.63,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R308,Fitted,0,Resistor_SMD:R_0402_1005Metric,F.Cu,67.6,33.97,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R309,Fitted,4.7k,Resistor_SMD:R_0402_1005Metric,F.Cu,66.48,32.8,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R310,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,46.45,29.07,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R311,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,51.55,36.54,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R312,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,94.35,36.89,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R313,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,101.49,28.95,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R314,Fitted,19.6k,Resistor_SMD:R_0402_1005Metric,F.Cu,93.65,47.47,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R315,Fitted,19.6k,Resistor_SMD:R_0402_1005Metric,F.Cu,92.4,46.45,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R316,Fitted,22k,Resistor_SMD:R_0402_1005Metric,F.Cu,93.65,45.45,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R317,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,42.03,29.06,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R318,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,42.03,30.16,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R319,Fitted,4.7k,Resistor_SMD:R_0402_1005Metric,F.Cu,106.15,39.55,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R320,Fitted,4.7k,Resistor_SMD:R_0402_1005Metric,F.Cu,105.12,39.55,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R321,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,82.39,32.995,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R322,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,83.35,32.995,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R323,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,45.89,36.54,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R324,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,47.01,36.54,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R325,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,50.99,29.06,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R326,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,52.11,29.06,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R327,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,95.99,29.06,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R328,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,97.11,29.06,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R329,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,101.09,39.57,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R330,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,102.21,39.57,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R331,Fitted,47k,Resistor_SMD:R_0402_1005Metric,F.Cu,97.7,48.95,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R332,Fitted,0,Resistor_SMD:R_0402_1005Metric,F.Cu,89.57,56.45,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R333,Fitted,47k,Resistor_SMD:R_0402_1005Metric,F.Cu,90.08,54.99,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R334,Fitted,19.6k,Resistor_SMD:R_0402_1005Metric,F.Cu,96.64,57.13,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R335,Fitted,11.8k,Resistor_SMD:R_0402_1005Metric,F.Cu,96.64,55.07,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R336,Fitted,0.010,blackpants:Vishay_WSL0603,F.Cu,107.69,31.08,0.0,"Vishay WSL0603 welded package, drawing 30100",${KIPRJMOD}/step/Vishay-WSL0603.step,0.0,0.0,0.0,0.0,0.0,0
+R337,Fitted,0.010,blackpants:Vishay_WSL0603,F.Cu,107.69,34.52,0.0,"Vishay WSL0603 welded package, drawing 30100",${KIPRJMOD}/step/Vishay-WSL0603.step,0.0,0.0,0.0,0.0,0.0,0
+R338,Fitted,2.2k,Resistor_SMD:R_0402_1005Metric,F.Cu,100.49,28.95,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R339,Fitted,2.2k,Resistor_SMD:R_0402_1005Metric,F.Cu,99.49,28.95,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R340,Fitted,10k,Resistor_SMD:R_0402_1005Metric,F.Cu,98.49,28.95,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R341,Fitted,2.2k,Resistor_SMD:R_0402_1005Metric,F.Cu,99.55,39.43,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R342,Fitted,2.2k,Resistor_SMD:R_0402_1005Metric,F.Cu,99.55,40.5,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R343,Fitted,2.2k / 0.05%,Resistor_SMD:R_0402_1005Metric,F.Cu,101.4,36.38,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R344,Fitted,2.2k / 0.05%,Resistor_SMD:R_0402_1005Metric,F.Cu,101.4,37.45,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R345,Fitted,1M,Resistor_SMD:R_0402_1005Metric,F.Cu,95.37,36.86,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R346,Fitted,0.022,blackpants:Vishay_WSL0603,F.Cu,107.69,29.28,180.0,"Vishay WSL0603 welded package, drawing 30100",${KIPRJMOD}/step/Vishay-WSL0603.step,0.0,0.0,0.0,0.0,0.0,0
+R347,Fitted,0.022,blackpants:Vishay_WSL0603,F.Cu,107.69,36.32,180.0,"Vishay WSL0603 welded package, drawing 30100",${KIPRJMOD}/step/Vishay-WSL0603.step,0.0,0.0,0.0,0.0,0.0,0
+R348,Fitted,120 / 1%,Resistor_SMD:R_0402_1005Metric,F.Cu,96.39,40.23,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R349,Fitted,120 / 1%,Resistor_SMD:R_0402_1005Metric,F.Cu,100.99,43.75,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R350,Fitted,1.5,Resistor_SMD:R_1206_3216Metric,F.Cu,110.23,38.69,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R351,Fitted,30k,Resistor_SMD:R_0402_1005Metric,F.Cu,96.48,42.61,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R501,Fitted,2.2k,Resistor_SMD:R_0402_1005Metric,B.Cu,81.84,65.0,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R502,Fitted,2.2k,Resistor_SMD:R_0402_1005Metric,B.Cu,81.84,66.12,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 R503,Fitted,10k,Resistor_SMD:R_0402_1005Metric,F.Cu,103.8,64.09,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
 R504,DNP,10k,Resistor_SMD:R_0201_0603Metric,B.Cu,96.7,65.5,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R703,Fitted,0,Resistor_SMD:R_0402_1005Metric,F.Cu,37.45,45.2,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R710,Fitted,10k,Resistor_SMD:R_0201_0603Metric,F.Cu,46.15,56.0,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R711,Fitted,10k,Resistor_SMD:R_0201_0603Metric,F.Cu,47.95,56.0,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R712,Fitted,10k,Resistor_SMD:R_0201_0603Metric,F.Cu,48.85,56.0,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R713,Fitted,10k,Resistor_SMD:R_0201_0603Metric,F.Cu,44.35,56.0,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R714,Fitted,10k,Resistor_SMD:R_0201_0603Metric,F.Cu,45.25,56.0,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R715,Fitted,10k,Resistor_SMD:R_0402_1005Metric,F.Cu,48.5,41.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R716,Fitted,100k,Resistor_SMD:R_0402_1005Metric,F.Cu,40.85,55.8,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R717,Fitted,100k,Resistor_SMD:R_0402_1005Metric,F.Cu,51.1,41.7,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R718,Fitted,100k,Resistor_SMD:R_0402_1005Metric,F.Cu,39.95,46.9,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R801,Fitted,10k,Resistor_SMD:R_0402_1005Metric,B.Cu,74.3525,36.5,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R802,Fitted,5R1,Resistor_SMD:R_0402_1005Metric,B.Cu,77.6475,36.5,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R910,Fitted,402k / 1%,Resistor_SMD:R_0402_1005Metric,B.Cu,105.34,33.4,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R911,Fitted,100k / 1%,Resistor_SMD:R_0402_1005Metric,B.Cu,105.34,34.5,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R920,Fitted,49.9k / 1%,Resistor_SMD:R_0402_1005Metric,B.Cu,91.4,86.55,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-R921,Fitted,15.8k / 1%,Resistor_SMD:R_0402_1005Metric,B.Cu,91.4,87.7,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
-S1,PCB feature,Logo_Open_Hardware_Large,Symbol:OSHW-Logo2_7.3x6mm_SilkScreen,B.Cu,98.575,117.8,180.0,Board logo,,,,,,,
+R505,Fitted,2.2k,Resistor_SMD:R_0402_1005Metric,F.Cu,108.53,60.9,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R506,Fitted,4.7k,Resistor_SMD:R_0402_1005Metric,B.Cu,66.86,73.34,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R710,Fitted,2.2k,Resistor_SMD:R_0201_0603Metric,B.Cu,54.874231,47.339055,45.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R711,Fitted,2.2k,Resistor_SMD:R_0201_0603Metric,B.Cu,57.21829,49.683114,45.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R712,Fitted,2.2k,Resistor_SMD:R_0201_0603Metric,B.Cu,56.352085,48.816908,45.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R713,Fitted,2.2k,Resistor_SMD:R_0201_0603Metric,B.Cu,58.190562,46.455171,-135.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R714,Fitted,2.2k,Resistor_SMD:R_0201_0603Metric,B.Cu,59.13455,47.250666,-135.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R715,Fitted,10k,Resistor_SMD:R_0402_1005Metric,B.Cu,45.5,49.7,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R716,Fitted,10k,Resistor_SMD:R_0402_1005Metric,F.Cu,41.45,58.28,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R717,Fitted,10k,Resistor_SMD:R_0402_1005Metric,F.Cu,50.79,39.3,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R718,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,45.5,48.68,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R719,Fitted,0,Resistor_SMD:R_0402_1005Metric,F.Cu,45.76,39.2,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R720,Fitted,0,Resistor_SMD:R_0402_1005Metric,F.Cu,36.02,45.2,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R721,Fitted,2.2k,Resistor_SMD:R_0201_0603Metric,B.Cu,56.698567,46.674374,-45.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R801,Fitted,2.2k,Resistor_SMD:R_0402_1005Metric,B.Cu,83.0,71.2525,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R802,Fitted,5R36,Resistor_SMD:R_0402_1005Metric,B.Cu,83.0,74.5475,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R803,Fitted,10k,Resistor_SMD:R_0402_1005Metric,F.Cu,75.5,63.54,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R804,Fitted,10k,Resistor_SMD:R_0402_1005Metric,F.Cu,79.27,63.91,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R910,Fitted,88.7k,Resistor_SMD:R_0402_1005Metric,B.Cu,118.49,44.4,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R911,Fitted,22k,Resistor_SMD:R_0402_1005Metric,B.Cu,118.49,45.5,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R920,Fitted,56k,Resistor_SMD:R_0402_1005Metric,B.Cu,94.26,80.42,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R921,Fitted,20k,Resistor_SMD:R_0402_1005Metric,B.Cu,92.12,80.42,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R922,Fitted,56k,Resistor_SMD:R_0402_1005Metric,B.Cu,93.19,80.42,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R923,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,87.39,82.92,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R924,Fitted,2.2k,Resistor_SMD:R_0402_1005Metric,B.Cu,94.94,52.2,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R925,Fitted,33k,Resistor_SMD:R_0402_1005Metric,F.Cu,103.48,46.71,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R926,Fitted,20k,Resistor_SMD:R_0402_1005Metric,F.Cu,103.48,45.64,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R927,Fitted,0,Resistor_SMD:R_0402_1005Metric,F.Cu,99.9,51.35,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R928,Fitted,19.6k,Resistor_SMD:R_0402_1005Metric,F.Cu,101.99,51.43,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R930,Fitted,1k,Resistor_SMD:R_0402_1005Metric,B.Cu,49.03,67.44,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R931,Fitted,10k,Resistor_SMD:R_0402_1005Metric,B.Cu,47.94,67.44,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R932,Fitted,383k,Resistor_SMD:R_0402_1005Metric,B.Cu,49.03,69.64,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R933,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,47.94,69.64,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R934,Fitted,3k,Resistor_SMD:R_0402_1005Metric,B.Cu,43.21,67.955,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R935,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,50.21,73.95,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R936,Fitted,10k,Resistor_SMD:R_0402_1005Metric,B.Cu,50.21,75.04,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R937,Fitted,10k,Resistor_SMD:R_0402_1005Metric,B.Cu,58.75,66.86,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R938,Fitted,10k,Resistor_SMD:R_0402_1005Metric,B.Cu,58.75,69.04,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R939,Fitted,10k,Resistor_SMD:R_0402_1005Metric,B.Cu,58.75,67.95,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R940,Fitted,0.027,Resistor_SMD:R_1206_3216Metric,F.Cu,47.2,171.775,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R941,Fitted,1M,Resistor_SMD:R_0402_1005Metric,F.Cu,55.77,169.9,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R942,Fitted,499k,Resistor_SMD:R_0402_1005Metric,F.Cu,56.86,169.9,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R943,Fitted,1M,Resistor_SMD:R_0402_1005Metric,F.Cu,55.77,172.1,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R944,Fitted,374k,Resistor_SMD:R_0402_1005Metric,F.Cu,56.86,172.1,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R945,Fitted,1k,Resistor_SMD:R_0402_1005Metric,F.Cu,61.59,170.415,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R946,Fitted,0.22,Resistor_SMD:R_1206_3216Metric,F.Cu,52.85,169.22,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R947,Fitted,750,Resistor_SMD:R_0402_1005Metric,F.Cu,79.81,173.55,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R948,Fitted,24k,Resistor_SMD:R_0402_1005Metric,F.Cu,79.81,168.45,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R949,Fitted,82k,Resistor_SMD:R_0402_1005Metric,F.Cu,83.99,169.64,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R950,Fitted,140k,Resistor_SMD:R_0402_1005Metric,F.Cu,87.12,168.93,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R951,Fitted,100,Resistor_SMD:R_0402_1005Metric,F.Cu,73.0575,172.865,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R952,Fitted,100k,Resistor_SMD:R_0402_1005Metric,F.Cu,67.155,172.865,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R953,Fitted,100k,Resistor_SMD:R_0402_1005Metric,F.Cu,64.9,168.53,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R954,Fitted,0.47,Resistor_SMD:R_1206_3216Metric,F.Cu,64.9,171.49,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R955,Fitted,1M,Resistor_SMD:R_0402_1005Metric,F.Cu,84.58,172.01,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R956,Fitted,3k,Resistor_SMD:R_0402_1005Metric,B.Cu,89.15,177.4475,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R957,Fitted,3k,Resistor_SMD:R_0402_1005Metric,B.Cu,91.41,177.4475,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R960,Fitted,0.027,Resistor_SMD:R_1206_3216Metric,B.Cu,32.87,123.4075,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R961,Fitted,1M,Resistor_SMD:R_0402_1005Metric,B.Cu,40.57,124.0,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R962,Fitted,499k,Resistor_SMD:R_0402_1005Metric,B.Cu,41.66,124.0,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R963,Fitted,1M,Resistor_SMD:R_0402_1005Metric,B.Cu,40.57,121.8,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R964,Fitted,374k,Resistor_SMD:R_0402_1005Metric,B.Cu,41.66,121.8,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R965,Fitted,1k,Resistor_SMD:R_0402_1005Metric,B.Cu,46.39,123.485,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R966,Fitted,0.22,Resistor_SMD:R_1206_3216Metric,B.Cu,37.8,125.015,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R967,Fitted,750,Resistor_SMD:R_0402_1005Metric,B.Cu,64.61,120.35,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R968,Fitted,24k,Resistor_SMD:R_0402_1005Metric,B.Cu,64.61,125.45,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R969,Fitted,82k,Resistor_SMD:R_0402_1005Metric,B.Cu,68.79,124.26,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R970,Fitted,140k,Resistor_SMD:R_0402_1005Metric,B.Cu,83.8,123.86,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R971,Fitted,100,Resistor_SMD:R_0402_1005Metric,B.Cu,57.8575,121.035,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R972,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,51.955,121.035,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R973,Fitted,100k,Resistor_SMD:R_0402_1005Metric,B.Cu,49.7,125.37,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R974,Fitted,0.47,Resistor_SMD:R_1206_3216Metric,B.Cu,49.7,122.41,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R975,Fitted,1M,Resistor_SMD:R_0402_1005Metric,B.Cu,69.38,122.14,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R976,Fitted,3k,Resistor_SMD:R_0402_1005Metric,B.Cu,89.15,122.4925,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R977,Fitted,3k,Resistor_SMD:R_0402_1005Metric,B.Cu,91.41,122.4925,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R980,Fitted,20k,Resistor_SMD:R_0402_1005Metric,F.Cu,88.32,168.31,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R981,Fitted,10k,Resistor_SMD:R_0402_1005Metric,F.Cu,86.79,172.25,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R982,Fitted,30k,Resistor_SMD:R_0402_1005Metric,F.Cu,86.79,173.31,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R983,Fitted,20k,Resistor_SMD:R_0402_1005Metric,B.Cu,82.75,123.86,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R984,Fitted,10k,Resistor_SMD:R_0402_1005Metric,B.Cu,75.79,122.45,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R985,Fitted,30k,Resistor_SMD:R_0402_1005Metric,B.Cu,75.85,121.4,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R986,Fitted,71.5k,Resistor_SMD:R_0402_1005Metric,F.Cu,54.15,65.91,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R987,Fitted,71.5k,Resistor_SMD:R_0402_1005Metric,F.Cu,49.54,65.91,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R988,Fitted,200k,Resistor_SMD:R_0402_1005Metric,F.Cu,54.66,67.76,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R989,Fitted,200k,Resistor_SMD:R_0402_1005Metric,F.Cu,49.03,67.68,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R990,Fitted,47k,Resistor_SMD:R_0402_1005Metric,F.Cu,49.63,60.4,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R991,Fitted,47k,Resistor_SMD:R_0402_1005Metric,F.Cu,51.96,66.42,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R992,Fitted,100k,Resistor_SMD:R_0402_1005Metric,F.Cu,50.7,66.42,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R993,Fitted,19.6k,Resistor_SMD:R_0402_1005Metric,F.Cu,53.15,66.42,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R994,Fitted,47k,Resistor_SMD:R_0402_1005Metric,F.Cu,48.52,73.26,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R995,Fitted,47k,Resistor_SMD:R_0402_1005Metric,F.Cu,53.47,75.23,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R996,Fitted,140k,Resistor_SMD:R_0402_1005Metric,F.Cu,75.93,175.4,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+R997,Fitted,140k,Resistor_SMD:R_0402_1005Metric,B.Cu,60.52,114.925,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step,0.0,0.0,0.0,0.0,0.0,0.0
+S1,PCB feature,Logo_Open_Hardware_Large,Symbol:OSHW-Logo2_7.3x6mm_SilkScreen,B.Cu,98.575,117.8,180.0,Artwork,,,,,,,
 SW1,Fitted,SW_Push,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KSC7xxJ,B.Cu,35.9,77.95,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_NO_CK_KSC7xxJ.step,0.0,0.0,0.0,0.0,0.0,0.0
-TH901,Fitted,10k @25C / cell-attached NTC,Connector_Wire:SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm,B.Cu,53.0,176.4,0.0,Lead exits only,${KIPRJMOD}/step/NTC-Lead-Exits-4.6.step,0.0,0.0,0.0,0.0,0.0,0.0
-TP2,PCB feature,TestPoint,TestPoint:TestPoint_Pad_1.0x1.0mm,B.Cu,84.5,116.5,180.0,Bare test point,,,,,,,
-TP3,PCB feature,TestPoint,TestPoint:TestPoint_Pad_1.0x1.0mm,B.Cu,80.8,118.3,180.0,Bare test point,,,,,,,
+TH901,Fitted,10k @25C / cell-attached NTC,Connector_Wire:SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm,B.Cu,53.0,176.4,0.0,"Insulated lead exits only, route sensor separately",${KIPRJMOD}/step/NTC-Lead-Exits-4.6.step,0.0,0.0,0.0,0.0,0.0,0.0
+TH902,Fitted,10k,blackpants:NTC_Remote_P2.8mm,B.Cu,73.5,176.66,0.0,"Insulated lead exits only, route sensor separately",${KIPRJMOD}/step/NTC-Lead-Exits-2.8.step,0.0,0.0,0.0,0.0,0.0,0.0
+TH903,Fitted,10k,blackpants:NTC_Remote_P2.8mm,B.Cu,72.38,123.45,0.0,"Insulated lead exits only, route sensor separately",${KIPRJMOD}/step/NTC-Lead-Exits-2.8.step,0.0,0.0,0.0,0.0,0.0,0.0
+TP2,PCB feature,TestPoint,TestPoint:TestPoint_Pad_1.0x1.0mm,B.Cu,84.5,116.5,180.0,Probe pad,,,,,,,
+TP3,PCB feature,TestPoint,TestPoint:TestPoint_Pad_1.0x1.0mm,B.Cu,80.8,118.3,180.0,Probe pad,,,,,,,
+TP201,PCB feature,UART0_TX,TestPoint:TestPoint_Pad_1.0x1.0mm,B.Cu,74.3,64.85,0.0,Probe pad,,,,,,,
+TP202,PCB feature,UART0_RX,TestPoint:TestPoint_Pad_1.0x1.0mm,B.Cu,71.76,64.85,0.0,Probe pad,,,,,,,
+TP203,PCB feature,FEL,TestPoint:TestPoint_Pad_1.0x1.0mm,F.Cu,54.7,60.964,0.0,Probe pad,,,,,,,
+TP204,PCB feature,GND,TestPoint:TestPoint_Pad_1.0x1.0mm,B.Cu,76.84,64.85,0.0,Probe pad,,,,,,,
+TP205,PCB feature,GND,TestPoint:TestPoint_Pad_1.0x1.0mm,F.Cu,54.7,63.504,0.0,Probe pad,,,,,,,
+TP301,PCB feature,DRAM_PG,TestPoint:TestPoint_Pad_1.0x1.0mm,F.Cu,95.93,52.91,0.0,Probe pad,,,,,,,
+TP302,PCB feature,VCC_DRAM,TestPoint:TestPoint_Pad_1.0x1.0mm,F.Cu,90.85,52.91,0.0,Probe pad,,,,,,,
+TP303,PCB feature,GND,TestPoint:TestPoint_Pad_1.0x1.0mm,F.Cu,93.39,52.91,0.0,Probe pad,,,,,,,
+TP304,PCB feature,VCC_PM_1V8,TestPoint:TestPoint_Pad_1.0x1.0mm,F.Cu,98.47,52.91,0.0,Probe pad,,,,,,,
+TP305,PCB feature,AP_RESET_N,TestPoint:TestPoint_Pad_1.0x1.0mm,F.Cu,88.31,52.91,0.0,Probe pad,,,,,,,
+TP901,PCB feature,+5V,TestPoint:TestPoint_Pad_1.0x1.0mm,B.Cu,85.78,91.3,0.0,Probe pad,,,,,,,
+TP902,PCB feature,GND,TestPoint:TestPoint_Pad_1.0x1.0mm,B.Cu,88.32,91.3,0.0,Probe pad,,,,,,,
+TP903,PCB feature,+3V3,TestPoint:TestPoint_Pad_1.0x1.0mm,B.Cu,90.86,91.3,0.0,Probe pad,,,,,,,
+TP904,PCB feature,3V3_PG,TestPoint:TestPoint_Pad_1.0x1.0mm,F.Cu,90.64,77.21,0.0,Probe pad,,,,,,,
 U1,Fitted,STM32F042C6Ux,Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm,B.Cu,75.1,114.7,180.0,EasyEDA C130403,${KIPRJMOD}/step/STM32F042C6U6.step,0.0,0.0,0.0,0.0,0.0,0.0
 U3,Fitted,USB2514B_Bi,Package_DFN_QFN:QFN-36-1EP_6x6mm_P0.5mm_EP3.7x3.7mm,B.Cu,73.1275,99.12,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-36-1EP_6x6mm_P0.5mm_EP3.7x3.7mm.step,0.0,0.0,0.0,0.0,0.0,0.0
 U4,Fitted,MIC2026-1xM,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,B.Cu,64.2,94.35,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step,0.0,0.0,0.0,0.0,0.0,0.0
 U5,Fitted,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,B.Cu,47.0,98.3,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step,0.0,0.0,0.0,0.0,0.0,0.0
 U6,Fitted,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,B.Cu,103.2,98.3,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step,0.0,0.0,0.0,0.0,0.0,0.0
-U7,Fitted,AOZ1280CI,Package_TO_SOT_SMD:SOT-23-6,B.Cu,93.55,90.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step,0.0,0.0,0.0,0.0,0.0,0.0
+U7,Fitted,TPS628304ADRLR,Package_TO_SOT_SMD:SOT-583-8,B.Cu,89.7,81.67,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-583-8.step,0.0,0.0,0.0,0.0,0.0,0.0
+U8,Fitted,TLV809EA30DCKR,blackpants:TI_DCK0003A,B.Cu,75.2775,93.5,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-323_SC-70.step,0.0,0.0,0.0,0.0,0.0,0.0
 U14,"Mechanical, BOM excluded",~,blackpants:KeebDeck_6x13_ClearTerminals,F.Cu,75.0,138.687278,0.0,KeebDeck keymat,${KIPRJMOD}/libs/keyboard.pretty/keyboard_6x13.step,-39.575,11.51,2.0,0.0,0.0,0.0
 U14,"Mechanical, BOM excluded",~,blackpants:KeebDeck_6x13_ClearTerminals,F.Cu,75.0,138.687278,0.0,KeebDeck dome sheet,${KIPRJMOD}/libs/keyboard.pretty/dome_sheet_6x13.step,0.03002,-0.32999,0.0,0.0,0.0,0.0
 U15,Fitted,AP3032,Package_TO_SOT_SMD:SOT-23-6_Handsoldering,B.Cu,51.6,110.5,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step,0.0,0.0,0.0,0.0,0.0,0.0
-U101,Fitted,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,B.Cu,42.3,60.56,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step,0.0,0.0,0.0,0.0,0.0,0.0
-U201,Fitted,A523,A523:Allwinner_A523_FCCSP-522_15x15mm_P0.5mm,B.Cu,65.0,54.0,-45.0,"Drawing and pinout, ball grid verified",${KIPRJMOD}/step/Allwinner-A523-FCCSP522.step,0.0,0.0,0.0,0.0,0.0,0.0
-U301,Fitted,NT6AN512T32AV-J2,LPDDR4:FBGA-200_10x15mm_P0.8x0.65mm,B.Cu,85.638008,52.748542,0.0,"Drawing and pinout, ball grid verified",${KIPRJMOD}/step/Nanya-NT6AN512T32AV-FBGA200.step,0.0,0.0,0.0,0.0,0.0,0.0
+U101,Fitted,USBLC6-2P6,Package_TO_SOT_SMD:SOT-666,B.Cu,42.02,60.94175,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-666.step,0.0,0.0,0.0,0.0,0.0,0.0
+U102,Fitted,SN74LVC1G17DRLR,blackpants:TI_DRL0005A,B.Cu,51.72,56.82,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-553.step,0.0,0.0,0.0,0.0,0.0,0.0
+U201,Fitted,A523,A523:Allwinner_A523_FCCSP-522_15x15mm_P0.5mm,B.Cu,65.0,54.0,-45.0,Drawing-based package,${KIPRJMOD}/step/Allwinner-A523-FCCSP522.step,0.0,0.0,0.0,0.0,0.0,0.0
+U302,Fitted,TPS628304ADRLR,Package_TO_SOT_SMD:SOT-583-8,F.Cu,95.65,47.7,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-583-8.step,0.0,0.0,0.0,0.0,0.0,0.0
+U303,Fitted,TPS51206DSQR,blackpants:Texas_DSQ0010A_EP,F.Cu,100.58,32.5,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_DSQ0010A_WSON-10-1EP_2x2mm_P0.4mm_EP0.9x1.5mm.step,0.0,0.0,0.0,0.0,0.0,0.0
+U304,Fitted,TPS389001DSER,blackpants:TI_DSE0006A,F.Cu,94.78,56.12,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-6_1.5x1.5mm_P0.5mm.step,0.0,0.0,0.0,0.0,0.0,0.0
+U305,Fitted,OPA334AIDBVR,Package_TO_SOT_SMD:SOT-23-6,F.Cu,98.74,36.82,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step,0.0,0.0,0.0,0.0,0.0,0.0
+U306,Fitted,TMUX1136DQAR,blackpants:TI_DQA0010A,F.Cu,98.81,42.625,0.0,TI DQA0010A package from drawing 4220328/A,${KIPRJMOD}/step/TI-DQA0010A.step,0.0,0.0,0.0,0.0,0.0,0
 U501,Fitted,AXP717C,AXP:QFN-52-1EP_6x6mm_P0.4mm_EP4.6x4.6mm,B.Cu,101.0,63.0,0.0,Drawing-based package,${KIPRJMOD}/step/AXP717C-QFN52.step,0.0,0.0,0.0,0.0,0.0,0.0
 U502,Fitted,AXP323,AXP:QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm,B.Cu,67.0,77.0,0.0,EasyEDA C45360050,${KIPRJMOD}/step/AXP323.step,0.0,0.0,0.02,0.0,0.0,90.0
-U701,Fitted,RTL8723DS,KiLib:RTL8723,F.Cu,47.05,48.8,0.0,Representative 44-pad radio,${KIPRJMOD}/step/SDIO-44-12x12-P0.9.step,0.0,0.0,0.0,0.0,0.0,0.0
-U801,Fitted,AP3036B,Package_TO_SOT_SMD:SOT-23-6,B.Cu,76.0,34.0,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step,0.0,0.0,0.0,0.0,0.0,0.0
-U901,Fitted,TPS61230DRCR,blackpants:Texas_S-PVSON-N10_DRC0010G_Thermal,B.Cu,102.0,35.0,0.0,Drawing-based package,${KIPRJMOD}/step/TI-TPS61230-DRC0010G.step,0.0,0.0,0.0,0.0,0.0,0.0
-Y1,Fitted,24Mhz,Crystal:Crystal_SMD_Citizen_CS325S-4Pin_3.2x2.5mm,B.Cu,81.49,99.55,0.0,KiCad 3225 envelope,${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step,0.0,0.0,0.0,0.0,0.0,0.0
-Y201,Fitted,24MHz / CL20pF / 20ppm,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,B.Cu,69.739087,43.35,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step,0.0,0.0,0.0,0.0,0.0,0.0
+U701,Fitted,FCS950RACMD,blackpants:Quectel_FCS950R_12x12mm_P0.9mm,F.Cu,46.8,48.8,0.0,"Quectel FCS950RACMD envelope, castellations and shield from module drawing",${KIPRJMOD}/step/Quectel-FCS950RACMD.step,0.0,0.0,0.0,0.0,0.0,0.0
+U801,Fitted,AP3036B,Package_TO_SOT_SMD:SOT-23-6,B.Cu,85.5,72.9,-90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step,0.0,0.0,0.0,0.0,0.0,0.0
+U802,Fitted,TXU0202DCUR,blackpants:TI_DCU0008A,F.Cu,79.54,62.04,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/VSSOP-8_2.3x2mm_P0.5mm.step,0.0,0.0,0.0,0.0,0.0,0.0
+U901,Fitted,TPS61230DRCR,blackpants:Texas_S-PVSON-N10_DRC0010G_Thermal,B.Cu,115.3,46.0,0.0,Drawing-based package,${KIPRJMOD}/step/TI-TPS61230-DRC0010G.step,0.0,0.0,0.0,0.0,0.0,0.0
+U910,Fitted,TPS259470LRPWR,blackpants:TI_RPW0010A,B.Cu,45.8,68.54,180.0,Drawing-based package,${KIPRJMOD}/step/TI-RPW0010A.step,0.0,0.0,0.0,0.0,0.0,0.0
+U911,Fitted,TPS259470LRPWR,blackpants:TI_RPW0010A,F.Cu,59.0,171.0,0.0,Drawing-based package,${KIPRJMOD}/step/TI-RPW0010A.step,0.0,0.0,0.0,0.0,0.0,0.0
+U912,Fitted,TPS259470LRPWR,blackpants:TI_RPW0010A,B.Cu,43.8,122.9,0.0,Drawing-based package,${KIPRJMOD}/step/TI-RPW0010A.step,0.0,0.0,0.0,0.0,0.0,0.0
+U913,Fitted,BQ25171QWDRCRQ1,blackpants:TI_DRC0010U,F.Cu,80.94,171.0,90.0,Drawing-based package,${KIPRJMOD}/step/TI-DRC0010U.step,0.0,0.0,0.0,0.0,0.0,0.0
+U914,Fitted,BQ25171QWDRCRQ1,blackpants:TI_DRC0010U,B.Cu,65.74,122.9,-90.0,Drawing-based package,${KIPRJMOD}/step/TI-DRC0010U.step,0.0,0.0,0.0,0.0,0.0,0.0
+U915,Fitted,TPS3700DDCR,blackpants:TI_DDC0006A,F.Cu,89.98,171.3,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TSOT-23-6.step,0.0,0.0,0.0,0.0,0.0,0.0
+U916,Fitted,TPS3700DDCR,blackpants:TI_DDC0006A,B.Cu,78.93,123.42,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/TSOT-23-6.step,0.0,0.0,0.0,0.0,0.0,0.0
+U917,Fitted,SN74HCS74PWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,B.Cu,53.45,66.165,90.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/TSSOP-14_4.4x5mm_P0.65mm.step,0.0,0.0,0.0,0.0,0.0,0.0
+U918,Fitted,TPS3808EG01DBVR,Package_TO_SOT_SMD:SOT-23-6,B.Cu,53.35,73.95,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step,0.0,0.0,0.0,0.0,0.0,0.0
+U919,Fitted,TLV9024DYYR,blackpants:TI_DYY0014A,F.Cu,51.7,71.75,180.0,Drawing-based package,${KIPRJMOD}/step/TI-DYY0014A.step,0.0,0.0,0.0,0.0,0.0,0.0
+U920,Fitted,SN74LVC1G97DCKR,Package_TO_SOT_SMD:SOT-363_SC-70-6,F.Cu,51.3,75.74,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.step,0.0,0.0,0.0,0.0,0.0,0.0
+U921,Fitted,REF1112AIDBZR,Package_TO_SOT_SMD:SOT-23,F.Cu,45.95,59.96,180.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step,0.0,0.0,0.0,0.0,0.0,0.0
+U922,Fitted,TPS3780ADBVR,Package_TO_SOT_SMD:SOT-23-6,F.Cu,102.38,49.05,0.0,KiCad package library,${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step,0.0,0.0,0.0,0.0,0.0,0.0
+Y1,Fitted,24MHz,Crystal:Crystal_SMD_Citizen_CS325S-4Pin_3.2x2.5mm,B.Cu,81.49,99.55,0.0,KiCad 3225 envelope,${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step,0.0,0.0,0.0,0.0,0.0,0.0
+Y201,Fitted,24MHz / CL12pF,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,B.Cu,69.739087,43.35,90.0,KiCad 3225 envelope,${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step,0.0,0.0,0.0,0.0,0.0,0.0

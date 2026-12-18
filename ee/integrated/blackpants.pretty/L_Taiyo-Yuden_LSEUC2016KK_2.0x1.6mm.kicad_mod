@@ -1,0 +1,122 @@
+(footprint "L_Taiyo-Yuden_LSEUC2016KK_2.0x1.6mm"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Taiyo Yuden LSEUC2016KK, 2.0 x 1.6 x 1.0 mm. Reflow land pattern dim_LSE03, type 2016, 0.8 x 1.8 mm, gap 0.6 mm.")
+  (attr smd)
+  (pad "1" smd rect (at -0.7 0) (size 0.8 1.8) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (pad "2" smd rect (at 0.7 0) (size 0.8 1.8) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (fp_line
+    (start -1.35 -1.15)
+    (end 1.35 -1.15)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "4775fad1-1d8a-4cb0-8656-e0c96b76e856")
+  )
+  (fp_line
+    (start 1.35 -1.15)
+    (end 1.35 1.15)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "cc1f4830-daa8-40c3-aa48-6e4671fc2542")
+  )
+  (fp_line
+    (start 1.35 1.15)
+    (end -1.35 1.15)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "1fd7e2c7-6cba-4fa6-8ca0-8554a0fb68e8")
+  )
+  (fp_line
+    (start -1.35 1.15)
+    (end -1.35 -1.15)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "e0cf093a-1c90-4ea1-8a30-c3507e993c70")
+  )
+  (fp_line
+    (start -0.61 -1.12)
+    (end 0.61 -1.12)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "84d34b8b-844b-4b0e-9ff8-46fb2663b88d")
+  )
+  (fp_line
+    (start -0.61 1.12)
+    (end 0.61 1.12)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "b26ddf88-9368-4741-a51b-c4983dad540a")
+  )
+  (fp_line
+    (start -1 -0.8)
+    (end 1 -0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "135245b9-c2f7-4698-82b9-855c290ea2f0")
+  )
+  (fp_line
+    (start 1 -0.8)
+    (end 1 0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "cd0b4a6d-70c2-4240-83a6-dc2a7bb12eb5")
+  )
+  (fp_line
+    (start 1 0.8)
+    (end -1 0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "e38c0990-8170-4c25-8e3d-41f2ac534c51")
+  )
+  (fp_line
+    (start -1 0.8)
+    (end -1 -0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "3c7d9901-fb58-463b-ae40-a3f55656cb7e")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.1500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "L_Taiyo-Yuden_LSEUC2016KK_2.0x1.6mm" (at 0.0000 2.1500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/Taiyo-Yuden-L_EUC2016KK.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

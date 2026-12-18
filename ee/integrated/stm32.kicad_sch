@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "ffb693ed-6722-4c4a-a2bd-323767f6e4f2")
 	(paper "A4")
+	(title_block
+		(company "Rootkit Labs")
+		(date "2026-12-16")
+		(rev "D3-01")
+		(title "Blackpants / STM32 keyboard controller")
+	)
 	(lib_symbols
 		(symbol "Connector:Conn_ARM_SWD_TagConnect_TC2030-NL"
 			(exclude_from_sim no)
@@ -4548,7 +4554,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/1d61bc11-ced6-4e86-9d3b-e9abe9ac6c2d"
-					(page "26")
+					(page "27")
 				)
 			)
 		)
@@ -4604,7 +4610,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/1d61bc11-ced6-4e86-9d3b-e9abe9ac6c2d"
-					(page "27")
+					(page "26")
 				)
 			)
 		)
@@ -4908,7 +4914,7 @@
 		(dnp no)
 		(fields_autoplaced)
 		(uuid "25fc15f0-340a-45bc-a3d4-396761e51055")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR09121"
 			(at 110.49 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4971,7 +4977,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/1d61bc11-ced6-4e86-9d3b-e9abe9ac6c2d"
-					(reference "#PWR04")
+					(reference "#PWR09121")
 					(unit 1)
 				)
 			)
@@ -5106,7 +5112,7 @@
 		(dnp no)
 		(fields_autoplaced)
 		(uuid "353f713b-1a0c-470d-bf0c-20f68a2eb6ac")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR09113"
 			(at 152.4 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -5169,7 +5175,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/1d61bc11-ced6-4e86-9d3b-e9abe9ac6c2d"
-					(reference "#PWR02")
+					(reference "#PWR09113")
 					(unit 1)
 				)
 			)
@@ -6825,7 +6831,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "90591220-250f-424f-b6d3-1e3912156af9")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR09105"
 			(at 43.18 167.64 0)
 			(hide yes)
 			(effects
@@ -6872,7 +6878,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/1d61bc11-ced6-4e86-9d3b-e9abe9ac6c2d"
-					(reference "#PWR01")
+					(reference "#PWR09105")
 					(unit 1)
 				)
 			)
@@ -6886,7 +6892,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c5320bc2-7c50-49c8-9d55-af864cc69624")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR09117"
 			(at 121.92 71.12 0)
 			(hide yes)
 			(effects
@@ -6933,7 +6939,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/1d61bc11-ced6-4e86-9d3b-e9abe9ac6c2d"
-					(reference "#PWR03")
+					(reference "#PWR09117")
 					(unit 1)
 				)
 			)
@@ -6947,7 +6953,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "763d8f8e-3daa-42a6-8fef-05abc5d6d2eb")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR09125"
 			(at 149.86 63.5 0)
 			(hide yes)
 			(effects
@@ -6994,7 +7000,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/1d61bc11-ced6-4e86-9d3b-e9abe9ac6c2d"
-					(reference "#PWR05")
+					(reference "#PWR09125")
 					(unit 1)
 				)
 			)
@@ -7008,7 +7014,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4a2ad81f-c7d6-45bb-a293-40ebfc6d2423")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR09129"
 			(at 33.02 118.11 0)
 			(hide yes)
 			(effects
@@ -7055,7 +7061,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/1d61bc11-ced6-4e86-9d3b-e9abe9ac6c2d"
-					(reference "#PWR06")
+					(reference "#PWR09129")
 					(unit 1)
 				)
 			)
@@ -7156,7 +7162,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8c651c08-9202-41f4-817e-d6f83d1933e1")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR09133"
 			(at 85.09 90.17 0)
 			(hide yes)
 			(effects
@@ -7203,7 +7209,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/1d61bc11-ced6-4e86-9d3b-e9abe9ac6c2d"
-					(reference "#PWR07")
+					(reference "#PWR09133")
 					(unit 1)
 				)
 			)

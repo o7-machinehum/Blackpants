@@ -1,0 +1,102 @@
+(footprint "L_Murata_LQG15HS_0402"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Murata LQG15HS 1.0 x 0.5 mm multilayer chip inductor. Lands per JELF243B-0010S-01 section 11.1, 0.40 mm gap and 1.20 mm overall.")
+  (attr smd)
+  (pad "1" smd roundrect (at -0.4 0) (size 0.4 0.5) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.15))
+  (pad "2" smd roundrect (at 0.4 0) (size 0.4 0.5) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.15))
+  (fp_line
+    (start -0.75 -0.4)
+    (end 0.75 -0.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "a636a495-c048-4fc3-afac-35ebac8d8dae")
+  )
+  (fp_line
+    (start 0.75 -0.4)
+    (end 0.75 0.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "69975de1-ee39-4b1f-b769-10b2b5bd70ef")
+  )
+  (fp_line
+    (start 0.75 0.4)
+    (end -0.75 0.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "15627838-3c87-48e6-aac6-1d828159e623")
+  )
+  (fp_line
+    (start -0.75 0.4)
+    (end -0.75 -0.4)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "bd83bbd6-3e31-4e59-b206-5c0bd35d9877")
+  )
+  (fp_line
+    (start -0.5 -0.25)
+    (end 0.5 -0.25)
+    (stroke
+      (width 0.08)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "ebd9af3a-1180-4092-8482-71fa7da53a58")
+  )
+  (fp_line
+    (start 0.5 -0.25)
+    (end 0.5 0.25)
+    (stroke
+      (width 0.08)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "2cfe92be-f357-48e3-9ce5-c455ef88ef76")
+  )
+  (fp_line
+    (start 0.5 0.25)
+    (end -0.5 0.25)
+    (stroke
+      (width 0.08)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "901f23ce-48bc-4ba0-9012-427ba6e2be1a")
+  )
+  (fp_line
+    (start -0.5 0.25)
+    (end -0.5 -0.25)
+    (stroke
+      (width 0.08)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "6a65cc20-10b6-4861-b58c-78626a77cd67")
+  )
+  (fp_text reference "REF**" (at 0.0000 -1.5000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "L_Murata_LQG15HS_0402" (at 0.0000 1.5000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

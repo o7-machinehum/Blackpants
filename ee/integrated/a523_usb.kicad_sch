@@ -5,8 +5,11 @@
 	(uuid "f74895fe-ad98-5068-8d19-7c7920fccb5c")
 	(paper "A4")
 	(title_block
-		(title "A523 - USB PHY and unused PCIe / eDP")
-		(rev "A523 capture")
+		(title "Blackpants / USB PHY, PCIe and eDP")
+		(rev "D3-01")
+	
+		(company "Rootkit Labs")
+		(date "2026-12-16")
 	)
 	(lib_symbols
 		(symbol "A523:A523"

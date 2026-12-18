@@ -1,0 +1,122 @@
+(footprint "Fuse_Littelfuse_451_6.10x2.69mm"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Littelfuse 451. Dimensions and land pattern per 451 and 453 datasheet.")
+  (attr smd)
+  (pad "1" smd roundrect (at -2.4525 0) (size 1.955 3.15) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.02557545))
+  (pad "2" smd roundrect (at 2.4525 0) (size 1.955 3.15) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.02557545))
+  (fp_line
+    (start -3.68 -1.825)
+    (end 3.68 -1.825)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "6e632fe8-3ef6-4dfe-bb0a-c4719f9087c1")
+  )
+  (fp_line
+    (start 3.68 -1.825)
+    (end 3.68 1.825)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "e715d4a5-63cf-4e74-adc7-9b1129359ab8")
+  )
+  (fp_line
+    (start 3.68 1.825)
+    (end -3.68 1.825)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "ae10b692-5272-4ca3-8dab-9710a9161e7d")
+  )
+  (fp_line
+    (start -3.68 1.825)
+    (end -3.68 -1.825)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (layer "F.CrtYd")
+    (uuid "0e015ad6-2035-4121-a803-a7f9471f1574")
+  )
+  (fp_line
+    (start -1.11 1.435)
+    (end 1.11 1.435)
+    (stroke
+      (width 0.14)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "fa514204-2c26-4de4-9c2c-2ff0e52130aa")
+  )
+  (fp_line
+    (start -1.11 -1.435)
+    (end 1.11 -1.435)
+    (stroke
+      (width 0.14)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "70e9000c-b3fa-4379-ada5-bde21ed94018")
+  )
+  (fp_line
+    (start -3.05 -1.345)
+    (end 3.05 -1.345)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "1a84e965-4d4f-4674-8075-bc10514b9000")
+  )
+  (fp_line
+    (start 3.05 -1.345)
+    (end 3.05 1.345)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "558151a9-af75-4191-bbf0-cea0d3935b2b")
+  )
+  (fp_line
+    (start 3.05 1.345)
+    (end -3.05 1.345)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "e2442c84-7e8c-4e38-a4b2-38cd921fb102")
+  )
+  (fp_line
+    (start -3.05 1.345)
+    (end -3.05 -1.345)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (layer "F.Fab")
+    (uuid "df9b1b9c-11a7-4749-9dc3-45882bde1e7e")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.8250 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "Fuse_Littelfuse_451_6.10x2.69mm" (at 0.0000 2.8250 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/Littelfuse-0451005-MRL.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)
