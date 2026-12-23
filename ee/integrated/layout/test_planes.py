@@ -40,7 +40,7 @@ class Projected(unittest.TestCase):
                 v.plane(s)
 
 
-@unittest.skipUnless(os.getenv("GERBER_JOB_DIR"), "Requires the D3-01 X2 and drill job")
+@unittest.skipUnless(os.getenv("GERBER_JOB_DIR"), "Requires the D3-02 X2 and drill job")
 class Plots(unittest.TestCase):
     def test_actual(self):
         rows = v.inspect(Path(os.environ["GERBER_JOB_DIR"]))
@@ -146,7 +146,34 @@ class Plots(unittest.TestCase):
         for i in (1, 6):
             plane = v.plane(layers[i].read_text())
             centre = Point(pads[sma][0] / 1e6, -pads[sma][1] / 1e6)
-            self.assertAlmostEqual(centre.distance(plane), 1.0505, places=4)
+            self.assertAlmostEqual(centre.distance(plane), 0.7 + 0.1505, places=4)
+
+    def test_j701_holes(self):
+        """Check the BAT Wireless jack's plated holes separately from via drills."""
+        import re
+
+        folder = Path(os.environ["GERBER_JOB_DIR"])
+        (pth,) = folder.glob("*-PTH.drl")
+        text = pth.read_text()
+        self.assertIn("\nMETRIC", text)
+        tools = dict(re.findall(
+            r"^; #@! TA.AperFunction,Plated,PTH,ComponentDrill\n(T\d+)C([\d.]+)$",
+            text, re.M,
+        ))
+        actual = {}
+        selected = None
+        for line in text.splitlines():
+            if re.fullmatch(r"T\d+", line):
+                selected = tools.get(line)
+            elif selected and (op := re.fullmatch(r"X(-?[\d.]+)Y(-?[\d.]+)", line)):
+                key = (float(op[1]), -float(op[2]))
+                if abs(key[0] - 34.45) < 3.8 and abs(key[1] - 38.85) < 3.8:
+                    self.assertNotIn(key, actual)
+                    actual[key] = float(selected)
+        holes = {(x, y): 1.6 for x in (31.9, 37.0) for y in (36.3, 41.4)}
+        holes[34.45, 38.85] = 1.4
+        self.assertEqual(actual, holes)
+
 
     def test_missing_return_drill(self):
         src = Path(os.environ["GERBER_JOB_DIR"])

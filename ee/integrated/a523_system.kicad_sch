@@ -6,10 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / System clocks, reset and FEL")
-		(rev "D3-01")
+		(rev "D3-02")
 	
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523:A523"
@@ -12379,7 +12379,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.fhcomp.com/en/product_info/?prod_code=0402CG180J500NT"
 			(at 224.79 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -12465,6 +12465,15 @@
 			)
 		)
 		(property "Manufacturer" "Fenghua"
+			(at 220.98 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "5%"
 			(at 220.98 66.04 0)
 			(hide yes)
 			(effects
@@ -13430,7 +13439,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.fhcomp.com/en/product_info/?prod_code=0402CG180J500NT"
 			(at 176.53 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -13516,6 +13525,15 @@
 			)
 		)
 		(property "Manufacturer" "Fenghua"
+			(at 172.72 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "5%"
 			(at 172.72 66.04 0)
 			(hide yes)
 			(effects
@@ -15875,7 +15893,7 @@
 			)
 		)
 	
-		(property "MPN" "A523"
+		(property "MPN" "A523H00X0000"
 			(at 76.2 38.1 0)
 			(hide yes)
 			(effects
@@ -15885,6 +15903,15 @@
 			)
 		)
 		(property "Manufacturer" "Allwinner"
+			(at 76.2 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
 			(at 76.2 38.1 0)
 			(hide yes)
 			(effects

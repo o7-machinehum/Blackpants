@@ -1,4 +1,4 @@
-"""D3-01 U201 grid and aperture checks on the exported X2 artwork.
+"""D3-02 U201 grid and aperture checks on the exported X2 artwork.
 
 All positions are integer nanometres in the plot coordinate system.
 The board template has U201 on the rear at -45 degrees in KiCad CSV.
@@ -106,7 +106,7 @@ def check(copper, mask, paste, drills):
         return gap, tag
 
     gap, pin = min(map(clearance, balls.items()))
-    # Flag a regression from the nominal D3-01 plots. No registration error here.
+    # Flag a regression from the nominal D3-02 plots. No registration error here.
     require(gap >= 0.072, f"U201.{pin} drill to mask clearance changed")
     return {
         "balls": len(balls),

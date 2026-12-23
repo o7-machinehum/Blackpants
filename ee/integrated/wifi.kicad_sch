@@ -6,9 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / Wi-Fi and Bluetooth")
-		(rev "D3-01")
+		(rev "D3-02")
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523Power:+3V3"
@@ -5548,16 +5548,6 @@
 		)
 		(uuid "1f02688b-49e8-420f-bf71-26e6271ee8a9")
 	)
-	(text "Antenna matching"
-		(at 25.4 123.19 0)
-		(effects
-			(font
-				(size 1.52 1.52)
-			)
-			(justify left bottom)
-		)
-		(uuid "84678331-f3ce-4d1a-a660-98d4054506a1")
-	)
 	(text "Fit R720. Leave C701, C702 and D701 open.\nMeasure the feed through J701 with the final antenna and enclosure.\nVerify matching and ESD performance on both bands."
 		(at 25.4 128.27 0)
 		(effects
@@ -5878,7 +5868,12 @@
 		)
 		(uuid "c40daa2f-a087-546e-9e4a-48a67837b702")
 	)
-	(symbol
+	
+  (text "Antenna matching"
+    (at 25.4 120.65 0)
+    (effects (font (size 1.63 1.63)) (justify left top))
+    (uuid "2a880a5a-a3c7-4804-98d1-fd64f2826167")
+  )(symbol
 		(lib_id "power:GND")
 		(at 238.76 59.69 0)
 		(unit 1)
@@ -6056,7 +6051,7 @@
 				)
 			)
 		)
-		(property "Footprint" "blackpants:SMA_Amphenol_901-143_Horizontal_D1.8"
+		(property "Footprint" "blackpants:SMA_BAT-Wireless_BWSMA-KWE-Z001_Horizontal"
 			(at 256.54 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -6067,7 +6062,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C496551"
 			(at 256.54 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -6078,7 +6073,7 @@
 				)
 			)
 		)
-		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+		(property "Description" "50 ohm right-angle SMA jack, rated to 6 GHz. Fit after reflow."
 			(at 256.54 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -6089,7 +6084,7 @@
 				)
 			)
 		)
-		(property "MPN" "901-143"
+		(property "MPN" "BWSMA-KWE-Z001"
 			(at 256.54 144.78 0)
 			(hide yes)
 			(effects
@@ -6098,7 +6093,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Amphenol RF"
+		(property "Manufacturer" "BAT Wireless"
 			(at 256.54 144.78 0)
 			(hide yes)
 			(effects
@@ -6123,7 +6118,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C496551"
+			(at 256.54 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 231.14 157.48 0)
@@ -9720,7 +9724,7 @@
 		(dnp no)
 		(uuid "9600ba08-3020-4a4e-b70f-77ff9481b1e4")
 		(property "Reference" "C706"
-			(at 229.235 54.61 0)
+			(at 226.695 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9728,8 +9732,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
-			(at 229.235 57.15 0)
+		(property "Value" "10uF 10V"
+			(at 226.695 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9746,7 +9750,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A106KP8NNN.do"
 			(at 223.52 55.88 0)
 			(hide yes)
 			(effects
@@ -9773,7 +9777,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C962136"
+		(property "LCSC" "C19702"
 			(at 223.52 55.88 0)
 			(hide yes)
 			(effects
@@ -9782,7 +9786,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A106KO8NQNC"
+		(property "MPN" "CL10A106KP8NNNC"
 			(at 223.52 55.88 0)
 			(hide yes)
 			(effects
@@ -9800,7 +9804,7 @@
 				)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "10V"
 			(at 223.52 55.88 0)
 			(hide yes)
 			(effects
@@ -10406,7 +10410,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6dad3acd-30b0-4042-a789-5fffd82c17f4")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR024001"
 			(at 242.57 166.37 0)
 			(hide yes)
 			(effects
@@ -10453,7 +10457,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/782932e8-afcb-4ff4-98ef-9137d0d08286"
-					(reference "#PWR01")
+					(reference "#PWR024001")
 					(unit 1)
 				)
 			)
@@ -10467,7 +10471,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cca50a8c-4d1a-4b6d-86e5-b081b56fb8b7")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR024002"
 			(at 269.24 90.17 0)
 			(hide yes)
 			(effects
@@ -10514,7 +10518,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/782932e8-afcb-4ff4-98ef-9137d0d08286"
-					(reference "#PWR02")
+					(reference "#PWR024002")
 					(unit 1)
 				)
 			)

@@ -1,7 +1,8 @@
-/* Blackpants D3-01. Read-only preflight for a current-limited bench.
+/* Blackpants D3-02. Read-only preflight for a current-limited bench.
  *
  * Use AFTER board-specific initialization, before enabling additional cores,
- * and on resume. Hold PD21 low. Never drive an output from this result.
+ * and on resume. Hold PD21, PB7 and PB8 low. Keep both display rails off.
+ * Never drive an output from this result.
  * No register snapshot proves actual voltages, charger safety or timing.
  * See power.md for the profile, assumptions and required independent checks.
  */
@@ -123,8 +124,9 @@ static inline struct bp_result bp_check_power(bp_read_byte read_byte, void *bus,
         {0x96, 0x1f, 13, 13, BP_SETPOINT}, /* AVCC */
         {0x98, 0x1f, 13, 13, BP_SETPOINT}, /* VCC_PM_1V8 */
         {0x9b, 0x1f, 13, 13, BP_SETPOINT}, /* VCC_1V8 */
+        {0x9c, 0x1f, 13, 13, BP_SETPOINT}, /* CLDO2, J801.22 logic at 1.8 V */
         {0x9d, 0x1f, 28, 28, BP_SETPOINT}, /* VCC_3V3 */
-        {0x9e, 0x1f, 25, 25, BP_SETPOINT}, /* CLDO4 preselected for 3.0 V */
+        {0x9e, 0x1f, 28, 28, BP_SETPOINT}, /* CLDO4, J801.23 panel at 3.3 V */
         {0x9f, 0x1f, 9, 9, BP_SETPOINT}, /* VDD_CPUS 950 mV */
     };
     static const struct bp_rule secondary[] = {
@@ -174,7 +176,7 @@ static inline struct bp_result bp_check_power(bp_read_byte read_byte, void *bus,
 
     /* Resample controls after the static registers. CC current indication
      * is a ceiling. The caller must provide a separate, qualified budget. */
-    const uint8_t final_regs[] = {0x22, 0x19, 0x01, 0x00, 0x17, 0xe7};
+    const uint8_t final_regs[] = {0x22, 0x91, 0x19, 0x01, 0x00, 0x17, 0xe7};
     unsigned input_ma = 0, good = 0;
     for (unsigned i = 0; i < sizeof final_regs / sizeof final_regs[0]; ++i) {
         result.reg = final_regs[i];
@@ -190,6 +192,10 @@ static inline struct bp_result bp_check_power(bp_read_byte read_byte, void *bus,
         case 0x22:
             if (!(v & 2))
                 result.status = BP_PHASE_MODE;
+            break;
+        case 0x91:
+            if ((v & 0x1f) != 0x15)
+                result.status = BP_ENABLE;
             break;
         case 0x19:
             if (v & 0x1a)

@@ -1,0 +1,58 @@
+(footprint "R_Milliohm_HoLLR1206"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Milliohm HoLLR1206 metal resistor. Two 1.00 x 1.80 mm pads with 2.30 mm gap per Ho-A0 page 7.")
+  (attr smd)
+  (pad "1" smd rect (at -1.65 0) (size 1 1.8) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (pad "2" smd rect (at 1.65 0) (size 1 1.8) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (fp_rect
+    (start -2.4 -1.125)
+    (end 2.4 1.125)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "c67f2023-cd8f-406a-a65d-5814cfb7d0ce")
+  )
+  (fp_line
+    (start -0.88 -1.02)
+    (end 0.88 -1.02)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "ea6dee89-889b-4284-909c-e81277ef9267")
+  )
+  (fp_line
+    (start -0.88 1.02)
+    (end 0.88 1.02)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "fb7a9876-14c7-4348-949d-df0b814e6ff8")
+  )
+  (fp_rect
+    (start -1.6 -0.8)
+    (end 1.6 0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "d65056a7-9752-4289-ac7b-78e2d33ba32c")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.1500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "R_Milliohm_HoLLR1206" (at 0.0000 2.1500 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/Milliohm-HoLLR1206.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
+)

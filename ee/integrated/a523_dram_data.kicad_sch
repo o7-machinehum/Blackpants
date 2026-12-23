@@ -6,10 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / SO-DIMM data and masks")
-		(rev "D3-01")
+		(rev "D3-02")
 	
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523:A523"
@@ -14670,7 +14670,7 @@
 		(property "Datasheet" "${KIPRJMOD}/../../docs/a523/A523_Datasheet_V1.4.pdf" (at 147.32 41.91 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Description" "Allwinner A523, octa-core Cortex-A55 SoC, FCCSP-522, 15x15mm, 0.5mm pitch" (at 147.32 41.91 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Footprint" "A523:Allwinner_A523_FCCSP-522_15x15mm_P0.5mm" (at 147.32 41.91 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "MPN" "A523" (at 147.32 41.91 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "MPN" "A523H00X0000" (at 147.32 41.91 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Manufacturer" "Allwinner" (at 147.32 41.91 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Reference" "U201" (at 147.32 27.305 0) (effects (font (size 1.143 1.143))))
 		(property "Value" "A523" (at 147.32 29.845 0) (effects (font (size 1.016 1.016))))
@@ -16256,7 +16256,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 147.32 41.91 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "DDR3L:2-2013289-1")
 		(at 45.72 68.58 0)

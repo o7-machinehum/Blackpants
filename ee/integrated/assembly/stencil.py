@@ -15,7 +15,7 @@ from shapely.affinity import rotate, translate
 # J4/J5 have two stakes each. USB-C has four plus coincident VBUS and GND pads.
 STAKES = {"J101": 4, "J4": 2, "J5": 2}
 HOLDERS = {"BT1", "BT2"}
-POST_REFLOW = HOLDERS | {"TH901", "TH902", "TH903", "J701"}
+POST_REFLOW = HOLDERS | {"TH901", "TH902", "TH903", "J701", "DS801"}
 PASTE = {"top": ("F_Paste.gtp", "Top"), "bottom": ("B_Paste.gbp", "Bot")}
 ROUND_RECT = "78ea2da1c831b912aac7b862a7a0c5b5244739715d6569e28b7c6f840d601a07"
 
@@ -251,6 +251,10 @@ def prepare(source, side, placed, omitted, drills):
         "U201": 522,
         "U303": 11,
         "U701": 44,
+        "J801": 32,
+        "D801": 2,
+        "U801": 6,
+        "U802": 5,
     }.items():
         if k in placed:
             require(counts[k] == n, f"Check stencil for {k}")

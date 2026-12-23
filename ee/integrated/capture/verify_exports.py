@@ -114,7 +114,7 @@ class Circuit:
         )
         for p in pages:
             require(
-                p.findtext("title_block/rev") == "D3-01"
+                p.findtext("title_block/rev") == "D3-02"
                 and p.findtext("title_block/title", "").startswith("Blackpants / "),
                 f"Check drawing revision for sheet {p.get('number')}",
             )
@@ -123,11 +123,14 @@ class Circuit:
         self.virtual = set()
         self.excluded = set()
         self.names = {}
+        self.types = {}
         self.pins = {}
         self.nets = {}
         for part in data.findall("components/comp"):
             r = part.get("ref")
             require(r and r not in self.parts, f"Duplicate or missing {r}")
+            codes = part.findall("fields/field[@name='LCSC']")
+            require(len(codes) == 1, f"Missing or duplicate LCSC field at {r}")
             self.parts[r] = part
             for key, group in (
                 ("dnp", self.dnp),
@@ -152,6 +155,7 @@ class Circuit:
                 )
                 self.pins[pin] = name
                 self.names[pin] = p.get("pinfunction", "")
+                self.types[pin] = p.get("pintype", "")
                 self.nets[name].add(pin)
         self.on_board = {k: v for k, v in self.pins.items() if k[0] not in self.virtual}
 
@@ -208,6 +212,10 @@ class Circuit:
                         and part.findtext("fields/field[@name='MPN']") == row["MPN"],
                         f"Check order code for {r}",
                     )
+                    for name in ("Manufacturer", "LCSC", "Voltage", "Dielectric", "Tolerance"):
+                        actual = part.findtext(f"fields/field[@name='{name}']") or ""
+                        require(actual == row[name], f"Check {name} at {r}")
+                    require(part.findtext("value") == row["Value"], f"Check value at {r}")
                     require(
                         part.findtext("footprint") == row["Footprint"],
                         f"Check package for {r}",

@@ -1,0 +1,58 @@
+(footprint "R_Yageo_PE0603"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Yageo PE0603 current sense resistor, 1.6 x 0.76 mm. Gap 0.50 mm, span 2.52 mm, width 1.01 mm.")
+  (attr smd)
+  (pad "1" smd rect (at -0.755 0) (size 1.01 1.01) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (pad "2" smd rect (at 0.755 0) (size 1.01 1.01) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (fp_rect
+    (start -1.505 -0.75)
+    (end 1.505 0.75)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "39c6face-c659-46b5-afc5-6906fffe1f47")
+  )
+  (fp_line
+    (start -0.255 -0.68)
+    (end 0.255 -0.68)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "bd4822fa-c40d-407f-ac1c-aead97698f55")
+  )
+  (fp_line
+    (start -0.255 0.68)
+    (end 0.255 0.68)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "32ea40ff-27ee-4ef6-bd98-23521be436cf")
+  )
+  (fp_rect
+    (start -0.8 -0.38)
+    (end 0.8 0.38)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "613acdb7-9bd1-4d94-ad38-beaa71b84571")
+  )
+  (fp_text reference "REF**" (at 0.0000 -1.7550 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "R_Yageo_PE0603" (at 0.0000 1.7550 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/Yageo-PE0603.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
+)

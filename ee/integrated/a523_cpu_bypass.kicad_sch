@@ -6,10 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / CPU and DNR bypass")
-		(rev "D3-01")
+		(rev "D3-02")
 	
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523Power:VDD_CPUB"

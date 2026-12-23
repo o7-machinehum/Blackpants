@@ -6,10 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / SD, console and GPIO")
-		(rev "D3-01")
-	
+		(rev "D3-02")
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523:A523"
@@ -10745,7 +10744,6 @@
 		(at 114.3 60.96)
 		(uuid "3f964cf8-162b-5d80-9b75-c660a3169165")
 	)
-	
 	(no_connect
 		(at 114.3 40.64)
 		(uuid "4ce6e309-9e8a-53f3-ae92-a5b5e2c34304")
@@ -10762,7 +10760,6 @@
 		(at 53.34 45.72)
 		(uuid "6bc1ea6f-be0c-53af-b898-129a35ded1cd")
 	)
-	
 	(no_connect
 		(at 114.3 58.42)
 		(uuid "805f6d5a-c495-5f7b-bf8c-ec8a9b0ba915")
@@ -10814,6 +10811,10 @@
 	(no_connect
 		(at 53.34 50.8)
 		(uuid "6410d5b9-5174-4815-8a11-ea4c0c9c010c")
+	)
+	(no_connect
+		(at 53.34 53.34)
+		(uuid "d847dc14-d0d5-4a96-9b80-d8c50d1cdb3e")
 	)
 	(wire
 		(pts
@@ -10905,17 +10906,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 53.34)
-			(xy 48.26 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1e48efa-6a7e-550a-af1e-6ac26673a102")
-	)
-	(wire
-		(pts
 			(xy 36.83 91.44)
 			(xy 53.34 91.44)
 		)
@@ -10980,6 +10970,28 @@
 		)
 		(uuid "f5953124-a45a-4e6b-afd8-5c8a03f05772")
 	)
+	(wire
+		(pts
+			(xy 53.34 71.12)
+			(xy 45.72 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fdc8efd-7f2a-4859-9796-2f54940197b8")
+	)
+	(wire
+		(pts
+			(xy 53.34 73.66)
+			(xy 45.72 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49c43e8a-490f-4dfe-97e6-8a025038452c")
+	)
 	(text "Boot SD / UART0 console / GPIO"
 		(at 20.32 15.24 0)
 		(effects
@@ -10989,16 +11001,6 @@
 			(justify left top)
 		)
 		(uuid "827660c8-ed3c-5fc8-987b-0aa24045f177")
-	)
-	(text "PB9 / PB10 carry UART0, mux 2.\nSDC0 uses PF0 to PF5, mux 2, with PF6 detect.\nPB8 drives LCD PWM, mux 6. Reset and TE use GPIO.\nPB11 senses VBUS through U102, active high.\nPB4 and PB5 are spare inputs."
-		(at 152.4 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "a39ba7b6-4770-5822-b089-dfe5c8c9ae72")
 	)
 	(label "SD0.D3"
 		(at 45.72 88.9 180)
@@ -11070,6 +11072,28 @@
 		)
 		(uuid "f6d0598c-c995-4758-8c16-94b709d5a252")
 	)
+	(global_label "SPD_SCL"
+		(shape bidirectional)
+		(at 45.72 71.12 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "5f349950-bfde-459a-bbfa-d889a6b4e83d")
+	)
+	(global_label "SPD_SDA"
+		(shape bidirectional)
+		(at 45.72 73.66 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "e446e561-8189-4652-83e7-114c2c48c42b")
+	)
 	(hierarchical_label "USB0_VBUS_DET"
 		(shape bidirectional)
 		(at 48.26 66.04 180)
@@ -11080,17 +11104,6 @@
 			(justify right)
 		)
 		(uuid "114097c8-162e-5f8a-9bf0-a35131399997")
-	)
-	(hierarchical_label "LCD_TE"
-		(shape bidirectional)
-		(at 48.26 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "22b2b057-ac45-51e3-9aae-cde968d710a1")
 	)
 	(hierarchical_label "LCD_PWM"
 		(shape bidirectional)
@@ -11147,7 +11160,12 @@
 		)
 		(uuid "d2eb376f-76c3-5c94-98da-057229f483f2")
 	)
-	(symbol
+	
+  (text "PB9 / PB10 carry UART0, mux 2.\nSDC0 uses PF0 to PF5, mux 2, with PF6 detect.\nPB8 drives LCD PWM, mux 6. PB7 resets the LCD.\nPB11 senses VBUS through U102, active high.\nPB4, PB5 and PB6 are spare inputs."
+    (at 152.4 116.84 0)
+    (effects (font (size 1.27 1.27)) (justify left top))
+    (uuid "713d0945-849a-4808-89f8-2c1d6ec9b4cc")
+  )(symbol
 		(lib_id "Device:R_Small")
 		(at 49.53 83.82 270)
 		(mirror x)
@@ -11210,25 +11228,6 @@
 				)
 			)
 		)
-		
-		
-		(body_style 1)
-		(in_pos_files yes)
-		(pin "1"
-			(uuid "1aac1bb5-03a5-410e-bef5-e06f52443e3e")
-		)
-		(pin "2"
-			(uuid "658e400d-ca8d-496f-9941-2e82e9b45d76")
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/a938a5df-a11c-43fa-9a1c-c4b1c658ea6a"
-					(reference "R203")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "LCSC" "C25105"
 			(at 49.53 83.82 0)
 			(hide yes)
@@ -11264,7 +11263,24 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "1aac1bb5-03a5-410e-bef5-e06f52443e3e")
+		)
+		(pin "2"
+			(uuid "658e400d-ca8d-496f-9941-2e82e9b45d76")
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/a938a5df-a11c-43fa-9a1c-c4b1c658ea6a"
+					(reference "R203")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "A523:A523")
 		(at 83.82 40.64 0)
@@ -11327,8 +11343,24 @@
 				)
 			)
 		)
-		
-		
+		(property "MPN" "A523H00X0000"
+			(at 83.82 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Allwinner"
+			(at 83.82 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(body_style 1)
 		(in_pos_files yes)
 		(pin "J24"
@@ -12906,16 +12938,7 @@
 			)
 		)
 	
-		(property "MPN" "A523"
-			(at 83.82 40.64 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Allwinner"
+		(property "LCSC" ""
 			(at 83.82 40.64 0)
 			(hide yes)
 			(effects
@@ -13083,8 +13106,4 @@
 		)
 		(uuid "c6778cd0-98c5-4f98-abeb-7a9a6561a836")
 	)
-(wire (pts (xy 53.34 71.12) (xy 45.72 71.12)) (stroke (width 0) (type default)) (uuid "3fdc8efd-7f2a-4859-9796-2f54940197b8"))
-	(global_label "SPD_SCL" (shape bidirectional) (at 45.72 71.12 180) (effects (font (size 1.016 1.016)) (justify right)) (uuid "5f349950-bfde-459a-bbfa-d889a6b4e83d"))
-	(wire (pts (xy 53.34 73.66) (xy 45.72 73.66)) (stroke (width 0) (type default)) (uuid "49c43e8a-490f-4dfe-97e6-8a025038452c"))
-	(global_label "SPD_SDA" (shape bidirectional) (at 45.72 73.66 180) (effects (font (size 1.016 1.016)) (justify right)) (uuid "e446e561-8189-4652-83e7-114c2c48c42b"))
-	)
+)

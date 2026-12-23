@@ -6,10 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / MicroSD boot socket")
-		(rev "D3-01")
+		(rev "D3-02")
 	
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523Power:VCC_3V3"
@@ -2114,7 +2114,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do"
 			(at 237.49 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2138,7 +2138,7 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "10V"
+		(property "Voltage" "16V"
 			(at 237.49 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -2162,7 +2162,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C5355402"
+		(property "LCSC" "C2762594"
 			(at 233.68 48.26 0)
 			(hide yes)
 			(effects
@@ -2171,7 +2171,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A226MPCNUBE"
+		(property "MPN" "CL10A226MO7JZNC"
 			(at 233.68 48.26 0)
 			(hide yes)
 			(effects

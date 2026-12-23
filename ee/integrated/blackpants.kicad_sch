@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "Blackpants / A523 and DDR3L")
-		(date "2026-12-16")
-		(rev "D3-01")
+		(date "2026-12-23")
+		(rev "D3-02")
 		(company "Rootkit Labs")
 		(comment 1 "Project forked from \"WHY2025 Badge\" ")
 	)
@@ -2806,7 +2806,7 @@
 				(pin passive line
 					(at -7.62 2.54 0)
 					(length 2.54)
-					(name ""
+					(hide yes) (name ""
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2842,7 +2842,7 @@
 				(pin passive line
 					(at 7.62 -2.54 180)
 					(length 2.54)
-					(name "SHIELD"
+					(hide yes) (name "SHIELD"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -6500,17 +6500,6 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 116.84)
-			(xy 193.04 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5083c3dc-03e3-452c-95c4-5f1ac403444e")
-	)
-	(wire
-		(pts
 			(xy 242.57 119.38)
 			(xy 275.59 119.38)
 		)
@@ -6563,17 +6552,6 @@
 			(type default)
 		)
 		(uuid "5ba5f2ed-c454-4c57-840c-f05215ab1202")
-	)
-	(wire
-		(pts
-			(xy 139.7 215.9)
-			(xy 147.32 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d00d423-1737-49bc-a4a6-a492bfa2ce8b")
 	)
 	(wire
 		(pts
@@ -6819,17 +6797,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 107.95)
-			(xy 176.53 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d842053e-f9a5-45da-be47-c83c74156b66")
-	)
-	(wire
-		(pts
 			(xy 320.04 210.82)
 			(xy 320.04 208.28)
 		)
@@ -6973,17 +6940,6 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 107.95)
-			(xy 176.53 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f64f24e9-0634-4f0a-aeb5-fa3db5bf83f6")
-	)
-	(wire
-		(pts
 			(xy 44.45 243.84)
 			(xy 54.61 243.84)
 		)
@@ -7081,34 +7037,6 @@
 			(xy 149.86 127)
 		)
 		(uuid "e2664de0-7a13-41f1-a856-a1b86cf420fe")
-	)
-	(wire
-		(pts
-			(xy 147.32 215.9)
-			(xy 167.64 215.9)
-		)
-		(uuid "857ec45e-2e98-41cf-98eb-908b7603d11c")
-	)
-	(wire
-		(pts
-			(xy 172.72 215.9)
-			(xy 182.88 215.9)
-		)
-		(uuid "c003d302-776c-4610-93eb-18bdf0432e5a")
-	)
-	(wire
-		(pts
-			(xy 187.96 215.9)
-			(xy 193.04 215.9)
-		)
-		(uuid "d06c506f-1b13-4bd5-bbd9-07fb4ce971e0")
-	)
-	(wire
-		(pts
-			(xy 193.04 215.9)
-			(xy 193.04 210.82)
-		)
-		(uuid "11e89e5c-a919-496a-b7bd-d796e179ea24")
 	)
 	(wire
 		(pts
@@ -8393,16 +8321,6 @@
 		)
 		(uuid "abfe0415-4805-4dcc-895a-8d0a05942cb4")
 	)
-	(label "LCD_TE"
-		(at 134.62 107.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ae562468-2976-467c-95a4-82ce4284f7a0")
-	)
 	(label "VDD_DNR_FB"
 		(at 185.42 152.4 180)
 		(effects
@@ -8432,16 +8350,6 @@
 			(justify left bottom)
 		)
 		(uuid "d72b1da9-6889-403f-b867-7998afe46d7d")
-	)
-	(label "CHGLED_N"
-		(at 147.32 215.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d9546269-f2b4-4119-9031-594630601aea")
 	)
 	(label "WL_HOST_WAKE"
 		(at 267.97 107.95 180)
@@ -8802,17 +8710,6 @@
 			(justify right bottom)
 		)
 		(uuid "3858ec3b-431b-47e8-aaee-060ceac7ae1f")
-	)
-	(global_label "VSYS"
-		(shape input)
-		(at 193.04 210.82 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bd5fe184-fd73-4ba5-bc02-a78c44a16883")
 	)
 	(global_label "VCC_3V3"
 		(shape input)
@@ -9272,16 +9169,6 @@
 			)
 			(uuid "7f175b56-d9db-48cd-8fee-5ad84f792195")
 		)
-		(pin "LCD_TE" bidirectional
-			(at 133.35 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-			(uuid "cfa625bd-eb3a-46f0-b2eb-04bb3da3b139")
-		)
 		(pin "DSI{DSI}" bidirectional
 			(at 133.35 91.44 0)
 			(effects
@@ -9478,16 +9365,6 @@
 				(justify right)
 			)
 			(uuid "2d9bec5c-6075-4f69-859d-4193e7a0f8ba")
-		)
-		(pin "CHGLED_N" bidirectional
-			(at 139.7 215.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-			(uuid "472ddc64-cfcb-4261-8412-cb42b7096391")
 		)
 		(pin "PMU{I2C}" bidirectional
 			(at 139.7 196.85 0)
@@ -10253,16 +10130,6 @@
 				(justify left top)
 			)
 		)
-		(pin "LCD_TE" bidirectional
-			(at 193.04 116.84 180)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-			(uuid "ed7726dc-1a7a-4d2a-b83d-8bb45342f8f9")
-		)
 		(pin "LCD_RST" bidirectional
 			(at 193.04 111.76 180)
 			(effects
@@ -10537,7 +10404,12 @@
 			)
 		)
 	)
-	(symbol
+	
+  (text "Pins 1 and 3 share PWRON.\nPin 2 and shields S1 and S2 go to GND."
+    (at 31.75 82.55 0)
+    (effects (font (size 1.15 1.15)) (justify left top))
+    (uuid "13a9d334-7e09-4540-939c-e621b951c1b8")
+  )(symbol
 		(lib_id "PTS847MM160LSMTR2_LFS:PTS847MM160LSMTR2_LFS")
 		(at 50.8 73.66 0)
 		(unit 1)
@@ -10641,7 +10513,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C2927780"
+			(at 50.8 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 39.37 20.32 0)
@@ -10717,7 +10598,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 39.37 20.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "BH-18650-B1BA002:BH-18650-B1BA002")
 		(at 39.37 251.46 0)
@@ -11045,7 +10935,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 40.64 44.45 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523Power:VBUS")
 		(at 289.56 198.12 0)
@@ -12345,7 +12244,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C3020560"
+			(at 355.6 208.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 302.26 213.36 0)
@@ -12497,7 +12405,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 55.88 26.67 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 58.42 76.2 0)
@@ -12951,7 +12868,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 55.88 20.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 39.37 26.67 0)
@@ -13027,7 +12953,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 39.37 26.67 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 321.31 194.31 90)
@@ -13420,7 +13355,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 21.59 20.32 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 21.59 26.67 0)
@@ -13496,7 +13440,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 21.59 26.67 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:Thermistor_NTC")
 		(at 44.45 250.19 0)
@@ -13606,7 +13559,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C17541013"
+			(at 44.45 250.19 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:VBUS")
 		(at 391.16 204.47 0)
@@ -14010,7 +13972,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 167.64 124.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 149.86 127 0)
@@ -14070,7 +14041,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 149.86 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 264.16 186.69 0)
@@ -14130,203 +14110,16 @@
 				)
 			)
 		)
-	)
-	(symbol
-		(lib_id "Device:LED_Small")
-		(at 170.18 215.9 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8bd7ef4f-a332-4d3d-8f5c-ecaacff91384")
-		(property "Reference" "D501"
-			(at 169.545 210.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PMU"
-			(at 169.545 220.345 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 170.18 215.9 0)
+	
+		(property "LCSC" ""
+			(at 264.16 186.69 0)
 			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 215.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode, small symbol"
-			(at 170.18 215.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 170.18 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2286"
-			(at 170.18 215.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "KT-0603R"
-			(at 170.18 215.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Hubei KENTO Elec"
-			(at 170.18 215.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591"
-					(reference "D501")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 185.42 215.9 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "94b5adf9-8cca-4233-9033-a47e71440422")
-		(property "Reference" "R505"
-			(at 185.42 212.725 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "2.2k"
-			(at 185.42 219.075 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 185.42 215.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 215.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 185.42 215.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C326602"
-			(at 185.42 215.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RT0402BRD072K2L"
-			(at 185.42 215.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 185.42 215.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "0.1%"
-			(at 185.42 215.9 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "blackpants"
-				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591"
-					(reference "R505")
-					(unit 1)
-				)
-			)
-		)
-	)
+		))
 	(symbol
 		(lib_id "Device:D_TVS")
 		(at 353.06 143.51 270)
@@ -14830,7 +14623,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 134.62 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 274.32 186.69 0)
@@ -14890,7 +14692,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 274.32 186.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 134.62 129.54 0)
@@ -15293,7 +15104,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C207260"
+			(at 391.16 186.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523Power:VBUS")
 		(at 391.16 179.07 0)
@@ -15502,7 +15322,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C48467"
+			(at 39.37 237.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:Fuse")
 		(at 27.94 237.49 0)
@@ -15589,7 +15418,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C48467"
+			(at 27.94 237.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Mechanical:Fiducial")
 		(at 328.93 26.67 0)
@@ -15649,7 +15487,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 328.93 26.67 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Mechanical:Fiducial")
 		(at 347.98 26.67 0)
@@ -15709,7 +15556,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 347.98 26.67 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Mechanical:Fiducial")
 		(at 367.03 26.67 0)
@@ -15769,7 +15625,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 367.03 26.67 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Mechanical:Fiducial")
 		(at 386.08 26.67 0)
@@ -15829,7 +15694,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 386.08 26.67 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Mechanical:Fiducial")
 		(at 328.93 39.37 0)
@@ -15889,7 +15763,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 328.93 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Mechanical:Fiducial")
 		(at 347.98 39.37 0)
@@ -15949,7 +15832,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 347.98 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Mechanical:Fiducial")
 		(at 367.03 39.37 0)
@@ -16009,7 +15901,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 367.03 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Mechanical:Fiducial")
 		(at 386.08 39.37 0)
@@ -16069,7 +15970,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 386.08 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "74xGxx:74LVC1G17")
 		(at 270.51 237.49 0)
@@ -16087,7 +15997,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SN74LVC1G17DRLR"
+		(property "Value" "SN74LVC1G17DCKR"
 			(at 241.3 228.6 0)
 			(effects
 				(font
@@ -16096,7 +16006,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "blackpants:TI_DRL0005A"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
 			(at 270.51 237.49 0)
 			(hide yes)
 			(effects
@@ -16123,7 +16033,7 @@
 				)
 			)
 		)
-		(property "MPN" "SN74LVC1G17DRLR"
+		(property "MPN" "SN74LVC1G17DCKR"
 			(at 270.51 237.49 0)
 			(hide yes)
 			(effects
@@ -16149,7 +16059,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C10425"
+			(at 270.51 237.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 238.76 242.57 0)
@@ -16720,7 +16639,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C55520"
+			(at 139.7 29.21 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 107.95 24.13 90)
@@ -18147,7 +18075,7 @@
 				)
 			)
 		)
-		(property "Value" "TLV9024DYYR"
+		(property "Value" "TLV9024QDYYRQ1"
 			(at 180.34 45.72 0)
 			(effects
 				(font
@@ -18164,7 +18092,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv9024.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv9024-q1.pdf"
 			(at 180.34 62.23 0)
 			(hide yes)
 			(effects
@@ -18182,7 +18110,7 @@
 				)
 			)
 		)
-		(property "MPN" "TLV9024DYYR"
+		(property "MPN" "TLV9024QDYYRQ1"
 			(at 180.34 62.23 0)
 			(hide yes)
 			(effects
@@ -18208,7 +18136,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C20345936"
+			(at 180.34 62.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 210.82 49.53 0)
@@ -18478,7 +18415,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C30743"
+			(at 245.11 62.23 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 119.38 36.83 0)

@@ -1,6 +1,6 @@
 """Two-terminal models for the six inductors and three capacitors on CK and CKE.
 
-Use simple, explicit approximations by default. Optionally read the two
+Use simple, explicit approximations by default. Optionally read the three
 Murata SPICE collections from a local directory. No netlist is executed.
 """
 
@@ -12,9 +12,9 @@ from zipfile import ZipFile
 
 import numpy as np
 
-COIL = "LQG15HS6N8G02"
+COIL = "LQG15HN6N8G02"
 BRANCH1 = "LQG15HS7N5G02"
-TRUNK = "LQG15HS5N6B02"
+TRUNK = "LQG15HS6N2B02"
 CAP = "GRM0335C1H4R0BA01"
 ENABLE = "GRM0335C1H3R9BA01"
 UPSTREAM = "GRM0335C1H2R7BA01"
@@ -22,7 +22,12 @@ UPSTREAM = "GRM0335C1H2R7BA01"
 
 @lru_cache(maxsize=6)
 def elements(folder, part):
-    archive = "grm.zip" if part in (CAP, UPSTREAM, ENABLE) else "lqg15.zip"
+    if part in (CAP, UPSTREAM, ENABLE):
+        archive = "grm.zip"
+    elif part == COIL:
+        archive = "lqg15hn.zip"
+    else:
+        archive = "lqg15.zip"
     with ZipFile(Path(folder) / archive) as z:
         (item,) = [p for p in z.namelist() if Path(p).name == part + ".mod"]
         raw = z.read(item).decode("ascii").lower()
@@ -79,7 +84,7 @@ def reduction(folder, part, omega):
 class ClockParts:
     # L302 to L305 at the split, then L306/L307 in the common trunk.
     # A zero in a series position selects a 0 ohm link.
-    inductors: tuple[float, ...] = (6.8, 6.8, 7.5, 7.5, 5.6, 5.6)
+    inductors: tuple[float, ...] = (6.8, 6.8, 7.5, 7.5, 6.2, 6.2)
     capacitor: float = 4.0  # C338 at fork
     upstream_pf: float = 2.7  # C339, closer to the SoC
     series_mount_nh: float = 0.20
@@ -103,20 +108,32 @@ class ClockParts:
         if value == 0:
             return 0.05 + 1j * w * 405
         branch = index // 2
-        target, part = ((6.8, COIL), (7.5, BRANCH1), (5.6, TRUNK))[branch]
+        target, part = ((6.8, COIL), (7.5, BRANCH1), (6.2, TRUNK))[branch]
         mount = self.series_mount_nh if branch == 2 else self.coil_mount_nh
         if self.archive_dir:
             z = reduction(self.archive_dir, part, w.tobytes())
         else:
-            # Small-signal surrogates. Lumped series R, frequency-dependent
-            # conductor loss, series L and parallel C. v/target scales Z.
-            r, ac, inductance, c = (
-                (0.047, 1.088, 6.691, 0.117),
-                (0.047, 1.195, 7.510, 0.135),
-                (0.032, 0.878, 5.677, 0.139),
+            # Passive fit to complex impedance through 3.5 GHz. Use
+            # ohms, nH and pF. Each series R||L section adds loss.
+            r, inductance, c, parallel, sections = (
+                (
+                    0.149300, 5.911814, 0.176456, 7882,
+                    ((0.030234, 0.299330), (0.243124, 0.529645), (0.859750, 0.243079)),
+                ),
+                (
+                    0.121630, 7.097081, 0.165217, 9928,
+                    ((0.069696, 1.373180), (0.330106, 0.685753), (0.995459, 0.283118)),
+                ),
+                (
+                    0.106065, 5.992672, 0.147586, 8799,
+                    ((0.074820, 1.035058), (0.268983, 0.558973), (0.822927, 0.225708)),
+                ),
             )[branch]
-            series = r + ac * np.sqrt(w * 500 / np.pi) + 1j * w * 1000 * inductance
-            z = series / (1 + 1j * w * c * series)
+            series = r + 1j * w * 1000 * inductance
+            for resistance, nh in sections:
+                xl = 1j * w * 1000 * nh
+                series += resistance * xl / (resistance + xl)
+            z = series / (1 + (1 / parallel + 1j * w * c) * series)
         return z * (value / target) + 0.05 + 1j * w * 1000 * mount
 
     def cap_y(self, w, source=False):

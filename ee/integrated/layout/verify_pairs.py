@@ -1,4 +1,4 @@
-"""Measure the D3-01 USB and display pairs from unedited X2 and PTH plots.
+"""Measure the D3-02 USB and display pairs from unedited X2 and PTH plots.
 
 Lengths use pad centres. Count each signal via and include its copper
 centre to centre span separately. Exclude the internal path through the
@@ -64,12 +64,12 @@ def orientations():
             ],
         )
     yield "STM32", [[("/USB3.D+", "U3.4", "U1.33")], [("/USB3.D-", "U3.3", "U1.32")]]
-    for signal, n, pin in [("CK", 26, 7), ("D0", 24, 4), ("D1", 25, 10)]:
+    for signal, n, pin in [("CK", 26, 11), ("D0", 24, 17), ("D1", 25, 14)]:
         yield (
             f"DSI {signal}",
             [
                 [(f"/A523 Display DSI/DSI.{signal}P", f"U201.A{n}", f"J801.{pin}")],
-                [(f"/A523 Display DSI/DSI.{signal}N", f"U201.B{n}", f"J801.{pin - 1}")],
+                [(f"/A523 Display DSI/DSI.{signal}N", f"U201.B{n}", f"J801.{pin + 1}")],
             ],
         )
 

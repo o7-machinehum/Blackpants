@@ -1,4 +1,4 @@
-# D3-01 charge permission at each bay
+# D3-02 charge permission at each bay
 
 Use [sheet 28](review.pdf#page=28) alongside the [power checks](power.md).
 Keep both holders empty for initial testing. Use a current-limited
@@ -73,12 +73,12 @@ is 44 mV at TAP.
   valid. A step from 4.2 V to zero at TAP takes about 7 µs through the
   RC alone at 1.25 nF. Add switch, comparator and charger response.
 * In a separate copper estimate at 85 °C, U910.6 to U913.1 and U914.1
-  lost 29.84 and 20.38 mV respectively. The input current assumptions
+  lost 29.245 and 19.771 mV respectively. The input current assumptions
   are 445 mA per charger, 2 mA per indicator, 100 µA per comparator IC
-  and 28 µA per bias path, 898.26 mA total. At 18 µm barrel plating
-  the highest modeled via current was 0.353 A. Refining the mesh from
-  0.11 to 0.078 mm changed both drops by under 0.02 mV. These are DC
-  estimates of the positive copper only.
+  and 28 µA per bias path, 898.256 mA total. The [model](input_drop.py)
+  includes 18 µm barrel plating. Refining the mesh from 65 µm to 50 µm
+  changed both estimates by less than 0.008 mV. These cases include
+  positive copper only.
 
 ## Simulated fault comparison
 

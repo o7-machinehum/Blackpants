@@ -6,9 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / MIPI DSI interface")
-		(rev "D3-01")
+		(rev "D3-02")
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523:A523"
@@ -12209,7 +12209,7 @@
 				)
 			)
 		)
-		(property "MPN" "A523"
+		(property "MPN" "A523H00X0000"
 			(at 153.67 69.85 0)
 			(hide yes)
 			(effects
@@ -13803,7 +13803,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 153.67 69.85 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "A523Power:VCC_1V8")
 		(at 222.25 96.52 0)
@@ -14440,7 +14449,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "64e13f4a-c373-4d69-ab24-3cd9c94bc640")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR016001"
 			(at 273.05 100.33 0)
 			(hide yes)
 			(effects
@@ -14487,7 +14496,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/9a57dc4c-c52c-4694-b419-f0eeecdbb748"
-					(reference "#PWR01")
+					(reference "#PWR016001")
 					(unit 1)
 				)
 			)
@@ -14501,7 +14510,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0a0b42eb-6808-4416-b677-af14d94ca5d2")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR016002"
 			(at 187.96 107.95 0)
 			(hide yes)
 			(effects
@@ -14548,7 +14557,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/9a57dc4c-c52c-4694-b419-f0eeecdbb748"
-					(reference "#PWR02")
+					(reference "#PWR016002")
 					(unit 1)
 				)
 			)

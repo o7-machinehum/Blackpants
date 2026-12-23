@@ -1,99 +1,181 @@
-# D3-01 display and backlight
+# W395HDC001-A display and keyboard lighting · D3-02
 
-**Confirm clock polarity and the power sequence with Zhunyi before release.**
-Use the Z34017-P20-771S-Y1 preliminary specification V1.0, FPC version
-Z34017-P20 V2. Its page 4 signal names and page 5 drawing put CLP on
-tail pad 14 and CLN on 15. The two polarity descriptions on page 4
-say the reverse. The [circuit](review.pdf#page=22) follows the signal
-names and drawing. Obtain a corrected pinout for the actual lot. Check
-pad numbering on the unfolded flex and after insertion.
+[Sheet 16](review.pdf#page=16) shows the processor interface and
+[sheet 22](review.pdf#page=22) shows the connector, reset and backlight.
+See the [mounting section](../../../mech/dual-18650/D3-02/README.md#screen-fold-and-connector)
+before attaching a panel.
 
-## Map the tail
+**Hold the build pending the seller’s drawing and sample.** The
+[Fengxiao catalogue, page 4](https://lcddisplay.co/wp-content/uploads/2024/05/Fengxiao-production.pdf#page=4)
+lists a 3.95 inch, 720 × 720 MIPI module with 30 contacts, an ST7703
+controller, a 71.93 mm square image and a 74.83 × 78.98 × 2.10 mm
+outline. The [WHY2025 parts list](https://wiki.why2025.org/Badge)
+links this number to the [requested listing](https://www.alibaba.com/product-detail/4-Inch-3-95-Square-LCD_1600816725949.html).
+The catalogue supplies dimensions. The [reference carrier display sheet](https://gitlab.com/why2025/team-badge/Hardware/-/blob/main/Carrier/pdf/badgeCarrierCard.pdf#page=6)
+supplies the wiring hypothesis. Neither establishes the supplied flex
+revision, physical contact orientation, rail tolerances or LED rating.
+Ask for the numbered drawing, power-up and shutdown sequence, panel
+commands, timing, maximum current and backlight string specification.
 
-J801 is an FH12-20S-0.5SH(55). The panel contacts face the board.
-Tail number equals 21 minus J801 number. See the [fold and mechanical
-study](../../../mech/dual-18650/README.md).
+DS801 marks the **image centre**, X 75.000 and KiCad Y 71.500.
+The metal tray is centred at X 77.075, Y 71.500. The assumed left inset
+of 1.450 mm follows the reference footprint with the flex on the right.
+Enter the measured offsets in the [window check](../../../mech/dual-18650/D3-02/window.html)
+and verify the perimeter with the cover installed.
 
-| J801 | Panel | Function | Board connection |
+## Connector and cable
+
+J801 is a front-mounted [JUSHUO AFC07-S30ECA-00](https://jlcpcb.com/partdetail/JUSHUO-AFC07_S30ECA00/C262645)
+with **upper** contacts at 0.50 mm pitch. The model assumes fingers facing
+away from the PCB, a 0.30 mm stiffened tip, insertion from the right and
+pin 1 at the larger KiCad Y coordinate. The reference carrier uses a
+rear-mounted lower-contact J9 and passes its tail through a slot.
+The modelled fold on Blackpants reverses that connector numbering.
+The correspondence below is between board pads. Check the actual
+panel contact numbers on the loose cable and again after folding.
+
+| J801 | Reference J9 | Function | Destination |
 | --- | --- | --- | --- |
-| 1, 2, 5, 8, 11 | 20, 19, 16, 13, 10 | Ground | GND |
-| 3, 4 | 18, 17 | D0−, D0+ | U201 B24, A24 |
-| 6, 7 | 15, 14 | CK−, CK+ | U201 B26, A26 |
-| 9, 10 | 12, 11 | D1−, D1+ | U201 B25, A25 |
-| 12 | 9 | Reset | PB7 → U802 A1 → B1Y |
-| 13 | 8 | Tearing effect | U802 B2 → A2Y → PB6 |
-| 14, 15 | 7, 6 | IOVCC, VCI | VCC_LCD at 3.0 V |
-| 16, 18, 20 | 5, 3, 1 | Unused | Leave open |
-| 17, 19 | 4, 2 | LEDA, LEDK | U801 boost output and feedback |
+| 1, 2 | 30, 29 | LED return | U801.3 and R802.1 |
+| 3 | 28 | LED anode | D801.1, U801.5, C802.1 |
+| 4–10 | 27–21 | Ground | GND |
+| 11, 12 | 20, 19 | CK+, CK− | U201 A26, B26 |
+| 13 | 18 | Ground | GND |
+| 14, 15 | 17, 16 | D1+, D1− | U201 A25, B25 |
+| 16 | 15 | Ground | GND |
+| 17, 18 | 14, 13 | D0+, D0− | U201 A24, B24 |
+| 19 | 12 | Ground | GND |
+| 20 | 11 | Reset, active low | PB7 through U802.2 → U802.4 |
+| 21 | 10 | Unused | Open |
+| 22 | 9 | VDDI_LCD, logic | U501.24 CLDO2, 1.8 V |
+| 23 | 8 | VCC_LCD, panel | U501.27 CLDO4, 3.3 V |
+| 24 | 7 | Ground | GND |
+| 25–29 | 6–2 | Unused | Open |
+| 30 | 1 | Ground | GND |
 
-The [PCB pairs](../layout/pairs.csv) cross the board once between
-the BGA on the back and the connector on the front. They do not pass
-through U802. Inspect the return paths and measure the complete link
-with its flex attached. Recheck D0 bidirectional low-power operation
-if the panel initialization reads any registers.
+The mounting tabs are grounded. [The netlist test](design_checks.py)
+checks all 30 assignments. Verify continuity from a test tail to the
+board pads with all power removed. Check the LED anode and cathodes
+against the vendor drawing before any electrical test. The model checks
+finger positions at the connector. It assumes flex length, radius,
+stiffener and exposure. See [panel](../step/W395HDC001-A.step) and
+[connector](../step/JUSHUO-AFC07-S30ECA-00.step).
 
-## Power limits
+## DSI and reset
 
-The panel specifies 2.5–3.3 V for VCI on its interface page and up
-to 3.6 V in the electrical table. Use the tighter limit. IOVCC permits
-1.65–3.3 V. The [Sitronix ST7701SN listing](https://www.sitronix.com.tw/tw/products-service/aiot-device-ddi/)
-also limits VDDI to 3.3 V. A 3.3 V ±3% supply can reach 3.399 V.
-A common 3.0 V ±3% rail gives 2.91–3.09 V under the
-[AXP717C](../../../docs/a523/pmu_xpowers/AXP717C_Datasheet_V1.1_en.pdf)
-accuracy test at 10 mA. Verify startup overshoot, ground offsets and
-load regulation at J801. Keep IOVCC at or below VCI.
+The rear A523 drives the six front connector pads directly. One through
+via per conductor changes sides. The [plotted lengths](../layout/pairs.csv)
+include 1.534 mm of barrel per leg. CK and D1 measure 34.807 mm each,
+D0 measures 37.682 mm. Each pair matches within 0.001 mm. The largest
+difference between pairs is 2.876 mm. The [breakout review](../layout/README.md#display-breakout)
+covers the close D1− to CK+ spacing at the processor. Verify impedance,
+the return transfers, D0 low-power turnaround and the complete channel
+with its connector and flex.
 
-VCC_LCD runs on In2 for most of the distance from U501 to U802.
-The long section uses 0.88 mm of width on 15.24 µm copper to keep
-VSYS on In4 continuous. From the via beside C804 the supply runs
-on the rear to a second via just above J801 pins 14 and 15. C401 and
-C402 share the short rear feed and each has a ground via. Their supply
-pad centres are 1.69 mm and 2.55 mm from the centre of pin 15 in plan.
-The combined trace length on VCC_LCD is 39.77 mm across all branches.
+U802 is a [SN74LVC1G34](https://www.ti.com/lit/ds/symlink/sn74lvc1g34.pdf)
+non-inverting buffer powered from the logic rail. R803 and R804 are
+10 kΩ pull-downs. PB7 at K27 holds the panel in reset when low.
+PB6 at J29 is unused. This panel mapping provides no tearing-effect
+signal. PB8 at K28 controls the LED driver, with R801 holding it low.
 
-A resistive model at 85 °C with 18 µm via
-plating and a 0.075 mm mesh gave 6.38 mV maximum supply-path loss
-for 100 mA split between pins 14 and 15 plus 1 mA at U802.
-Including the ground offsets in the [24 load cases](ldo_offsets.csv)
-raises the largest estimated drop to 9.19 mV. These estimates exclude
-load transients. The panel data leaves operating current
-unspecified. Obtain limits and measure the actual VCI and IOVCC currents.
-Check the [bypass assumptions](bypass.md), CLDO4 dissipation and system
-headroom with the display active.
+## Panel supplies
 
-U802 is a [TXU0202DCUR](https://www.ti.com/lit/ds/symlink/txu0202.pdf).
-The A port runs from the processor's 3.3 V rail. The B port and OE
-share VCC_LCD. R803 holds the host reset request low. R804 holds
-the panel reset low when the translator is off. Check the transition
-through partial power, power removal and reboot.
+U501.25 takes VSYS. CLDO2 also controls DCDCEN on U501.40, which has no
+external load. Read the factory state before attaching the display.
+The [AXP717C data sheet](../../../docs/a523/pmu_xpowers/AXP717C_Datasheet_V1.1_en.pdf)
+specifies 200 mV dropout at 3.3 V and gives the ±3% accuracy figure for
+a 10 mA load. At that accuracy alone the nominal 3.3 V setting spans
+3.201–3.399 V and 1.8 V spans 1.746–1.854 V. Establish whether these
+ranges are acceptable for the actual module. Allow headroom above
+3.50 V at CLDOIN under load, including transients and temperature.
+Measure before choosing a battery discharge threshold.
+
+| Supply | Bypass parts | Static test | Loss including local ground |
+| --- | --- | --- | --- |
+| VDDI_LCD | C532, C803 at the buffer, C804 at J801 | 20 mA at J801.22, 1 mA at U802.5 | ≤5.4 mV at either load |
+| VCC_LCD | C534, C401 and C402 | 100 mA at J801.23 | ≤10.9 mV |
+
+The [24 ground cases](ldo_offsets.csv) and [calculation](ldo_drop.py)
+use 85 °C copper and 18 µm barrels. The [widened In2 feed](../layout/display-supply.svg)
+loses about 8.03 mV on the positive path alone. C804 has a 1.60 mm
+connection to pin 22. C401 and C402 reach pin 23 in 1.70 and 2.68 mm.
+See the [measured approaches](../layout/bypass-paths.csv). The load
+allocations need validation. The calculation omits connector and flex
+resistance, regulator error, ripple and transients.
+
+## Boost drivers
+
+Both channels use the [AP3032](../../../docs/AP3032.pdf), a 6.8 µH
+MNR4018T6R8MT, and a 40 V 1N5819WS. Pin 5 senses the boost output
+directly. The 27 V overvoltage figure is typical. Keep a suitably rated
+probe on that node during initial tests. Verify switch peaks and ringing
+against all component limits. A boost stage can feed the output through
+its diode when disabled. Remove power and confirm discharge before
+unlatching either cable or servicing the lighting.
+
+| Channel | Enable | Sense | Calculated total at full drive |
+| --- | --- | --- | --- |
+| U801 panel | PB8 | R802, 5.62 Ω ±1% | 35.59 mA nominal, 38.21 mA upper estimate |
+| U15 keyboard | U1.39 | R23, 10 Ω ±1% | 20.00 mA nominal, 21.52 mA upper estimate |
+
+The upper estimates use 212 mV feedback, minimum resistance and an
+additional 100 µA of bias. The reference carrier labels the panel
+40 mA at 13 V, yet its 2.4 Ω setting implies roughly 83 mA at 200 mV.
+Do not copy that resistor or infer a panel rating from the annotation.
+Confirm whether the two cathodes share a string or require individual
+regulation. Check each of the two keyboard strings D15–D18 and D19–D22
+separately for current imbalance at temperature. They share R23.
+Use [LTW-010DCG-PM-HP8](https://jlcpcb.com/partdetail/LiteOn-LTW_010DCG_PMHP8/C5175309)
+from one bin. Verify pad 1 cathode, optical direction, keymat brightness,
+forward voltage spread and the temperature of each string at full drive.
+The 2.8–3.2 V specification is at 20 mA per LED. With equal sharing,
+this circuit supplies approximately 10 mA per string.
+The AP3032 application note recommends PWM above 25 kHz for acoustic
+reasons. Check minimum pulse width, low-duty cycling and startup on the
+bench. C802 and C44 use 2.2 µF, 50 V X7R 1206 to retain capacitance at
+boost voltage. See [capacitor estimates](bypass.md).
 
 ## First article
 
-1. Use a current-limited bench setup with the cell bays empty. Check
-   factory defaults before attaching the flex. At startup CLDO4 must
-   stay off. Select code 25 in U501 register 0x9E bits 4–0. Use the
-   [preflight](power.md) with register 0x91 bit 3 clear. Preserve other
-   register fields. Confirm PB7 is low, PB6 is an input, PB8 is low
-   and the DSI interface does not drive the unpowered panel.
-2. With power removed, insert and secure the flex. Repeat the checks.
-   Enable CLDO4 with bit 3 of 0x91. Check the rail and reset level
-   before sending data. Scope both sides of U802 during a cold start
-   and a warm reboot.
-3. Obtain a production initialization sequence for this exact tail.
-   The supplied QV034Z6Q-N40 sample uses separate fixture rails and
-   a boost command. It uses 100 ms reset low and 200 ms after release,
-   then 200 ms between sleep-out and display-on, with 50 ms after
-   display-on. It references different hardware. Confirm these waits,
-   register values and panel biases on the common supply. The ST7701S
-   V1.4 manual describes a related controller. Verify all timing against
-   the actual ST7701SN-G5-1.
-4. Check stable video on both lanes and TE transitions at PB6 before
-   ramping PB8. Measure current with the actual string. The panel gives
-   16.8–19.8 V at 40 mA typical. R802 (5.36 Ω, 1%) sets about 37.3 mA
-   at 200 mV. The [AP3036B feedback table](https://www.diodes.com/datasheet/download/AP3036B.pdf#page=4)
-   gives 188–212 mV for a 20 mA four-LED test. A 212 mV estimate at
-   the low resistance limit yields 39.95 mA. Confirm the maximum current,
-   ripple and temperature with this longer string.
-5. Disable the backlight, request display-off and sleep, observe the
-   panel shutdown delays, quiesce DSI and hold reset low before removing
-   VCC_LCD. Verify no backfeed on the unpowered connector or USB rail.
+1. Start with empty cell bays, current limiting, a disconnected display
+   and both LED drivers disabled. Follow [PMIC preflight](power.md).
+   Verify CLDO2 and CLDO4 disabled from power-on, including OTP and
+   brownout. At register 0x91 the low five bits should read 0x15 in
+   preflight. Check 0x9C bits 4–0 for code 13 and 0x9E bits 4–0 for
+   code 28. The [readback helper](pmic_readback.h) writes nothing.
+2. Confirm PB7 and PB8 low, PB6 an input and DSI quiescent. Check both
+   outputs unloaded and with dummy loads. Verify order, ramp, settling,
+   overshoot and shutdown at the connector. Use the vendor sequence for
+   bits 1 and 3 of 0x91. Preserve unrelated bits. Check U802.4 through
+   partial power. Test the LED regulator on an appropriate dummy load.
+3. Turn off, discharge and connect the approved sample. Repeat the rail
+   checks. Use the panel vendor’s reset timing and command set. The
+   [badge driver](https://gitlab.com/why2025/team-badge/firmware/-/blob/a548d825a3295432d374939607feb552eb505210/badgevms/drivers/st7703.c)
+   drives an inverting MOSFET at its reset output. Its active-high GPIO
+   setting would reverse the required polarity on this board. Scope
+   pin 20 and verify a low pulse followed by a high level.
+4. The badge firmware distinguishes [blue and black flex borders](https://gitlab.com/why2025/team-badge/firmware/-/blob/a548d825a3295432d374939607feb552eb505210/badgevms/Kconfig.projbuild)
+   and uses [two timing and command tables](https://gitlab.com/why2025/team-badge/firmware/-/blob/a548d825a3295432d374939607feb552eb505210/badgevms/drivers/st7703.h).
+   The listed clocks and totals give 58 MHz / (900 × 766) ≈ 84.13 Hz
+   and 47 MHz / (1006 × 764) ≈ 61.15 Hz, despite similar macro names.
+   Verify the actual clock, porches, lane rate and colour order with the
+   seller. Neither profile has been qualified on A523.
+5. Load the [720 × 720 test image](panel-720.png) without scaling.
+   Apply a low validated backlight duty only with the panel initialized.
+   Verify the one-pixel outline on all sides, top marker, bars, gradients,
+   and horizontal, vertical and checkerboard gratings. Check cold boot,
+   warm reset, low-power transitions, shutdown and mechanical alignment
+   before bonding. Measure the light output and current of both channels.
+
+Generate lossless preview images and unpadded framebuffers from this folder
+with Python 3.10+, Pillow and the DejaVu fonts. RGB888 is 2,160 bytes per
+row. RGB565 is 1,440 bytes per row with red in bits 15–11. LE and BE
+specify the byte order in memory. Configure the panel pixel format and
+RGB/BGR order separately.
+
+```sh
+for fmt in RGB888 RGB565LE RGB565BE; do
+  python3 -B panel_pattern.py "/tmp/$fmt.png" --format "$fmt" --raw "/tmp/$fmt.raw"
+done
+python3 -B -m unittest test_panel_pattern
+```

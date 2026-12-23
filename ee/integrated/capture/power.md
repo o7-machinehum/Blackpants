@@ -1,4 +1,4 @@
-# D3-01 power and first bring-up
+# D3-02 power and first bring-up
 
 **Keep both bays empty.** Use an instrumented, current-limited bench with
 cell emulators that can both source and sink. Keep the independent charging
@@ -81,16 +81,19 @@ ratings or a CPU operating point.
 
 | Rail | Inductor | Load | Peak drop | Copper loss | Mesh pitch |
 | --- | --- | ---: | ---: | ---: | ---: |
-| VDD_CPUB | L505, L506 | 3.4 A | 13.63 mV | 43.6 mW | 80.0 µm |
-| VDD_CPUL | L501 | 4.0 A | 13.63 mV | 53.6 mW | 102.4 µm |
-| VDD_SYS | L502 | 3.0 A | 14.12 mV | 41.2 mW | 142.7 µm |
-| VDD_DNR | L507 | 2.0 A | 12.61 mV | 24.7 mW | 83.2 µm |
+| VDD_CPUB | L505, L506 | 3.4 A | 13.65 mV | 43.70 mW | 55 µm |
+| VDD_CPUL | L501 | 4.0 A | 13.67 mV | 53.80 mW | 55 µm |
+| VDD_SYS | L502 | 3.0 A | 14.22 mV | 41.53 mW | 55 µm |
+| VDD_DNR | L507 | 2.0 A | 12.68 mV | 24.84 mW | 55 µm |
 
 U201 uses parallel paths on In3 and In4 for VDD_CPUL and VDD_CPUB.
 Two small In5 pours tie five CPU-L vias and nine CPU-B vias together
 near U201. The [artwork check](../layout/test_core_paths.py) verifies
 the links and the ground path above U502 after refilling.
-The output of L501 enters through five 0.30 mm drilled vias. C220 is
+The output of L501 enters through seven 0.30 mm drilled vias. A
+second route on In2 links the load end of this feed across 2.49 mm
+in the Y direction. [Compare the plotted changes](../layout/core-feeds.svg).
+C220 is
 on the front near the CPU supply balls. The 1.8 V link runs on In5
 under U201. VDD_SYS uses In3 and In5 plus local connections on In2
 and In4. A rear copper strip south of the CC traces connects three
@@ -108,7 +111,7 @@ two extra vias now serve the SYS and CPU-B banks.
 
 The [A523 PCB guide, section 5.3](<../../../docs/a523/A523_hwref/设计指南/硬件设计指南/A523 PCB设计指南-V1.1.pdf>)
 sets a 2% DC target, or 18 mV at 0.90 V. The following comparison
-uses a separate 0.36 mm ground mesh at the same copper temperature.
+uses a separate 0.27 mm ground mesh at the same copper temperature.
 It distributes each return equally among 124 digital GND balls. The
 entire test current goes back to the corresponding PMIC exposed pad.
 Each row adds the largest positive path loss to the greatest ground
@@ -117,16 +120,15 @@ for the remote feedback connections.
 
 | Rail | Feedback ball | Ground rise | Combined drop | Headroom at 0.90 V |
 | --- | --- | ---: | ---: | ---: |
-| VDD_CPUL | V16 | 2.77 mV | 16.40 mV | 1.60 mV |
-| VDD_CPUB | M19 | 2.22 mV | 15.85 mV | 2.15 mV |
-| VDD_SYS | L15 | 2.08 mV | 16.19 mV | 1.81 mV |
-| VDD_DNR | W10 | 1.31 mV | 13.92 mV | 4.08 mV |
+| VDD_CPUL | V16 | 2.77 mV | 16.44 mV | 1.56 mV |
+| VDD_CPUB | M19 | 2.25 mV | 15.91 mV | 2.09 mV |
+| VDD_SYS | L15 | 2.08 mV | 16.30 mV | 1.70 mV |
+| VDD_DNR | W10 | 1.33 mV | 14.01 mV | 3.99 mV |
 
-The 12 [memory and peripheral cases](rail_offsets.csv) at 85 °C with
-other loads enabled also include 1.0 A each on CPUL and CPUB, 0.8 A
-on SYS and 0.4 A on DNR. In those cases the maximum ground differences
-reach 3.72 mV at U501 and 1.70 mV at U502. The highest combined drop
-is 7.48 mV on SYS. These loads differ from the individual rail tests.
+The separate [memory and peripheral cases](rail_offsets.csv) use
+1.0 A each on CPUL and CPUB, 0.8 A on SYS and 0.4 A on DNR when
+other loads are enabled. Recheck simultaneous loads with the actual
+module, panel and selected operating point.
 
 The smallest headroom is comparable to changes expected from copper
 thickness, temperature and the unknown ball current distribution.
@@ -138,9 +140,9 @@ guide gives impedance targets below 30 mΩ up to 10 MHz and below
 
 ### Current sharing at U201
 
-The [resistance tables](core_paths.csv) use a finer power grid, a
-0.27 mm ground grid and two assumed barrel thicknesses. The reference
-temperature is 85 °C. Power mesh pitches range from 54.4 to 97.0 µm.
+The [resistance tables](core_paths.csv) use the same 55 µm power
+mesh, 0.27 mm ground mesh and two assumed barrel thicknesses.
+The reference temperature is 85 °C.
 Each lower triangle stores the response at the supply lands in mΩ.
 The inductor lands are equipotential, including both CPU-B phases.
 A disk covering 64% of the smaller pad dimension models the positive
@@ -155,10 +157,10 @@ below are in mV.
 
 | Rail | Peak at | 18 µm | 18 µm local | 25 µm | 25 µm local |
 | --- | --- | ---: | ---: | ---: | ---: |
-| VDD_CPUL | T16 | 16.91 | 17.74 | 16.17 | 16.96 |
-| VDD_CPUB | P15 | 16.74 | 17.47 | 16.12 | 16.84 |
-| VDD_SYS | K19 | 16.88 | 17.47 | 16.33 | 16.89 |
-| VDD_DNR | V10 | 14.14 | 14.70 | 13.81 | 14.34 |
+| VDD_CPUL | T16 | 16.91 | 17.72 | 16.21 | 16.98 |
+| VDD_CPUB | P15 | 16.77 | 17.48 | 16.16 | 16.85 |
+| VDD_SYS | K19 | 16.96 | 17.60 | 16.40 | 17.03 |
+| VDD_DNR | V10 | 14.20 | 14.57 | 13.88 | 14.22 |
 
 The default case uses the uniform return above. The local case models
 a fixed return concentrated near the supply pins. For each supply ball
@@ -167,12 +169,15 @@ standard deviation in the board plane, then averages the distributions.
 The actual package current distribution is unknown. These examples
 do not bound the complete system.
 
-**The smallest modeled margin at 85 °C is 0.26 mV.** This is too
-small to count on in production. CPU-L reaches 17.74 mV with
-18 µm barrels and a local return. At 105 °C with the same assumptions,
-CPU-L, CPU-B and SYS reach 18.85, 18.56 and 18.56 mV.
-With 25 µm barrels those estimates are 18.019, 17.890 and
-17.952 mV. The model cannot resolve a margin of a few µV.
+**The tightest case is CPU-L.** The table leaves 0.28 mV at 85 °C.
+Repeating the 18 µm calculation with a 37 µm power and 235 µm
+ground mesh gives 17.77 mV at T16. Across both ground profiles and
+both current distributions the largest change was 0.053 mV. These
+margins are too small to count on in production. At 105 °C, the
+18 µm local-return cases on CPU-L, CPU-B and SYS reach 18.83,
+18.58 and 18.70 mV. With 25 µm plating they reach 18.04, 17.91
+and 18.09 mV. All three need hardware characterization.
+
 Confirm finished copper, minimum
 barrel thickness and hole size with the shop. Repeat at the actual
 stack and PMIC settings. Limit loading during evaluation and check
@@ -205,12 +210,13 @@ Keep clocks low pending a characterized operating point.
 | VDD_CPUB | U502 DCDC1/2 | 0.90–1.25 V. Verify phase currents independently. |
 | VDD_DNR | U502 DCDC3, L507, W10 sense | 0.90–1.10 V |
 | VCC_AVCC | U501 ALDO4 | 1.782–1.818 V for AVCC and DCXO. Also feeds ADC reference, PLL and VDD18-DRAM. Verify total load under 50 mA for the stated ±1% accuracy. |
-| VCC_PM_1V8 | U501 BLDO2 to AC7, U502 EN, U302 MODE, U306 selects, U304 and U922 | 1.8 V. Check the reset and DRAM sequence below. |
+| VCC_PM_1V8 | U501 BLDO2 to AC7, U502 EN, U302 MODE, U306 selects, U304, U922 and U923 | 1.8 V. Check the reset and DRAM sequence below. |
 | VCC_DRAM | U302, VSYS input | 1.391 V nominal. 1.283–1.450 V on VCC-DRAM and VCC-DRAML in DDR3L mode. Check both module ends. |
 | VCC_1V8 | U501 CLDO1, CPVIN, MCSI, LVDS0, PK, EFUSE | 1.746–1.854 V for CPVIN. EFUSE follows VDD_SYS. |
 | VCC_PL | U501 ALDO3 to AA9, H17, H18 | 3.07–3.63 V required at USB |
 | VCC_3V3 | U501 CLDO3 to AA5, J12, J23, N22 | 2.97–3.63 V at the A523. Also powers memory controls, socket SPD, SD and reset sensing. |
-| VCC_LCD | U501 CLDO4 to J801 and U802 | Select 3.0 V. Keep off during reset. See the [panel sequence](display.md). |
+| VCC_LCD | U501.27 CLDO4 to J801.23 | Select 3.3 V. Keep off during initial checks. See the [panel sequence](display.md). |
+| VDDI_LCD | U501.24 CLDO2 to J801.22 and U802.5 | Select 1.8 V. Verify startup and power-off levels on the reset buffer. |
 | +5V | VSYS → U901, enabled by VCC_3V3 | Measure both switched ports, lighting, hub supply input and inrush together. |
 | +3V3 | VSYS → U7, L902, enabled by VCC_3V3 | Separate 3.3 V for PE, PG, radio, keyboard MCU and hub. Keep outputs into those domains idle until the rail is stable. |
 
@@ -225,16 +231,18 @@ Keep clocks low pending a characterized operating point.
    TP301 (combined DRAM_PG) and TP305 (AP_RESET_N). For
    [U302](https://www.ti.com/lit/ds/symlink/tps628304.pdf#page=6),
    the sum of maximum enable delay and soft start to 95% is 660 µs.
-   Allow another 142 µs for R351 and C347 including leakage at
+   Allow another 146 µs for R351 and C347 including leakage at
    VSYS = 3.1 V. Include the BLDO2 ramp, the module and final
    settling in the 1 ms budget. See [VTT startup, discharge and contact
    current](termination.md). Probe U306 at R348 and R349. At U303
    verify VTT, VTTREF, VREFCA and VREFDQ through start, load reversals
    and collapse. Check for backfeed with VCC_3V3 low.
-3. [U304](https://www.ti.com/lit/ds/symlink/tps3890.pdf)
-   senses VCC_3V3 through R334 and R335 and monitors DRAM_PG on MR. U302 and both outputs
-   of [U922](https://www.ti.com/lit/ds/symlink/tps3779.pdf) share
-   DRAM_PG through the fitted R927 link. R331 and R333 pull up to
+3. [U304](https://www.ti.com/lit/ds/symlink/tps3890-q1.pdf) senses
+   VCC_3V3 through R334 and R335 and monitors DRAM_PG on MR.
+   [U922](https://www.ti.com/lit/ds/symlink/tps3779.pdf) drives PL_OK
+   and DDRIO_OK separately. [U923](https://assets.nexperia.com/documents/data-sheet/74AUP1G09.pdf)
+   combines them. Its open-drain output goes through R927 to U302 PG
+   and U304 MR. Either output can hold MR low. R331 and R333 pull up to
    BLDO2. Fit R332, omit R504. C341 starts charging when both
    conditions are met. Expect a nominal delay of 16.1 ms. Both PMIC PWROK pins share reset. Verify the
    wired connection, levels and timing. Keep restart-on-low disabled
@@ -247,9 +255,11 @@ Keep clocks low pending a characterized operating point.
    Verify AP reset falls before the non-RTC rails collapse. The 3.3 V
    LDO inputs follow VSYS. The AXP717C specifies 200 mV dropout at
    3.3 V. Monitor the actual rails, shed load and shut down before any
-   limit is crossed. Evaluate an early cutoff near 3.45 V under load
-   and VOFF at 3.3 V. Characterize this across units. Neither VOFF nor
-   the cell switch UVLO guarantees a valid USB rail.
+   limit is crossed. Require **more than 3.50 V at the LDO inputs**
+   under load for a regulated 3.3 V output. Add allowance for tolerance,
+   wiring and transient sag. Establish a shutdown threshold with emulators
+   across the load range. Neither VOFF nor the cell switch UVLO ensures
+   adequate headroom. Capture the USB and panel rails during shutdown.
 
 ## Reset margins
 
@@ -272,8 +282,8 @@ values are as follows. The extrema allow independent error signs.
 | U7 PFM, at sense, sufficient headroom | 3.24735 | 3.30000 | 3.38609 |
 | U304 VCC_3V3 falling at R334 | 3.01771 | 3.06017 | 3.10289 |
 | U304 VCC_3V3 rising at R334 | 3.02752 | 3.07777 | 3.12847 |
-| U922 VCC_PL falling | 3.10983 | 3.14820 | 3.18672 |
-| U922 VCC_PL rising | 3.12554 | 3.16410 | 3.20281 |
+| U922 VCC_PL falling | 3.11008 | 3.14820 | 3.18647 |
+| U922 VCC_PL rising | 3.12579 | 3.16410 | 3.20257 |
 | U922 memory falling, referred to R924 | 1.30719 | 1.32135 | 1.33552 |
 | U922 memory rising, referred to R924 | 1.31379 | 1.32802 | 1.34227 |
 
@@ -285,23 +295,23 @@ in U7’s upper arm. See the fitted parts in the
 [BOM](../assembly/bom.csv). Include the [capacitor and feedback
 assumptions](bypass.md). Changes to any of these parts require a recheck.
 
-The [DC offset cases](rail_offsets.csv) use a resistive mesh of the
-plotted stack geometry with 18 µm assumed via plating. Each copper
-temperature has 24 cases. Loads include [2.40 A at the module](socket.md), 0.50 A
-at U201, reference and inactive-lane currents and VTT at 0, +0.60 or
-−0.60 A. Positive current returns at the module or processor. For the
-sink case the processor supplies the additional current. The three
-source returns are BT1, BT2 and U501.53. The extra load flag adds core,
-radio, hub, MCU and port current. That case assigns 0.8 A to U701,
-70 mA to U3, 50 mA to U1 and 80 mA to U201 on +3V3. The separate
-[peripheral check](radio.md#supply-checks) raises the 3.3 V load to
-1.12 A. Temperature is a copper sensitivity
-parameter. These values do not rate the board for those temperatures.
+The [DC offset cases](rail_offsets.csv) use 18 µm barrel plating and the
+[plotted copper](carrier_drop.py). The 24 cases at each temperature
+use [2.40 A at the module](socket.md), 0.50 A at U201, reference and
+inactive-lane currents and VTT at 0, +0.60 or −0.60 A. Positive
+termination current returns at the module or processor. For the sink
+case the processor supplies the additional current. The three source
+returns are BT1, BT2 and U501.53. The extra load flag adds core,
+radio, hub, MCU and port current. The [peripheral test](radio.md#supply-checks)
+and the LDO tests use the same simultaneous return cases. The 1.12 A
+peripheral case assigns 0.8 A to U701, 160 mA to U3, 50 mA to U1,
+100 mA to the A523 and 10 mA to pull-ups. The divider takes another
+25 µA. Temperatures here describe copper sensitivity only.
 
 Use the low-side loss allowances of 12.7 mV from the regulator to the
 load, 6.2 mV from the monitor to the load and 6.9 mV from regulator
-to monitor at 85 °C. The worst modeled values are 12.49, 6.00 and
-6.75 mV respectively. At 105 °C they reach 13.27, 6.38 and 7.17 mV.
+to monitor at 85 °C. The worst modeled values are 12.20, 5.73 and
+6.67 mV respectively. At 105 °C they reach 12.97, 6.09 and 7.09 mV.
 Use the [temperature-specific limits](rail_limits.py) for that stress case.
 At 85 °C this leaves about 73.9 mV above 1.283 V under
 static load and 37.7 mV below 1.45 V at no load. The worst falling
@@ -324,45 +334,78 @@ limit before reset asserts. Capture the supply and reset together at
 the processor for each source, load step and suspend transition.
 Confirm controlled shutdown with ample input headroom before dropout.
 
-U304 operates from 1.5 V on BLDO2. The fitted TPS389001 has a
+U304 operates from 1.5 V on BLDO2. The fitted TPS389001-Q1 has a
 1.15 V sense threshold. The calculation combines ±1% reference
 accuracy, 0.325–0.825% hysteresis and up to 100 nA sense current.
 Probe the top of R334. A 10 MΩ probe on the divider tap raises the
 nominal trip by 2.25 mV. Keep the tap and CT clean and dry.
 
-C341 is 15 nF C0G, ±2%, 30 ppm/K. For a fully discharged capacitor,
-the [TI delay equation](https://www.ti.com/lit/ds/symlink/tps3890.pdf#page=11)
-gives 12.29–23.29 ms with an assumed ±50 nA of leakage, 1.17–1.29 V
+C341 is 15 nF C0G, ±5%, 30 ppm/K. For a fully discharged capacitor,
+the [TI delay equation](https://www.ti.com/lit/ds/symlink/tps3890-q1.pdf)
+gives 11.91–23.97 ms with an assumed ±50 nA of leakage, 1.17–1.29 V
 on CT, 0.90–1.35 µA charging and a typical 25 µs offset. Verify short
 interruptions, incomplete CT discharge and the time from **last rail
 stable** to reset release. The calculated interval starts at the
 comparator trips. The 6 ms minimum applies after stabilization.
 
-At TP301 verify MR stays below 0.25 × BLDO2 for low and exceeds
-0.7 × BLDO2 for high, with respect to U304 ground. R331 supplies
-up to 40 µA. Include MR bias, open-drain leakage and ground drop.
-Check the lows from U302 and from each output of U922 separately.
+### Reset levels at TP301
 
-The [LDO cases](ldo_offsets.csv) combine the same 24 memory and
-return conditions at 85 °C with 80 mA at the processor, 150 mA at
-J105, 10 mA at J301, 1 mA at U802 and 110 µA in the CLDO3 divider.
-ALDO3 supplies 100 mA at the processor plus 3.063 mA in pull-ups
-and sensing. The return calculation includes 100 mA at the display,
-50 mA each on AVCC, BLDO2 and CLDO1, and 30 mA on CPUS.
+For a settled 1.65–1.95 V BLDO2 supply, [reset_levels](rail_limits.py)
+budgets 5 mV of differential supply loss and 5 mV of ground error
+between U922, U923 and U304. The independent U302 ground allowance
+is 10 mV. With U922 low at 0.25 V or high at 0.8 × VDD, the U923
+input margins are 240 and 156 mV. Each input draws at most 0.75 µA.
+Keep both push-pull lines separate.
+
+At the low rail limit U304 MR accepts up to 412.5 mV for a low.
+Allow 390 mV for U923 sinking 1.9 mA and 400 mV for U302 sinking
+1 mA. The corresponding static margins after ground allowance are
+**17.5 and 2.5 mV**. R331 alone sources at most 43 µA in this screen.
+At 85 °C the largest U302 to U304 ground difference is 1.98 mV in
+the 24 cases and 2.02 mV on the finer mesh. These DC examples
+exclude the switching edges and return current from an external probe.
+
+For a high, require more than 0.7 × BLDO2 at MR. With 48.41 kΩ maximum
+pull-up, allow 0.75 µA off leakage at U923 and 0.10 µA at U302.
+An **assumed** further 5 µA for MR, probe and board leakage leaves
+202 mV. TI does not specify the MR input current in the threshold table.
+Another 10 µA instead of 5 µA would fail this screen. Measure TP301
+relative to U304.2. Check independent loss of PL_OK, DDRIO_OK and
+U302 PG, verify at least 1 µs MR low to assert reset and repeat
+during slow ramps and short interruptions. Check both logic thresholds
+again at temperature and with the probe removed.
+
+The [24 LDO cases](ldo_offsets.csv) at 85 °C use CLDO3 at 265.11 mA.
+The allocation includes 80 mA at U201, 150 mA at J105, 10 mA at J301,
+5 mA at each of the [five CC devices](cc-interlock.md) and 110 µA
+in the divider. ALDO3 supplies 100 mA at the processor plus 3.127 mA
+for pull-ups and sensing. BLDO2 supplies 40 mA at the processor and
+5 mA each at U304 and U922, plus 100 µA at U923. The loads on AVCC and CLDO1 are 50 mA
+each and CPUS draws 30 mA. CLDO4 supplies 100 mA to the panel. CLDO2
+supplies 20 mA at the connector and 1 mA at U802. The 5 V converter
+feeds 215 mA for both LED drivers plus 500 mA for the busy port case.
+
 The load drop combines the largest positive loss with the highest
 processor ground. The sensing error includes the ground difference
-between the comparator and its lower divider resistor.
+between the comparator and its lower divider resistor. The calculation
+uses 18 µm plating, a 36 µm supply mesh and a 360 µm return mesh.
+Repeating at 24 and 285 µm changed each reported voltage by less
+than 0.042 mV.
 
-With CLDO3 at 3.201 V, the largest calculated loss at the monitor
-is 4.65 mV. The upper release threshold leaves about 68 mV.
-The falling trip has about 40 mV above the 2.97 V processor limit
-after the worst modeled difference between sensing and load.
-R925 and R926 set a 3.148 V nominal falling trip on VCC_PL.
-ALDO3 at 3.234 V leaves 28.42 mV for release and 26.25 mV above the
-3.07 V USB minimum on a falling rail. The PMIC accuracy entries
-apply at 10 mA. Check regulation at the actual loads, probe the
-supervisors and loads together and include SD-card insertion and both
-memory populations. A reset loop or dropout under load fails the test.
+With CLDO3 at 3.201 V the largest loss at the monitor is 4.57 mV.
+The [static calculation](rail_limits.py) leaves 67.96 mV for release
+and 39.67 mV on a falling rail above the 2.97 V minimum at the load.
+R925 and R926 set a nominal 3.148 V falling trip on VCC_PL. With
+ALDO3 at 3.234 V the corresponding margins are 28.53 and 27.16 mV.
+The PMIC accuracy entries apply at 10 mA. Check regulation at the
+actual loads, probe the supervisors and loads together and include
+SD-card insertion and both memory populations. A reset loop or
+dropout under load fails the test.
+
+At J801.23 the modeled 3.3 V drop is 8.40 mV on the positive feed,
+10.87 mV including ground lift. At J801.22 the 1.8 V loss is 2.82 mV
+on the feed and 5.28 mV overall. The buffer sees up to 5.11 mV loss.
+These are test currents. Verify panel requirements against the sample.
 
 ## Processor supply losses
 
@@ -375,9 +418,9 @@ critical AA12, W7 and AG3 balls **for this current distribution**.
 
 | Supply | Test load | Supply drop | With return | Minimum at U501 for this load |
 | --- | ---: | ---: | ---: | ---: |
-| ALDO4, C526 | 50 mA | 3.87 mV | 7.89 mV | 1.7899 V |
-| CLDO1, C531 | 50 mA | 5.51 mV | 9.52 mV | 1.7555 V |
-| CPUSLDO, C535 | 30 mA | 3.58 mV | 7.59 mV | 0.9076 V |
+| ALDO4, C526 | 50 mA | 3.61 mV | 7.85 mV | 1.7899 V |
+| CLDO1, C531 | 50 mA | 5.53 mV | 9.77 mV | 1.7559 V |
+| CPUSLDO, C535 | 30 mA | 3.54 mV | 7.78 mV | 0.9079 V |
 
 These minima only cover calculated DC loss. The ±1% ALDO4 accuracy
 at 1.8 V applies **below** 50 mA. CLDO1's ±3% applies at 10 mA.
@@ -389,26 +432,75 @@ ripple, oscillator startup, DRAM traffic, eFuse supply state, USB load,
 temperature and measurement uncertainty. Check the upper limits at
 minimum load too. Do not raise either setpoint by a 100 mV step.
 
+## Circuit breakers
+
+U910–U912 are [TPS259474LRPWR](https://www.ti.com/lit/ds/symlink/tps25947.pdf)
+devices. They limit current during startup and **open and latch off**
+on a sustained overload after startup. The former TPS259470L could
+stay in current regulation until thermal shutdown. The two options
+also have different pin 3 and 4 functions. Keep PG and PGTH unused,
+as in TI’s electrical test circuit. Pin 10 (ITIMER) is open for the
+shortest blanking interval. The dV/dt capacitors remain in place.
+A burst above the threshold can interrupt the supply. A 5 A fuse
+cannot prevent that interruption.
+
+[The trip screen](cell_drop.py) applies TI equation 5, 3334 / RILM
+in ohms, 1% initial tolerance and 100 ppm/K over 60 K. It assumes ±15%
+threshold error near 1 A and ±10% near 3 A. TI characterizes nearby
+settings. Test the fitted values and the actual pulse lengths.
+
+| Path | RILM | Low, A | Nominal, A | High, A |
+| --- | --- | ---: | ---: | ---: |
+| U910 charger feed | [R934, 3 kΩ](https://www.digikey.com/en/products/detail/yageo/RC0402FR-073KL/2827586) | 0.930 | 1.111 | 1.299 |
+| U911 and U912 individually | [R945, R965, 1 kΩ](https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-0402WGF1001TCE_C11702.html) | 2.953 | 3.334 | 3.727 |
+
+The 898.256 mA charger case leaves **31.5 mA** to the low estimate.
+One bay supplying 3 A alone can trip. Using two bays cannot guarantee
+equal sharing. Keep the PMIC charger disabled. The OVLO dividers at
+each bay use 499 kΩ over 187 kΩ. U910 uses 38.3 kΩ over 10 kΩ.
+Including resistor tolerances, drift and 100 nA input leakage gives
+the following static estimates at the switch inputs.
+
+| Condition | Rising, V | Falling, V |
+| --- | --- | --- |
+| Cell UVLO | 3.4388–3.7903 | 3.1187–3.4674 |
+| Cell OVLO | 4.2743–4.5529 | 3.8832–4.1589 |
+| VBUS OVLO | 5.6015–6.0283 | 5.0945–5.5012 |
+
+Use current-limited emulators, a protected test load and no cells.
+Capture EN, IN, OUT, branch current and VSYS through inrush, starting
+both chargers, load steps, unequal bay voltages and single-bay transfer.
+Check trip and deliberate recovery after removing the overload. Verify
+that other live paths cannot feed back, bypass the charge interlock
+or mask a latched-off path. Check that shutdown occurs before any rail
+falls below its load minimum. The divider and breaker calculations
+do not qualify the assembly for unprotected cells.
+
 ## Loaded supply voltage
 
 Rerun [cell_drop.py](cell_drop.py) with `python3 cell_drop.py`.
 It solves the DC split between two adjustable **cell emulators**.
 The PCB values include both supply paths, the common VBAT path and
-ground returns to U501 at 70 °C. The terminal voltages are under load.
+ground returns to U501 at 70 °C. [Cell extraction](cell_extract.py)
+normalizes the busy, positive VTT case with return at U201 to 1 A.
+It holds both U501 BAT lands at equal voltage. Changing the supply
+and return meshes from 85 and 360 µm to 61 and 280 µm changed VSYS
+by less than 0.065 mV for the 4 V cases with either or both branches
+at 60 + 45 mΩ. The terminal voltages are under load.
 Each branch includes the 27 mΩ shunt and 12.5 mΩ cold nominal fuse.
 The 30 mΩ internal BATFET is typical. Compare two assumptions for the
 holder contact pair and switch. Neither bounds a real assembly.
 
 | Terminals, BT1 / BT2 | Contact pair and switch | BT1 / BT2 current at 3 A total | VSYS at PMIC |
 | --- | --- | --- | ---: |
-| 4.0 / 4.0 V | 20 + 28.2 mΩ | 1.48 / 1.52 A | 3.748 V |
-| 4.0 / 4.0 V | 60 + 45 mΩ | 1.49 / 1.51 A | 3.663 V |
-| 4.0 / 3.8 V | 60 + 45 mΩ | 2.13 / 0.87 A | 3.562 V |
-| 3.8 / 3.8 V | 60 + 45 mΩ | 1.49 / 1.51 A | 3.463 V |
-| 4.0 V / open | 60 + 45 mΩ | 3 / 0 A requested | 3.426 V if sustained |
+| 4.0 / 4.0 V | 20 + 28.2 mΩ | 1.48 / 1.52 A | 3.751 V |
+| 4.0 / 4.0 V | 60 + 45 mΩ | 1.49 / 1.51 A | 3.666 V |
+| 4.0 / 3.8 V | 60 + 45 mΩ | 2.14 / 0.86 A | 3.565 V |
+| 3.8 / 3.8 V | 60 + 45 mΩ | 1.49 / 1.51 A | 3.466 V |
+| 4.0 V / open | 60 + 45 mΩ | 3 / 0 A requested | 3.431 V if sustained |
 
 Under the higher resistance assumption even two 3.8 V sources leave
-less than 3.5 V at VSYS. A single active branch can hit current limit
+less than 3.5 V at VSYS. A single active branch can trip and latch off
 before 3 A. Do not assume either source will share, turn on or sustain
 the requested load. The calculation assumes conducting switches with
 fixed resistances. It omits reconnect hysteresis, contact bounce, reverse
@@ -419,14 +511,22 @@ and [independent input sensing](charge-sense.md) for the two chargers.
 A separate **4.69 A DC stress case** compares the positive copper alone.
 Current at the PMIC system pins feeds 1.38 A into U302, 1.12 A into L901,
 0.67 A into U7, 0.50 A into U502, 0.02 A into U303 and 1.00 A back to
-other U501 inputs. With 70 °C copper, 18 µm barrel plating and three
-local vias at pins 43 and 44, the estimate is 10.9 mV from U501 to U302,
-40.9 mW of VSYS copper loss and up to 1.72 A per via. Reducing the
-mesh pitch from 0.23 to 0.105 mm changed the drop by 0.12 mV. Driving
-VBAT from both switch outputs at equal potential gives a separate
-27.0 mV to pins 41 and 42. Do not add these cases to the table or use
-them as a current rating. Check the regulator, battery path, actual
-plating, temperature rise and local ground voltages under load.
+other U501 inputs. The [input model](input_drop.py) uses 70 °C copper,
+18 µm barrel plating and a 65 µm supply mesh. It gives 10.51 mV
+from U501 to U302 and 38.72 mW of VSYS loss. Driving VBAT from both
+switch outputs at equal potential and drawing 2.345 A per BAT pin
+gives a separate peak of 25.25 mV. Refining the mesh to 50 µm changed
+those two drops by less than 0.025 mV. Do not add the stress cases
+to the table or use them as current ratings. Check the regulator,
+battery path, actual plating, temperature rise and local grounds.
+
+For the 85 °C 5 V load case, the two lighting channels take 140 and
+75 mA. U4 takes 500 mA. The positive drop from U901 to L801 is
+6.89 mV and to L3 is 8.32 mV. The separate VBUS case uses 1.0 A
+at U501 and 898.256 mA at U910. The estimated positive losses
+from J101 are 12.87 and 5.25 mV respectively. See the
+[charger branches](charge-sense.md#static-estimates). Do not request
+these currents without verifying Type-C source indication and limits.
 
 ## Read-only firmware check
 
@@ -444,7 +544,7 @@ struct bp_result r =
 
 Record the first failure's status, address, register and raw value.
 Stop the test on a mismatch. Preserve fault flags. A full match takes
-41 reads, including a second sample of dual phase and charger control.
+43 reads, including a second sample of dual phase and charger control.
 The reads are sequential, so independently monitor interrupts, rails
 and CC. Repeat on each change of power state. `BP_MATCH` says only
 that these samples met this profile.
@@ -457,11 +557,13 @@ Allow for the ±30 mV core tolerance and ground offsets. Confirm PWM,
 power sequencing and permissible voltages with the vendor before
 writing a boot profile. Check any other operating mode separately.
 
-Both preflight modes expect CLDO4 disabled and its setpoint preselected
-for 3.0 V. Check U501 register 0x91 bit 3 at startup, including the
-factory state before software can intervene. Running this same
-preflight with the panel powered will report an enable mismatch.
-Complete both bench preflight and load qualification with the panel off.
+Both preflight modes expect CLDO2 and CLDO4 disabled. Confirm
+U501 register 0x91 bits 1 and 3 are clear at startup, including
+the factory state before software can intervene. The masked readback
+(0x1F) must be 0x15. The CLDO2 and CLDO4 setpoints are 1.8 V and
+3.3 V respectively (codes 13 at 0x9C and 28 at 0x9E). The preflight
+will report an enable mismatch with the panel powered. Complete
+bench preflight with the panel off. See [display bring-up](display.md).
 
 Use `bp_read_vsys(read_byte, bus, &mv)` separately to compare the U501
 ADC with an instrument. Check for `BP_MATCH` before using the unsigned

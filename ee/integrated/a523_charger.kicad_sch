@@ -6,10 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / AXP717C and system power")
-		(rev "D3-01")
-	
+		(rev "D3-02")
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523Power:PMIC_VMID"
@@ -2467,6 +2466,16 @@
 		(color 0 0 0 0)
 		(uuid "efb9edf1-8073-58c8-8590-a5d6e7a61ae8")
 	)
+	(junction
+		(at 30.48 35.56)
+		(diameter 0)
+		(uuid "dc934853-2c1f-49d6-89bf-696689211b3c")
+	)
+	(junction
+		(at 30.48 40.64)
+		(diameter 0)
+		(uuid "65f8522e-8730-406f-83e4-2142321f4dc4")
+	)
 	(no_connect
 		(at 109.22 93.98)
 		(uuid "b8a3bc84-580c-5de0-a357-ab8522fa93ca")
@@ -2482,6 +2491,10 @@
 	(no_connect
 		(at 58.42 58.42)
 		(uuid "0fb67644-af67-42fe-a655-9cc6d19df821")
+	)
+	(no_connect
+		(at 109.22 88.9)
+		(uuid "02d5e8f1-7b9b-41ce-8a5a-0af3e4e0b6b7")
 	)
 	(wire
 		(pts
@@ -2958,17 +2971,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 88.9)
-			(xy 119.38 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8354549f-baa9-5574-8a2b-bf0afbc63c7a")
-	)
-	(wire
-		(pts
 			(xy 109.22 99.06)
 			(xy 116.84 99.06)
 		)
@@ -3278,6 +3280,20 @@
 		)
 		(uuid "dc87be20-e3ce-4c0e-b77f-205e10acd92a")
 	)
+	(wire
+		(pts
+			(xy 15.24 35.56)
+			(xy 30.48 35.56)
+		)
+		(uuid "fff564ad-f484-41a4-be1c-4b6b1fc0d6dd")
+	)
+	(wire
+		(pts
+			(xy 15.24 40.64)
+			(xy 30.48 40.64)
+		)
+		(uuid "4d29e2bc-e5ab-44a4-9658-454d17d5c920")
+	)
 	(text "VBAT from U911 and U912. Keep the internal\ncharger off. Verify A523 rail programming.\nI2C address 0x34 (7-bit)."
 		(at 165.1 68.58 0)
 		(effects
@@ -3287,16 +3303,6 @@
 			(justify left top)
 		)
 		(uuid "62b8e10d-9d00-5a70-ad9c-1483b6302450")
-	)
-	(text "Use sink mode. Disable BC1.2 and OTG. Keep R504 open.\nConfirm 3 A on CC before enabling U910. TH901 monitors BT1.\nD501 reports the PMIC output. Read the cell LEDs for charge status."
-		(at 25.4 165.1 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left top)
-		)
-		(uuid "a42274a3-7379-5db4-a597-754f560a661c")
 	)
 	(text "Do not bridge VMID to VBUS in the battery design.\nPlace the charger input/output capacitors at U501."
 		(at 165.1 93.98 0)
@@ -3308,7 +3314,6 @@
 		)
 		(uuid "b332ba3c-3afc-5e01-a0d4-f25002cb89dd")
 	)
-	
 	(label "PWRON"
 		(at 228.6 132.08 0)
 		(effects
@@ -3358,17 +3363,6 @@
 			(justify left bottom)
 		)
 		(uuid "de58c264-3924-4b88-bcbc-88d4be71fd7c")
-	)
-	(hierarchical_label "CHGLED_N"
-		(shape bidirectional)
-		(at 119.38 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0e3d05dc-4e75-5890-a34b-f75d35c775ea")
 	)
 	(hierarchical_label "BAT_TS"
 		(shape bidirectional)
@@ -3469,7 +3463,12 @@
 		)
 		(uuid "f5c98d12-6957-4449-a3c4-d23ddf3f4cc0")
 	)
-	(symbol
+	
+  (text "Use sink mode. Disable BC1.2 and OTG. Keep R504 open.\nConfirm 3 A on CC before enabling U910. TH901 monitors BT1.\nRead the individual cell LEDs for charge status."
+    (at 25.4 165.1 0)
+    (effects (font (size 1.2 1.2)) (justify left top))
+    (uuid "115fe953-6cda-4db4-9d23-8b058e554608")
+  )(symbol
 		(lib_id "Device:R_Small")
 		(at 165.1 137.16 0)
 		(unit 1)
@@ -5126,7 +5125,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do"
 			(at 148.59 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5150,7 +5149,7 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "10V"
+		(property "Voltage" "16V"
 			(at 148.59 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5174,7 +5173,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C5355402"
+		(property "LCSC" "C2762594"
 			(at 144.78 48.26 0)
 			(hide yes)
 			(effects
@@ -5183,7 +5182,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A226MPCNUBE"
+		(property "MPN" "CL10A226MO7JZNC"
 			(at 144.78 48.26 0)
 			(hide yes)
 			(effects
@@ -5530,7 +5529,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do"
 			(at 143.51 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -5554,7 +5553,7 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "10V"
+		(property "Voltage" "16V"
 			(at 143.51 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -5578,7 +5577,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C5355402"
+		(property "LCSC" "C2762594"
 			(at 139.7 27.94 0)
 			(hide yes)
 			(effects
@@ -5587,7 +5586,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A226MPCNUBE"
+		(property "MPN" "CL10A226MO7JZNC"
 			(at 139.7 27.94 0)
 			(hide yes)
 			(effects
@@ -5899,7 +5898,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "2.2k 1%"
 			(at 39.37 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5946,7 +5945,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C326602"
+		(property "LCSC" "C25879"
 			(at 35.56 137.16 0)
 			(hide yes)
 			(effects
@@ -5955,7 +5954,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0402BRD072K2L"
+		(property "MPN" "0402WGF2201TCE"
 			(at 35.56 137.16 0)
 			(hide yes)
 			(effects
@@ -5964,7 +5963,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 35.56 137.16 0)
 			(hide yes)
 			(effects
@@ -5973,7 +5972,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "0.1%"
+		(property "Tolerance" "1%"
 			(at 35.56 137.16 0)
 			(hide yes)
 			(effects
@@ -6451,7 +6450,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "2.2k 1%"
 			(at 82.55 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6498,7 +6497,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C326602"
+		(property "LCSC" "C25879"
 			(at 78.74 137.16 0)
 			(hide yes)
 			(effects
@@ -6507,7 +6506,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0402BRD072K2L"
+		(property "MPN" "0402WGF2201TCE"
 			(at 78.74 137.16 0)
 			(hide yes)
 			(effects
@@ -6516,7 +6515,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 78.74 137.16 0)
 			(hide yes)
 			(effects
@@ -6525,7 +6524,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "0.1%"
+		(property "Tolerance" "1%"
 			(at 78.74 137.16 0)
 			(hide yes)
 			(effects
@@ -6804,7 +6803,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do"
 			(at 161.29 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6828,7 +6827,7 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "10V"
+		(property "Voltage" "16V"
 			(at 161.29 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6852,7 +6851,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C5355402"
+		(property "LCSC" "C2762594"
 			(at 157.48 48.26 0)
 			(hide yes)
 			(effects
@@ -6861,7 +6860,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A226MPCNUBE"
+		(property "MPN" "CL10A226MO7JZNC"
 			(at 157.48 48.26 0)
 			(hide yes)
 			(effects
@@ -6916,7 +6915,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "4.7uF 16V"
 			(at 34.29 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6927,7 +6926,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 34.29 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6939,7 +6938,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL05A475MO5NUN.do"
 			(at 34.29 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6987,7 +6986,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C962136"
+		(property "LCSC" "C318563"
 			(at 30.48 38.1 0)
 			(hide yes)
 			(effects
@@ -6996,7 +6995,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A106KO8NQNC"
+		(property "MPN" "CL05A475MO5NUNC"
 			(at 30.48 38.1 0)
 			(hide yes)
 			(effects
@@ -7161,6 +7160,113 @@
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/74aefb6b-22f7-464a-acfc-0eeb94202d4d"
 					(reference "C509")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 15.24 38.1 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8fab363b-904c-4baa-89aa-b30b7b980773")
+		(property "Reference" "C553"
+			(at 19.05 36.83 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF 16V"
+			(at 19.05 39.37 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 15.24 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL05A475MO5NUN.do"
+			(at 15.24 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 15.24 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 15.24 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C318563"
+			(at 15.24 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A475MO5NUNC"
+			(at 15.24 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 15.24 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 15.24 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/74aefb6b-22f7-464a-acfc-0eeb94202d4d"
+					(reference "C553")
 					(unit 1)
 				)
 			)

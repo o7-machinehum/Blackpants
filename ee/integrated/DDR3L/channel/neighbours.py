@@ -1,4 +1,4 @@
-"""D3-01 crosstalk estimates for selected groups of three signals.
+"""D3-02 crosstalk estimates for selected groups of three signals.
 
 Supply the current X2 output directory and an analysis directory with
 enable_search.csv from enable.py. The input captures are model results,
@@ -39,7 +39,10 @@ def patterns(n):
             )
 
 
-def evaluate(param):
+def evaluate(param, *, vtt_max=enable.VTT_MAX):
+    """Apply the adverse VTT offset, in volts, for the complete CKE pattern."""
+    if not math.isfinite(vtt_max) or vtt_max < 0:
+        raise ValueError("Expected a finite, nonnegative VTT error in volts")
     group, rank, mhz, sign, n, steps, x, trial, models, step = param
     method = "open" if rank == 1 else "as_built"
     opt = (
@@ -51,7 +54,7 @@ def evaluate(param):
     w = net.angular_grid(period, 2 * n, steps)
     t = coupled.Multi(opt, group, "CA", w, step=step)
     ck = net.rising_delays(opt, mhz)
-    tt = -sign * enable.VTT_MAX
+    tt = -sign * vtt_max
     independent = net.enable_wave(opt, np.repeat([1, 0], n), period, steps, tt)
 
     def measure(q):

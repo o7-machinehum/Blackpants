@@ -32,7 +32,7 @@ X310Y110D03*
 
 
 @unittest.skipUnless(
-    os.getenv("GERBER_JOB_DIR"), "Needs D3-01 X2 artwork and PTH drills"
+    os.getenv("GERBER_JOB_DIR"), "Needs D3-02 X2 artwork and PTH drills"
 )
 class Pairs(unittest.TestCase):
     def setUp(self):
@@ -93,10 +93,10 @@ class Pairs(unittest.TestCase):
         )
 
     def test_swapped_pin(self):
-        self.alter("*.gtl", "%TO.P,J801,4,", "%TO.P,J801,3,")
+        self.alter("*.gtl", "%TO.P,J801,17,Pin_17_17*", "%TO.P,J801,18,Pin_18_18*")
 
     def test_undrilled_port(self):
-        self.alter("*-PTH.drl", "X70.97Y-69.53\n", "")
+        self.alter("*-PTH.drl", "X68.06Y-69.55\n", "")
 
     def test_missing_trace(self):
         self.alter("*.gtl", "X70198000Y-111424238D01*", "X70198000Y-111424238D02*")

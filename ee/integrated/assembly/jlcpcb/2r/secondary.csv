@@ -1,0 +1,12 @@
+Ref,Val,Package,PosX,PosY,Rot,Side,MPN,Operation
+BT1,18650,BH-18650-B1BA002_KeebDeck,74.995000,-163.700000,180.000000,bottom,BH-18650-B1BA002,Fit after reflow
+BT2,18650,BH-18650-B1BA002_KeebDeck,75.025000,-139.027278,180.000000,bottom,BH-18650-B1BA002,Fit after reflow
+J4,USB_A,USB_A_Receptacle_GCT_1,114.600000,-98.300000,-90.000000,bottom,USB1046-GF-0190-L-B-A,Solder 2 shield tabs
+J5,USB_A,USB_A_Receptacle_GCT_1,35.400000,-98.300000,90.000000,bottom,USB1046-GF-0190-L-B-A,Solder 2 shield tabs
+J101,USB-C / recovery,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,35.057500,-60.080000,90.000000,bottom,USB4105-GF-A,Solder 4 shield tabs
+J701,Antenna,SMA_BAT-Wireless_BWSMA-KWE-Z001_Horizontal,34.450000,-38.850000,-90.000000,bottom,BWSMA-KWE-Z001,Fit after reflow
+PWR_BUTTON1,Power,PTS847MM160LSMTR2_Edge,118.900000,-66.359611,-90.000000,bottom,PTS847MM160LSMTR2 LFS,Solder 2 shield tabs
+TH901,10k @25C / cell-attached NTC,SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm,53.000000,-176.400000,0.000000,bottom,BN35-3H103FB-50,Fit after reflow
+TH902,10k,NTC_Remote_P2.8mm,73.500000,-176.660000,0.000000,bottom,ATH10K1R25,Fit after reflow
+TH903,10k,NTC_Remote_P2.8mm,72.380000,-123.450000,0.000000,bottom,ATH10K1R25,Fit after reflow
+DS801,W395HDC001-A,W395HDC001-A,75.000000,-71.500000,0.000000,top,W395HDC001-A,"Verify flex orientation, mate to J801 unpowered and align the lit image to this centre before bonding"

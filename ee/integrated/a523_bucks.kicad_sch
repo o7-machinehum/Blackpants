@@ -6,10 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / Buck regulators")
-		(rev "D3-01")
+		(rev "D3-02")
 	
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523Power:VCC_DRAM"
@@ -3156,7 +3156,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do"
 			(at 158.75 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3182,7 +3182,7 @@
 		)
 		
 		
-		(property "Voltage" "10V"
+		(property "Voltage" "16V"
 			(at 158.75 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3221,7 +3221,7 @@
 			)
 		)
 	
-		(property "LCSC" "C5355402"
+		(property "LCSC" "C2762594"
 			(at 154.94 35.56 0)
 			(hide yes)
 			(effects
@@ -3230,7 +3230,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A226MPCNUBE"
+		(property "MPN" "CL10A226MO7JZNC"
 			(at 154.94 35.56 0)
 			(hide yes)
 			(effects
@@ -3835,7 +3835,7 @@
 				)
 			)
 		)
-		(property "Footprint" "blackpants:L_Samsung_CIGT252010TM"
+		(property "Footprint" "blackpants:L_Cjiang_FTC252012S"
 			(at 121.92 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -3846,7 +3846,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CIGT252010TM_Series.pdf"
+		(property "Datasheet" "https://cdn.semikey.com/upload/pdfs/b1/76/b1760102e79afe38e35532830d61183c.pdf"
 			(at 121.92 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -3857,7 +3857,7 @@
 				)
 			)
 		)
-		(property "Description" "Shielded inductor, 1 uH, 5 A, 5.3 A saturation, 23 mOhm max, 1 mm high"
+		(property "Description" "Shielded inductor, 1 uH, 4.5 A thermal minimum, 6 A saturation minimum, 22 mOhm max, 1.2 mm high."
 			(at 121.92 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -3870,7 +3870,7 @@
 		)
 		
 		
-		(property "MPN" "CIGT252010TM1R0MLE"
+		(property "MPN" "FTC252012S1R0MGCD"
 			(at 121.92 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -3897,7 +3897,7 @@
 		)
 	
 		
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Cjiang"
 			(at 121.92 30.48 0)
 			(hide yes)
 			(effects
@@ -3906,7 +3906,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5968831"
+		(property "LCSC" "C48888308"
 			(at 121.92 30.48 0)
 			(hide yes)
 			(effects
@@ -4410,7 +4410,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do"
 			(at 158.75 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4436,7 +4436,7 @@
 		)
 		
 		
-		(property "Voltage" "10V"
+		(property "Voltage" "16V"
 			(at 158.75 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4475,7 +4475,7 @@
 			)
 		)
 	
-		(property "LCSC" "C5355402"
+		(property "LCSC" "C2762594"
 			(at 154.94 96.52 0)
 			(hide yes)
 			(effects
@@ -4484,7 +4484,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A226MPCNUBE"
+		(property "MPN" "CL10A226MO7JZNC"
 			(at 154.94 96.52 0)
 			(hide yes)
 			(effects
@@ -4607,7 +4607,7 @@
 				)
 			)
 		)
-		(property "Footprint" "blackpants:L_Samsung_CIGT252010TM"
+		(property "Footprint" "blackpants:L_Cjiang_FTC252012S"
 			(at 121.92 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -4618,7 +4618,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CIGT252010TM_Series.pdf"
+		(property "Datasheet" "https://cdn.semikey.com/upload/pdfs/b1/76/b1760102e79afe38e35532830d61183c.pdf"
 			(at 121.92 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -4629,7 +4629,7 @@
 				)
 			)
 		)
-		(property "Description" "Shielded inductor, 1 uH, 5 A, 5.3 A saturation, 23 mOhm max, 1 mm high"
+		(property "Description" "Shielded inductor, 1 uH, 4.5 A thermal minimum, 6 A saturation minimum, 22 mOhm max, 1.2 mm high."
 			(at 121.92 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -4642,7 +4642,7 @@
 		)
 		
 		
-		(property "MPN" "CIGT252010TM1R0MLE"
+		(property "MPN" "FTC252012S1R0MGCD"
 			(at 121.92 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -4668,7 +4668,7 @@
 			)
 		)
 	
-		(property "LCSC" "C5968831"
+		(property "LCSC" "C48888308"
 			(at 121.92 60.96 0)
 			(hide yes)
 			(effects
@@ -4677,7 +4677,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Cjiang"
 			(at 121.92 60.96 0)
 			(hide yes)
 			(effects
@@ -4791,7 +4791,7 @@
 				)
 			)
 		)
-		(property "Footprint" "blackpants:L_Samsung_CIGT252010TM"
+		(property "Footprint" "blackpants:L_Cjiang_FTC252012S"
 			(at 121.92 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -4802,7 +4802,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CIGT252010TM_Series.pdf"
+		(property "Datasheet" "https://cdn.semikey.com/upload/pdfs/b1/76/b1760102e79afe38e35532830d61183c.pdf"
 			(at 121.92 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -4813,7 +4813,7 @@
 				)
 			)
 		)
-		(property "Description" "Shielded inductor, 1 uH, 5 A, 5.3 A saturation, 23 mOhm max, 1 mm high"
+		(property "Description" "Shielded inductor, 1 uH, 4.5 A thermal minimum, 6 A saturation minimum, 22 mOhm max, 1.2 mm high."
 			(at 121.92 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -4826,7 +4826,7 @@
 		)
 		
 		
-		(property "MPN" "CIGT252010TM1R0MLE"
+		(property "MPN" "FTC252012S1R0MGCD"
 			(at 121.92 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -4853,7 +4853,7 @@
 		)
 	
 		
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Cjiang"
 			(at 121.92 91.44 0)
 			(hide yes)
 			(effects
@@ -4862,7 +4862,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5968831"
+		(property "LCSC" "C48888308"
 			(at 121.92 91.44 0)
 			(hide yes)
 			(effects
@@ -4916,7 +4916,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do"
 			(at 158.75 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4942,7 +4942,7 @@
 		)
 		
 		
-		(property "Voltage" "10V"
+		(property "Voltage" "16V"
 			(at 158.75 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4981,7 +4981,7 @@
 			)
 		)
 	
-		(property "LCSC" "C5355402"
+		(property "LCSC" "C2762594"
 			(at 154.94 66.04 0)
 			(hide yes)
 			(effects
@@ -4990,7 +4990,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A226MPCNUBE"
+		(property "MPN" "CL10A226MO7JZNC"
 			(at 154.94 66.04 0)
 			(hide yes)
 			(effects

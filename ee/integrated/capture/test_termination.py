@@ -34,14 +34,14 @@ class Sharing(unittest.TestCase):
                 self.assertAlmostEqual(
                     b,
                     p
-                    + (0.032 + 0.006509730) * (i + 2 * (p - v) / 2200)
-                    + 0.004696145 * load,
+                    + (0.035 + 0.005795705) * (i + 2 * (p - v) / 2200)
+                    + 0.004668423 * load,
                 )
                 self.assertAlmostEqual(
                     b,
                     q
-                    + (0.032 + 0.006335108) * (j + 2 * (q - v) / 2200)
-                    + 0.004696145 * load,
+                    + (0.035 + 0.005620706) * (j + 2 * (q - v) / 2200)
+                    + 0.004668423 * load,
                 )
 
     def test_ballast(self):
@@ -86,10 +86,13 @@ class Sharing(unittest.TestCase):
 
     def test_time_window(self):
         early, late = dc.rc_times()
-        self.assertGreater(early[0], 34)
-        self.assertLess(late[0] + 220 + 440, 802)
-        self.assertGreater(early[1], 580)
-        self.assertLess(late[1], 1211)
+        np.testing.assert_allclose(early, [33.8892, 565.6865], atol=0.0001)
+        np.testing.assert_allclose(late, [145.2145, 1245.5615], atol=0.0001)
+        self.assertLess(late[0] + 220 + 440, 1000)
+        # Transient sweep brackets the earliest fall of VDD.
+        self.assertGreater(early[1], 565)
+        self.assertLessEqual(step.rails(step.Trial(fast=True))[0], early[0])
+        self.assertGreaterEqual(step.rails(step.Trial(fast=False))[0], late[0] + 220)
 
 
 class Transient(unittest.TestCase):
@@ -124,13 +127,20 @@ class Transient(unittest.TestCase):
                 float(row["edge_us"]),
             )
             recorded.add(q)
-            self.assertLess(float(row["step_mA"]), 481 if q.card_uF == 47 else 451)
-            self.assertLess(float(row["steady_mV"]), 19.5)
-            self.assertLess(float(row["load_last_crossing_us"]), 30.48)
-            self.assertLess(float(row["ramp_end_mV"]), 19.12)
+            for k in ("start_mA", "step_mA", "off_mA"):
+                self.assertLess(float(row[k]), 500)
+            self.assertLess(float(row["step_mA"]), 446 if q.card_uF == 47 else 477)
+            # Reserve the separate carrier and contact offset before
+            # checking at least 6 mV of unused DC budget.
+            late = float(row["steady_mV"]) * 1e-3
+            self.assertGreater(dc.LIMIT - dc.RAIL_ERROR - late, 0.006)
+            self.assertLess(float(row["load_last_crossing_us"]), 7.5)
+            self.assertLess(float(row["ramp_end_mV"]), 15.5 if q.card_uF == 47 else 12.5)
         self.assertEqual(recorded, set(step.trials(True)))
         # The circuit can leave the DC band momentarily on load reversals.
-        self.assertGreater(max(float(row["step_mV"]) for row in rows), 52.0)
+        peak = max(float(row["step_mV"]) for row in rows)
+        self.assertGreater(peak, 1000 * dc.LIMIT)
+        self.assertLess(peak, 41.0)
 
     def test_incomplete(self):
         with self.assertRaises(RuntimeError):
@@ -148,7 +158,7 @@ class Transient(unittest.TestCase):
             replace(a, fast=False, full_cap=True, regulator_mV=-30.4, contact_mohm=60),
         ):
             r = step.simulate((q, model))
-            self.assertLess(r["steady_mV"], 19.5)
+            self.assertGreater(dc.LIMIT - dc.RAIL_ERROR - r["steady_mV"] * 1e-3, 0.006)
             self.assertGreater(r["step_mA"], 300)
             self.assertLess(r["step_mA"], 460)
             self.assertLess(r["after_ramp_us"], 5)

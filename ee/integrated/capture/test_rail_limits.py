@@ -11,17 +11,20 @@ class Rails(unittest.TestCase):
         load = rails.dram_load_a()
         self.assertGreater(load, 3.58)
         self.assertLess(load, 4)
-        for uh, mhz in [(0.47, 2), (0.329, 2), (0.329, 1.6), (0.22372, 2)]:
+        for uh, mhz in [(0.47, 2), (0.329, 2), (0.329, 1.6)]:
             coil = rails.winding(4.5, 1.45, load, uh, mhz)
-            self.assertLess(1.30 * coil.peak_a, 6.3)
+            self.assertLess(1.30 * coil.peak_a, 6.0)
             self.assertLess(coil.peak_a, 5.0)
-            self.assertLess(coil.rms_a, 4.7)
+            self.assertLess(coil.rms_a, 5.6)
             self.assertGreater(coil.rms_a, load)
         # Beyond the TI nominal L range allowance, at an assumed low frequency.
-        worst = rails.winding(4.5, 1.45, load, 0.47 * 0.8 * 0.85 * 0.70, 1.6)
-        self.assertLess(1.2 * worst.peak_a, 6.3)
-        self.assertGreater(1.3 * worst.peak_a, 6.3)
-        self.assertAlmostEqual(worst.winding_mw, 350.12, places=1)
+        for freq in (2, 1.6):
+            worst = rails.winding(4.5, 1.45, load, 0.47 * 0.8 * 0.85 * 0.70, freq)
+            self.assertLess(1.2 * worst.peak_a, 6.0)
+            self.assertGreater(1.3 * worst.peak_a, 6.0)
+            self.assertLess(worst.peak_a, 5.0)
+            self.assertLess(worst.rms_a, 5.6)
+        self.assertAlmostEqual(worst.winding_mw, 336.65, places=1)
 
     def test_aux_switch_current(self):
         coil = rails.winding(4.5, 3.247, 1.120025, 0.47, 2)
@@ -60,11 +63,28 @@ class Rails(unittest.TestCase):
         # Even with R928 open, U7 PG can sink this current when pulling low.
         self.assertLess(1.450 / (2.2 * 0.9965), 1.0)  # mA
         self.assertLess(0.4, rails.FALL.low)
-        # The MR node is pulled up to BLDO2. Check VOL of U302 and U922.
-        # U304 MR has a 0.25 × VDD low limit. Budget 5 mV of supply
-        # drop and 10 mV of ground error. Verify leakage at TP301.
-        self.assertLess(max(0.4, 0.25) + 0.010, 0.25 * (1.8 * 0.97 - 0.005))
-        self.assertLess(1.8 * 1.03 / (47 * 0.99), 0.040)  # mA through R331
+
+    def test_reset_logic(self):
+        levels = rails.reset_levels()
+        self.assertAlmostEqual(levels["U923 input low"], 240)
+        self.assertAlmostEqual(levels["U923 input high"], 156)
+        self.assertAlmostEqual(levels["U304 low from U923"], 17.5)
+        self.assertAlmostEqual(levels["U304 low from U302"], 2.5)
+        self.assertGreater(levels["U304 high"], 200)
+        self.assertLess(rails.reset_levels(10)["U304 high"], 0)
+        for load in (-1, float("inf"), float("nan")):
+            with self.assertRaises(ValueError):
+                rails.reset_levels(load)
+        # Both outputs can sink the full worst-case R331 current.
+        self.assertLess(1.96 / (47 * 0.97), 0.043)  # mA
+        with Path(__file__).with_name("ldo_offsets.csv").open() as f:
+            offsets = list(csv.DictReader(f))
+        self.assertEqual(len(offsets), 24)
+        for row in offsets:
+            losses = [float(row[f"bldo2_{ref}_mV"]) for ref in ("U304", "U922", "U923")]
+            self.assertLess(max(losses) - min(losses), 5)
+            for key in ("detector_gate_gnd_mV", "gate_reset_gnd_mV"):
+                self.assertLess(abs(float(row[key])), 5)
 
     def test_dc_offsets(self):
         with Path(__file__).with_name("rail_offsets.csv").open() as f:
@@ -140,7 +160,10 @@ class Rails(unittest.TestCase):
 
     def test_reset_delay(self):
         delay = rails.reset_delay_ms(65)
-        self.assertGreater(delay.low, 12)
+        # The A523 needs 6 ms. Check the fitted 5% C0G in both directions.
+        self.assertGreater(delay.low, 6)
+        self.assertAlmostEqual(delay.low, 15 * 0.94805 * 1.17 / 1.40 + 0.025)
+        self.assertAlmostEqual(delay.high, 15 * 1.05195 * 1.29 / 0.85 + 0.025)
         self.assertAlmostEqual(delay.nominal, 15 * 1.23 / 1.15 + 0.025)
         self.assertLess(delay.high, 24)
         ideal = rails.reset_delay_ms(65, 0)

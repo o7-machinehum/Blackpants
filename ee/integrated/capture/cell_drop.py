@@ -1,8 +1,8 @@
-"""Steady discharge estimates for D3-01 with cell emulators, no USB.
+"""Steady discharge estimates for D3-02 with cell emulators, no USB.
 
 Treat the two switches as already on with fixed on-resistance and no
 reverse current. Run both single-source cases as well. Linear ORing,
-current limiting, UVLO and the actual switch state must be checked on
+breaker action, UVLO and the actual switch state must be checked on
 the bench. See power.md. Units are V, A, mΩ, mV and mW.
 """
 
@@ -12,18 +12,42 @@ from math import isfinite
 from typing import Optional
 
 
-# DC extraction at 70 °C. Rows are sensed paths. Columns are the bay
-# injecting 1 A. Return potential is measured relative to U501.53.
-FEED = ((7.197549659, 4.356890073), (4.356890073, 7.009248007))  # OUT to U501.41/42
-RETURN = ((1.034512429, 0.70673455), (0.70673455, 0.900890812))  # BT1.2, BT2.2
-GROUND = ((0.752827793, 0.642947259), (0.572832599, 0.540031569))  # U911.8, U912.8
-# Potential at the two returns and switch grounds for 1 A distributed
-# across downstream loads with U501.53 as the return.
-LOAD = (0.557835772, 0.547908416, 0.566635085, 0.591036267)
-BRANCH = ((2.786031457, 0.932774018, 5.410339743), (0.627518505, 1.0103034, 5.215594451))
+# Run cell_extract.py --pitch 0.061 --ground 0.28 on the same X2 and
+# schematic exports. At 70 °C each column injects one ampere at a bay.
+# FEED starts at U911.6/U912.6. RETURN and GROUND use U501.53 as zero.
+# LOAD is the offset at both negative contacts and both switch grounds
+# for 1 A of distributed load. BRANCH goes through each fuse and shunt
+# to the eFuse input, copper only, with a separate row for each bay.
+FEED = ((6.55866245, 4.286274338), (4.286274338, 6.374645127))
+RETURN = ((1.042220554, 0.715841759), (0.715841759, 0.912527523))
+GROUND = ((0.763527921, 0.65252531), (0.581926305, 0.54877462))
+LOAD = (0.527506412, 0.518710458, 0.535197658, 0.55694422)
+BRANCH = (
+    (2.56478595, 0.790604166, 4.774490074),
+    (0.530448132, 0.876885785, 4.494951744),
+)
 SHUNT = 27.0
-LIMIT_LOW = 3334.0 / 1010.0 * 0.9  # 1 kΩ +1% and –10% threshold screen
 TARGET = 3.3 + 0.2  # check 3.3 V LDO headroom before adding load steps
+
+
+def breaker(ref, delta_c=60):
+    """Low, nominal and high trip estimates in A after startup.
+
+    TPS259474L equation 5, 1% RILM and 100 ppm/K. Use the wider
+    1 A tolerance at U910 and the 2–6 A tolerance at U911/912.
+    The data sheet tabulates nearby resistor values. These are
+    sensitivity cases, not guaranteed trip limits at our settings.
+    """
+    if ref not in ("U910", "U911", "U912") or not 0 <= delta_c <= 100:
+        raise ValueError("Select a fitted eFuse and a 0–100 °C temperature change")
+    ohms, error = (3000, 0.15) if ref == "U910" else (1000, 0.10)
+    tolerance = 0.01 + 100e-6 * delta_c
+    nominal = 3334 / ohms
+    return (
+        nominal * (1 - error) / (1 + tolerance),
+        nominal,
+        nominal * (1 + error) / (1 - tolerance),
+    )
 
 
 @dataclass(frozen=True)
@@ -96,8 +120,8 @@ def estimate(a: Optional[Bay], b: Optional[Bay], amps=3.0, batfet=30.0):
         bus.append(
             x.volts - sum(milliohms(x, i, j) * v for j, v in enumerate(current)) / 1000
         )
-        if current[i] >= LIMIT_LOW:
-            flags.append(f"BT{i + 1} may limit")
+        if current[i] >= breaker(f"U{911 + i}")[0]:
+            flags.append(f"BT{i + 1} may latch off at the current limit")
         if sense[i] <= limits(499e3, False, 60)[2]:
             flags.append(f"BT{i + 1} may turn off")
     vsys = min(bus) - batfet * amps / 1000
@@ -107,27 +131,36 @@ def estimate(a: Optional[Bay], b: Optional[Bay], amps=3.0, batfet=30.0):
 
 
 def limits(bottom, rising, delta_c=0):
-    """TPS259470 divider trip range for ±100 nA, plus resistor tolerance."""
-    if not 0 <= delta_c <= 100 or bottom not in (499e3, 374e3):
+    """TPS259474 divider trip range for ±100 nA, plus resistor tolerance."""
+    # R941/961, R943/963 and R932 are the high sides. R933 is a 1% part.
+    dividers = {
+        499e3: (1e6, 50, 0.001, 25),
+        187e3: (499e3, 25, 0.001, 25),
+        10e3: (38.3e3, 25, 0.01, 200),
+    }
+    if not 0 <= delta_c <= 100 or bottom not in dividers:
         raise ValueError(
             "Use the fitted divider and 0 to 100 °C absolute temperature change"
         )
     lo, typ, hi = (1.183, 1.20, 1.223) if rising else (1.076, 1.09, 1.116)
-    t = 0.001 + 50e-6 * delta_c
-    b = 0.001 + (25e-6 if bottom == 499e3 else 50e-6) * delta_c
+    top, ppm, tol, bottom_ppm = dividers[bottom]
+    t = 0.001 + ppm * 1e-6 * delta_c
+    b = tol + bottom_ppm * 1e-6 * delta_c
     # Resistor values in Ω. Apply leakage at the sense input.
     values = [
-        v * (1 + 1e6 * x / (bottom * y)) + leak * 1e6 * x
+        v * (1 + top * x / (bottom * y)) + leak * top * x
         for v, x, y, leak in product(
             (lo, hi), (1 - t, 1 + t), (1 - b, 1 + b), (-1e-7, 1e-7)
         )
     ]
-    return min(values), typ * (1 + 1e6 / bottom), max(values)
+    return min(values), typ * (1 + top / bottom), max(values)
 
 
 def main():
+    for ref in ("U910", "U911", "U912"):
+        print(ref, "trip screen in A, ΔT = 60 K", *(f"{i:.5f}" for i in breaker(ref)))
     print("Trip estimates in V (low, nominal, high) for 60 °C from nominal")
-    for bottom, label in [(499e3, "UV"), (374e3, "OV")]:
+    for bottom, label in [(499e3, "UV"), (187e3, "OV"), (10e3, "VBUS OV")]:
         for rising in (True, False):
             print(
                 label,

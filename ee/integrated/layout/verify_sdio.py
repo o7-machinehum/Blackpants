@@ -1,4 +1,4 @@
-"""Check D3-01 SDIO traces, signal pads, guards and through holes on KiCad X2.
+"""Check D3-02 SDIO traces, signal pads, guards and through holes on KiCad X2.
 
 Assume a uniform 6.3 ps/mm on the module. Track C excludes packages, vias,
 pads, cross-coupling and the module. Resistive delay is not included. The

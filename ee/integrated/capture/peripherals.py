@@ -79,9 +79,6 @@ def power_input():
     r=resistor(s,'R906','150k',157.48,66.04)
     s.wire(r['1'],(157.48,50.8));s.junction((157.48,50.8));signal(s,(157.48,50.8),'VBUS_PRESENT',1)
     s.power('GND',r['2'])
-    led=s.symbol('Device:LED','D902','Charge status',162.56,142.24,angle=90,footprint='LED_SMD:LED_0603_1608Metric')
-    r=resistor(s,'R907','2.2k',162.56,124.46)
-    s.power('VSYS',r['1']);s.wire(r['2'],led['2']);signal(s,led['1'],'CHGLED_N',-1)
     s.text('AXP717C is the only battery charger. The IP5306 path has been removed.\nJ8 supplies VBUS only; peripheral +5V is a separate boost output.\nSet USB input/charge limits from the source capability and selected cell.\nTS: 50uA bias, 10k NTC; program temperature limits for the fitted curve.',25.4,170.18,1.016)
     s.save()
 

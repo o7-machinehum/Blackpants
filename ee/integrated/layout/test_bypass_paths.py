@@ -1,5 +1,6 @@
 """Check surface path extraction against known corners and plotted copper."""
 
+import csv
 import io
 import math
 import os
@@ -66,7 +67,43 @@ class Carrier(unittest.TestCase):
         self.assertEqual(
             out.getvalue(), Path(__file__).with_name("bypass-paths.csv").read_text()
         )
-        self.assertEqual(len(out.getvalue().splitlines()), 132)
+        self.assertEqual(len(out.getvalue().splitlines()), 150)
+        paths = {p["capacitor"]: p for p in csv.DictReader(io.StringIO(out.getvalue()))}
+        for ref, endpoint, supply, ground in (
+            ("C7", "U1.36", 1.56, 0.82),
+            ("C8", "via", 0.60, 0.67),
+            ("C9", "via", 0.66, 0.96),
+            ("C10", "via", 0.60, 0.82),
+            ("C11", "via", 0.62, 0.62),
+            ("C32", "via", 0.95, 0.80),
+            ("C44", "D13.1", 3.15, 1.22),
+            ("C123", "via", 0.81, 0.80),
+            ("C240", "via", 1.70, 1.50),
+            ("C244", "via", 0.90, 0.52),
+            ("C284", "via", 3.60, 0.82),
+            ("C331", "R346.1", 1.95, 0.90),
+            ("C336", "R347.1", 1.95, 0.90),
+            ("C401", "J801.23", 1.71, 0.65),
+            ("C402", "J801.23", 2.70, 0.65),
+            ("C501", "via", 0.85, 0.79),
+            ("C511", "via", 0.66, 0.94),
+            ("C515", "via", 0.92, 0.91),
+            ("C517", "via", 2.25, 0.75),
+            ("C532", "via", 0.95, 1.00),
+            ("C543", "via", 1.25, 0.93),
+            ("C544", "via", 1.25, 0.93),
+            ("C553", "via", 0.61, 0.79),
+            ("C801", "U801.6", 1.80, 0.90),
+            ("C802", "D801.1", 2.30, 1.25),
+            ("C803", "U802.5", 1.55, 0.70),
+            ("C804", "J801.22", 1.61, 0.70),
+            ("C921", "U922.1", 2.61, 0.68),
+            ("C925", "U923.5", 1.71, 0.67),
+        ):
+            with self.subTest(ref=ref):
+                self.assertEqual(paths[ref]["feed"], endpoint)
+                self.assertLess(float(paths[ref]["feed_mm"]), supply)
+                self.assertLess(float(paths[ref]["ground_mm"]), ground)
 
 
 if __name__ == "__main__":

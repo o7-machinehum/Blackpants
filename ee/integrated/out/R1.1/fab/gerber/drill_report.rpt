@@ -1,0 +1,43 @@
+Drill report for blackpants.kicad_pcb
+Created on 2026-12-23T22:45:40
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  In1.Cu                    in1
+    L3 :  In2.Cu                    in2
+    L4 :  In3.Cu                    in3
+    L5 :  In4.Cu                    in4
+    L6 :  In5.Cu                    in5
+    L7 :  In6.Cu                    in6
+    L8 :  B.Cu                      back
+
+
+Drill file 'blackpants-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.150mm  0.0059"  (969 holes))
+    T2  0.200mm  0.0079"  (281 holes))
+    T3  0.200mm  0.0079"  (4 holes))
+    T4  0.250mm  0.0098"  (8 holes))
+    T5  0.300mm  0.0118"  (114 holes))
+    T6  0.400mm  0.0157"  (2 holes)  (with 2 slots)
+    T7  0.600mm  0.0236"  (75 holes)  (with 8 slots)
+    T8  1.150mm  0.0453"  (2 holes))
+    T9  1.400mm  0.0551"  (1 hole)
+    T10  1.600mm  0.0630"  (4 holes))
+    T11  2.700mm  0.1063"  (6 holes))
+
+    Total plated holes count 1466
+
+
+Drill file 'blackpants-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  0.650mm  0.0256"  (2 holes))
+    T2  0.991mm  0.0390"  (3 holes))
+    T3  1.100mm  0.0433"  (1 hole)
+    T4  1.600mm  0.0630"  (1 hole)
+    T5  2.400mm  0.0945"  (2 holes))
+
+    Total unplated holes count 9

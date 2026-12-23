@@ -1,4 +1,4 @@
-"""Geometric faults and real D3-01 artwork mutations on private copies."""
+"""Geometric faults and real D3-02 artwork mutations on private copies."""
 
 import os
 from pathlib import Path
@@ -46,7 +46,7 @@ class Coverage(unittest.TestCase):
         self.assertAlmostEqual(sd.plane(src, mixed=True).area, 1.0)
 
 
-@unittest.skipUnless(os.getenv("GERBER_JOB_DIR"), "Requires the D3-01 X2 and PTH job")
+@unittest.skipUnless(os.getenv("GERBER_JOB_DIR"), "Requires the D3-02 X2 and PTH job")
 class Plots(unittest.TestCase):
     def setUp(self):
         self.src = Path(os.environ["GERBER_JOB_DIR"])

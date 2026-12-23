@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / Keyboard matrix")
-		(date "2026-12-16")
-		(rev "D3-01")
+		(date "2026-12-23")
+		(rev "D3-02")
 		(company "Rootkit Labs")
 	)
 	(lib_symbols
@@ -7985,7 +7985,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 88.9 39.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 144.78 147.32 270)

@@ -23,10 +23,10 @@ class LoadTests(unittest.TestCase):
         supplies = read()
         self.assertEqual(len(supplies), 8)
         reference = {
-            "VDD_CPUL": (4, 4, 13.63000, 2.76694),
-            "VDD_CPUB": (7, 3.4, 13.62808, 2.22081),
-            "VDD_SYS": (12, 3, 14.11938, 2.07520),
-            "VDD_DNR": (4, 2, 12.61152, 1.30636),
+            "VDD_CPUL": (4, 4, 13.66902, 2.77190),
+            "VDD_CPUB": (7, 3.4, 13.65274, 2.25353),
+            "VDD_SYS": (12, 3, 14.21876, 2.07893),
+            "VDD_DNR": (4, 2, 12.68117, 1.32560),
         }
         self.assertEqual(
             {(r.rail, r.barrel_um) for r in supplies},
@@ -34,6 +34,7 @@ class LoadTests(unittest.TestCase):
         )
         for r in supplies:
             count, load, voltage, ground = reference[r.rail]
+            self.assertEqual(r.pitch_um, 55)
             self.assertEqual(len(r.lands), count)
             self.assertEqual(r.amps, load)
             pp, v, total, c = r.worst(0, 85)
@@ -42,6 +43,7 @@ class LoadTests(unittest.TestCase):
                 self.assertAlmostEqual(total - v, ground, delta=0.02)
             for location in (False, True):
                 p, peak, drop, currents = r.worst(0.5, 85, location)
+                self.assertLess(drop, 18.0, (r.rail, r.barrel_um, location))
                 self.assertIn(p, r.lands)
                 self.assertGreater(peak, v)
                 self.assertAlmostEqual(drop - peak, r.local if location else r.ground)

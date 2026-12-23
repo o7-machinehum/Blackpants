@@ -6,9 +6,9 @@
 	(paper "A3")
 	(title_block
 		(title "Blackpants / SO-DIMM power, SPD and termination")
-		(rev "D3-01")
+		(rev "D3-02")
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523Power:VCC_DRAM"
@@ -5766,7 +5766,17 @@
 	
 	
 	
-	(symbol
+	
+  (text "Sense VCC_DRAM at R343.\nReturn R344 to quiet ground.\nR341 and R342 use 0.1% parts.\nR343 and R344 use 0.02%, 10 ppm/K."
+    (at 345.44 165.1 0)
+    (effects (font (size 1.27 1.27)) (justify left top))
+    (uuid "6afffef8-f82a-4f58-91ec-6748e7bdca8e")
+  )
+  (text "Each path has 10 mΩ before the capacitor and 25 mΩ after it. Sense at the socket sides of R346 and R347."
+    (at 17.78 128.27 0)
+    (effects (font (size 1.27 1.27)) (justify left top))
+    (uuid "ead66d9d-4ddc-4a3d-b6ae-1381d5113489")
+  )(symbol
 		(lib_id "Device:C_Small")
 		(at 321.31 67.31 0)
 		(unit 1)
@@ -5868,16 +5878,16 @@
 		(dnp no)
 		(uuid "71074c88-706d-536d-b253-9e8d3b594e96")
 		
-		(property "Datasheet" "" (at 307.34 46.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A106KP8NNN.do" (at 307.34 46.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Description" "Unpolarized capacitor, small symbol" (at 307.34 46.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Dielectric" "X5R" (at 307.34 46.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 307.34 46.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "LCSC" "C962136" (at 307.34 46.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "MPN" "CL10A106KO8NQNC" (at 307.34 46.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "LCSC" "C19702" (at 307.34 46.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "MPN" "CL10A106KP8NNNC" (at 307.34 46.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Manufacturer" "Samsung Electro-Mechanics" (at 307.34 46.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Reference" "C310" (at 309.753 45.9105 0) (effects (font (size 1.143 1.143)) (justify left)))
-		(property "Value" "10uF" (at 309.753 48.0695 0) (effects (font (size 1.016 1.016)) (justify left)))
-		(property "Voltage" "16V" (at 307.34 46.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Value" "10uF 10V" (at 309.753 48.0695 0) (effects (font (size 1.016 1.016)) (justify left)))
+		(property "Voltage" "10V" (at 307.34 46.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		
 		
 		
@@ -6325,16 +6335,16 @@
 		(dnp no)
 		(uuid "745dea25-959e-460d-8588-3f14df28023a")
 		
-		(property "Datasheet" "" (at 307.34 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL05B103KB5NNN.do" (at 307.34 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Description" "Unpolarized capacitor, small symbol" (at 307.34 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Dielectric" "X7R" (at 307.34 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 307.34 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "LCSC" "C16193410" (at 307.34 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "MPN" "CL05B103KC5VPNC" (at 307.34 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "LCSC" "C15195" (at 307.34 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "MPN" "CL05B103KB5NNNC" (at 307.34 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Manufacturer" "Samsung Electro-Mechanics" (at 307.34 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Reference" "C334" (at 309.753 97.9805 0) (effects (font (size 1.143 1.143)) (justify left)))
 		(property "Value" "10nF" (at 309.753 100.1395 0) (effects (font (size 1.016 1.016)) (justify left)))
-		(property "Voltage" "100V" (at 307.34 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Voltage" "50V" (at 307.34 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		
 		
 		
@@ -6362,16 +6372,16 @@
 		(dnp no)
 		(uuid "a2ed3c13-4476-4a60-9594-8d1c67b7a59a")
 		
-		(property "Datasheet" "" (at 351.79 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL05B103KB5NNN.do" (at 351.79 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Description" "Unpolarized capacitor, small symbol" (at 351.79 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Dielectric" "X7R" (at 351.79 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 351.79 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "LCSC" "C16193410" (at 351.79 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "MPN" "CL05B103KC5VPNC" (at 351.79 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "LCSC" "C15195" (at 351.79 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "MPN" "CL05B103KB5NNNC" (at 351.79 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Manufacturer" "Samsung Electro-Mechanics" (at 351.79 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Reference" "C335" (at 354.203 97.9805 0) (effects (font (size 1.143 1.143)) (justify left)))
 		(property "Value" "10nF" (at 354.203 100.1395 0) (effects (font (size 1.016 1.016)) (justify left)))
-		(property "Voltage" "100V" (at 351.79 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Voltage" "50V" (at 351.79 99.06 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		
 		
 		
@@ -6399,16 +6409,16 @@
 		(dnp no)
 		(uuid "78324abb-f970-4884-b82e-d2646f155dfc")
 		
-		(property "Datasheet" "" (at 73.66 184.15 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do" (at 73.66 184.15 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Description" "Unpolarized capacitor, small symbol" (at 73.66 184.15 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Dielectric" "X5R" (at 73.66 184.15 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 73.66 184.15 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "LCSC" "C5355402" (at 73.66 184.15 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "MPN" "CL10A226MPCNUBE" (at 73.66 184.15 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "LCSC" "C2762594" (at 73.66 184.15 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "MPN" "CL10A226MO7JZNC" (at 73.66 184.15 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Manufacturer" "Samsung Electro-Mechanics" (at 73.66 184.15 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Reference" "C336" (at 76.073 183.0705 0) (effects (font (size 1.143 1.143)) (justify left)))
 		(property "Value" "22uF" (at 76.073 185.2295 0) (effects (font (size 1.016 1.016)) (justify left)))
-		(property "Voltage" "10V" (at 73.66 184.15 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Voltage" "16V" (at 73.66 184.15 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		
 		
 		
@@ -6436,11 +6446,11 @@
 		(dnp no)
 		(uuid "668f685b-014d-467a-9529-b6ec82302fb9")
 		
-		(property "Datasheet" "https://www.vishay.com/docs/30100/wsl.pdf" (at 53.34 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Description" "Metal strip resistor, 0.1 W" (at 53.34 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Footprint" "blackpants:Vishay_WSL0603" (at 53.34 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "MPN" "WSL0603R0100FEA" (at 53.34 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Manufacturer" "Vishay Dale" (at 53.34 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C858575.pdf" (at 53.34 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Description" "Metal film current sense resistor, 10 mOhm, 1%, 75 ppm/K, 100 mW." (at 53.34 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Footprint" "blackpants:R_Yageo_PE0603" (at 53.34 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "MPN" "PE0603FRM070R01L" (at 53.34 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Manufacturer" "YAGEO" (at 53.34 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Reference" "R336" (at 53.34 134.62 90) (effects (font (size 1.143 1.143))))
 		(property "Tolerance" "1%" (at 53.34 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Value" "0.010" (at 53.34 137.16 90) (effects (font (size 1.016 1.016))))
@@ -6456,7 +6466,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C858575"
+			(at 53.34 140.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 93.98 140.97 90)
@@ -6466,14 +6485,14 @@
 		(dnp no)
 		(uuid "b08d899b-1c01-4b22-9b5a-a1b4c76b312b")
 		
-		(property "Datasheet" "https://www.vishay.com/docs/30100/wsl.pdf" (at 93.98 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Description" "Metal strip resistor, 0.1 W" (at 93.98 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Footprint" "blackpants:Vishay_WSL0603" (at 93.98 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "MPN" "WSL0603R0220FEA" (at 93.98 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Manufacturer" "Vishay Dale" (at 93.98 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2144832.pdf" (at 93.98 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Description" "Metal film current sense resistor, 25 mOhm, 1%, 75 ppm/K, 125 mW." (at 93.98 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Footprint" "blackpants:R_Yageo_PE0805" (at 93.98 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "MPN" "PE0805FRM070R025L" (at 93.98 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Manufacturer" "YAGEO" (at 93.98 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Reference" "R346" (at 93.98 134.62 90) (effects (font (size 1.143 1.143))))
 		(property "Tolerance" "1%" (at 93.98 140.97 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Value" "0.022" (at 93.98 137.16 90) (effects (font (size 1.016 1.016))))
+		(property "Value" "0.025" (at 93.98 137.16 90) (effects (font (size 1.016 1.016))))
 		
 		
 		
@@ -6486,7 +6505,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C2144832"
+			(at 93.98 140.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 130.81 140.97 90)
@@ -6527,16 +6555,16 @@
 		(dnp no)
 		(uuid "667d896d-88dc-43dc-a903-f75bb6b593a2")
 		
-		(property "Datasheet" "" (at 73.66 148.59 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do" (at 73.66 148.59 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Description" "Unpolarized capacitor, small symbol" (at 73.66 148.59 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Dielectric" "X5R" (at 73.66 148.59 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 73.66 148.59 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "LCSC" "C5355402" (at 73.66 148.59 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "MPN" "CL10A226MPCNUBE" (at 73.66 148.59 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "LCSC" "C2762594" (at 73.66 148.59 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "MPN" "CL10A226MO7JZNC" (at 73.66 148.59 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Manufacturer" "Samsung Electro-Mechanics" (at 73.66 148.59 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Reference" "C331" (at 76.073 147.5105 0) (effects (font (size 1.143 1.143)) (justify left)))
 		(property "Value" "22uF" (at 76.073 149.6695 0) (effects (font (size 1.016 1.016)) (justify left)))
-		(property "Voltage" "10V" (at 73.66 148.59 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Voltage" "16V" (at 73.66 148.59 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		
 		
 		
@@ -6559,11 +6587,11 @@
 		(dnp no)
 		(uuid "b1e99e64-3af6-4cbe-9c9c-b6cf5ecc1c88")
 		
-		(property "Datasheet" "https://www.vishay.com/docs/30100/wsl.pdf" (at 53.34 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Description" "Metal strip resistor, 0.1 W" (at 53.34 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Footprint" "blackpants:Vishay_WSL0603" (at 53.34 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "MPN" "WSL0603R0100FEA" (at 53.34 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Manufacturer" "Vishay Dale" (at 53.34 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C858575.pdf" (at 53.34 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Description" "Metal film current sense resistor, 10 mOhm, 1%, 75 ppm/K, 100 mW." (at 53.34 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Footprint" "blackpants:R_Yageo_PE0603" (at 53.34 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "MPN" "PE0603FRM070R01L" (at 53.34 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Manufacturer" "YAGEO" (at 53.34 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Reference" "R337" (at 53.34 170.18 90) (effects (font (size 1.143 1.143))))
 		(property "Tolerance" "1%" (at 53.34 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Value" "0.010" (at 53.34 172.72 90) (effects (font (size 1.016 1.016))))
@@ -6579,7 +6607,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C858575"
+			(at 53.34 176.53 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 93.98 176.53 90)
@@ -6589,14 +6626,14 @@
 		(dnp no)
 		(uuid "bc0e75f9-9c78-4e18-a721-631bdc3713ab")
 		
-		(property "Datasheet" "https://www.vishay.com/docs/30100/wsl.pdf" (at 93.98 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Description" "Metal strip resistor, 0.1 W" (at 93.98 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Footprint" "blackpants:Vishay_WSL0603" (at 93.98 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "MPN" "WSL0603R0220FEA" (at 93.98 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Manufacturer" "Vishay Dale" (at 93.98 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2144832.pdf" (at 93.98 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Description" "Metal film current sense resistor, 25 mOhm, 1%, 75 ppm/K, 125 mW." (at 93.98 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Footprint" "blackpants:R_Yageo_PE0805" (at 93.98 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "MPN" "PE0805FRM070R025L" (at 93.98 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Manufacturer" "YAGEO" (at 93.98 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Reference" "R347" (at 93.98 170.18 90) (effects (font (size 1.143 1.143))))
 		(property "Tolerance" "1%" (at 93.98 176.53 90) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Value" "0.022" (at 93.98 172.72 90) (effects (font (size 1.016 1.016))))
+		(property "Value" "0.025" (at 93.98 172.72 90) (effects (font (size 1.016 1.016))))
 		
 		
 		
@@ -6609,7 +6646,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C2144832"
+			(at 93.98 176.53 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 130.81 176.53 90)
@@ -6813,15 +6859,15 @@
 		(dnp no)
 		(uuid "c2d2a37c-dc33-484a-a0bd-23b4e8e8cb52")
 		
-		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2VRW2201X" (at 248.92 173.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Description" "VTT reference divider, 10 ppm/K thin film" (at 248.92 173.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C19690117.pdf" (at 248.92 173.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Description" "VTT reference divider. 2 kOhm, 0.02%, 10 ppm/K thin film." (at 248.92 173.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 248.92 173.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "LCSC" "C4069167" (at 248.92 173.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "MPN" "ERA-2VRW2201X" (at 248.92 173.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Manufacturer" "Panasonic Industry" (at 248.92 173.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "LCSC" "C19690117" (at 248.92 173.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "MPN" "PTFR0402Q2K00N9" (at 248.92 173.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Manufacturer" "RESI" (at 248.92 173.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Reference" "R343" (at 234.95 172.72 0) (effects (font (size 1.143 1.143)) (justify left)))
-		(property "Tolerance" "0.05%" (at 248.92 173.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Value" "2.2k / 0.05%" (at 234.95 175.26 0) (effects (font (size 1.016 1.016)) (justify left)))
+		(property "Tolerance" "0.02%" (at 248.92 173.99 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Value" "2k" (at 234.95 175.26 0) (effects (font (size 1.016 1.016)) (justify left)))
 		
 		
 		
@@ -6844,15 +6890,15 @@
 		(dnp no)
 		(uuid "989887ca-ee22-4c7d-bd56-ff44d28031e1")
 		
-		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/high-precision-chip-resistors/models/ERA2VRW2201X" (at 248.92 187.96 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Description" "VTT reference divider, 10 ppm/K thin film" (at 248.92 187.96 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C19690117.pdf" (at 248.92 187.96 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Description" "VTT reference divider. 2 kOhm, 0.02%, 10 ppm/K thin film." (at 248.92 187.96 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 248.92 187.96 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "LCSC" "C4069167" (at 248.92 187.96 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "MPN" "ERA-2VRW2201X" (at 248.92 187.96 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Manufacturer" "Panasonic Industry" (at 248.92 187.96 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "LCSC" "C19690117" (at 248.92 187.96 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "MPN" "PTFR0402Q2K00N9" (at 248.92 187.96 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Manufacturer" "RESI" (at 248.92 187.96 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Reference" "R344" (at 234.95 186.69 0) (effects (font (size 1.143 1.143)) (justify left)))
-		(property "Tolerance" "0.05%" (at 248.92 187.96 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Value" "2.2k / 0.05%" (at 234.95 189.23 0) (effects (font (size 1.016 1.016)) (justify left)))
+		(property "Tolerance" "0.02%" (at 248.92 187.96 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Value" "2k" (at 234.95 189.23 0) (effects (font (size 1.016 1.016)) (justify left)))
 		
 		
 		
@@ -6990,7 +7036,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C1849390"
+			(at 59.69 247.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 87.63 240.03 90)
@@ -7062,14 +7117,14 @@
 		(dnp no)
 		(uuid "e66c52e4-31be-4426-b5da-ae19155b75fe")
 		
-		(property "Datasheet" "" (at 134.62 248.92 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Description" "Unpolarized capacitor, small symbol" (at 134.62 248.92 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C19190033.pdf" (at 134.62 248.92 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Description" "15 nF 25 V C0G timing capacitor. 5% initial tolerance, 30 ppm/K." (at 134.62 248.92 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Dielectric" "C0G" (at 134.62 248.92 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 134.62 248.92 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "MPN" "C0603C153G3GACTU" (at 134.62 248.92 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "MPN" "C0603C153J3GACTU" (at 134.62 248.92 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Manufacturer" "KEMET" (at 134.62 248.92 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Reference" "C347" (at 137.033 247.8405 0) (effects (font (size 1.143 1.143)) (justify left)))
-		(property "Tolerance" "2%" (at 134.62 248.92 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Tolerance" "5%" (at 134.62 248.92 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Value" "15nF" (at 137.033 249.9995 0) (effects (font (size 1.016 1.016)) (justify left)))
 		(property "Voltage" "25V" (at 134.62 248.92 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		
@@ -7084,7 +7139,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C19190033"
+			(at 134.62 248.92 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 87.63 255.27 90)
@@ -7187,13 +7251,13 @@
 		(dnp no)
 		(uuid "f919ea9e-d872-4e85-b214-00e6e028c558")
 		
-		(property "Datasheet" "" (at 196.85 243.84 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Description" "High pulse load chip resistor for VTT discharge" (at 196.85 243.84 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C7084861.pdf" (at 196.85 243.84 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Description" "1.5 Ohm, 750 mW surge resistor for VTT discharge." (at 196.85 243.84 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric" (at 196.85 243.84 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "MPN" "CRCW12061R50FKEAHP" (at 196.85 243.84 0) (effects (font (size 1.016 1.016)) (hide yes)))
-		(property "Manufacturer" "Vishay Dale" (at 196.85 243.84 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "MPN" "SR1206JR-7T1R5L" (at 196.85 243.84 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Manufacturer" "YAGEO" (at 196.85 243.84 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Reference" "R350" (at 199.263 242.7605 0) (effects (font (size 1.143 1.143)) (justify left)))
-		(property "Tolerance" "1%" (at 196.85 243.84 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Tolerance" "5%" (at 196.85 243.84 0) (effects (font (size 1.016 1.016)) (hide yes)))
 		(property "Value" "1.5" (at 199.263 244.9195 0) (effects (font (size 1.016 1.016)) (justify left)))
 		
 		
@@ -7207,7 +7271,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C7084861"
+			(at 196.85 243.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 (text "03     /     DDR3L     •     Socket power, SPD and termination" (exclude_from_sim no) (at 17.78 17.78 0) (effects (font (size 2.25 2.25) (bold yes)) (justify left bottom)) (uuid "ef1dd996-33f0-41a0-8761-03b73a124c93"))
 	(text "Use an unbuffered 1.35 V module. Remove all power before inserting or releasing the card." (exclude_from_sim no) (at 17.78 22.86 0) (effects (font (size 1.24 1.24)) (justify left bottom)) (uuid "8c9076f4-8228-4ba8-95e3-a2b7b0eb286f"))
 	(wire (pts (xy 49.53 40.64) (xy 43.18 40.64)) (stroke (width 0) (type default)) (uuid "32545d6c-4d69-48cf-9cdd-cbc9ae86644d"))
@@ -7522,7 +7595,6 @@
 	(global_label "GND" (shape bidirectional) (at 349.25 104.14 180) (effects (font (size 1.016 1.016)) (justify right)) (uuid "930b9c3a-5d50-4925-8319-cf26dd05205d"))
 	(text "C334 at contact 1 and C335 at 126. See the dividers on sheet 14." (exclude_from_sim no) (at 284.48 109.22 0) (effects (font (size 1.18 1.18)) (justify left bottom)) (uuid "8d568e73-2e46-41af-9b33-6565248ec445"))
 	(text "VTT distribution     /     J301 contacts 203 and 204" (exclude_from_sim no) (at 17.78 121.92 0) (effects (font (size 1.65 1.65) (bold yes)) (justify left bottom)) (uuid "131a2320-a702-43b8-9ab5-e316c3d0cd51"))
-	(text "Each path has 10 mΩ before the capacitor and 22 mΩ after it. Sense at the socket sides of R346 and R347." (exclude_from_sim no) (at 17.78 128.27 0) (effects (font (size 1.18 1.18)) (justify left bottom)) (uuid "7067c9a9-0406-41c4-937b-0f5caad9acc1"))
 	(wire (pts (xy 43.18 140.97) (xy 50.8 140.97)) (stroke (width 0) (type default)) (uuid "cec82d2f-7c5a-40f6-b57b-06685c7b253b"))
 	(wire (pts (xy 55.88 140.97) (xy 73.66 140.97)) (stroke (width 0) (type default)) (uuid "eb792c16-9773-4aa1-bcbf-0dd3ae37334e"))
 	(wire (pts (xy 73.66 140.97) (xy 91.44 140.97)) (stroke (width 0) (type default)) (uuid "fb0fb2ea-5133-4b3e-89ec-0de43e2a4064"))
@@ -7612,7 +7684,6 @@
 	(global_label "VSYS" (shape bidirectional) (at 361.95 138.43 180) (effects (font (size 1.016 1.016)) (justify right)) (uuid "92390a27-c540-4dda-a76f-2a314c3d814c"))
 	(wire (pts (xy 364.49 148.59) (xy 361.95 148.59)) (stroke (width 0) (type default)) (uuid "6a2d20f6-fc26-48a1-a093-286218ad3989"))
 	(global_label "GND" (shape bidirectional) (at 361.95 148.59 180) (effects (font (size 1.016 1.016)) (justify right)) (uuid "db0bcd23-8620-4ad2-8160-9902f7e4b366"))
-	(text "Sense VCC_DRAM at R343.\nReturn R344 to quiet ground.\nR341 and R342 use 0.1% parts.\nR343 and R344 use 0.05%, 10 ppm/K." (exclude_from_sim no) (at 345.44 165.1 0) (effects (font (size 1.18 1.18)) (justify left bottom)) (uuid "cd1dfcf1-b148-425c-913a-5ccd1f5cd0e0"))
 	(text "Allow 0.5 A per contact.\nMeasure VTT and VDD at the module.\nVerify both ranks during refresh." (exclude_from_sim no) (at 345.44 185.42 0) (effects (font (size 1.18 1.18)) (justify left bottom)) (uuid "1d28988b-63a0-43e6-9b15-cb12f9e47d05"))
 	(text "Power sequence     /     BLDO2 starts termination before the buck ramps" (exclude_from_sim no) (at 17.78 213.36 0) (effects (font (size 1.65 1.65) (bold yes)) (justify left bottom)) (uuid "1affdb9e-7ec8-47e1-b2f6-f8af9ebaaef6"))
 	(wire (pts (xy 38.1 229.87) (xy 45.72 229.87)) (stroke (width 0) (type default)) (uuid "9750d29e-858a-4588-a7cc-eec6c1ec7033"))

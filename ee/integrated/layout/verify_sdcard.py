@@ -47,10 +47,12 @@ def inductor(rear):
 
     a, b = centre(1, "Net-(U7-SW)"), centre(2, "+3V3")
     check(
-        abs(a[0] - b[0]) < 1e-6 and abs(b[1] - a[1] - 1.4) < 1e-6,
+        abs(a[0] - b[0]) < 1e-6 and abs(b[1] - a[1] - 1.30) < 1e-6,
         "Check L902 pitch and orientation",
     )
     x, y = a[0], (a[1] + b[1]) / 2
+    # FTC201610S courtyard half extents, including the 0.05 mm line
+    # and rounded outwards from 1.145 and 1.345 mm.
     return box(x - 1.15, y - 1.35, x + 1.15, y + 1.35)
 
 

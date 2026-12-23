@@ -1,4 +1,4 @@
-"""Exercise the SD0 branch, card end and clock checks on D3-01 X2 artwork."""
+"""Exercise the SD0 branch, card end and clock checks on D3-02 X2 artwork."""
 
 import csv
 import io
@@ -14,18 +14,21 @@ class Geometry(unittest.TestCase):
     def test_body(self):
         segment = (
             "%TO.P,L902,1*%\n%TO.N,Net-(U7-SW)*%\nX89450000Y-83830000D03*\n"
-            "%TO.P,L902,2*%\n%TO.N,+3V3*%\nX89450000Y-85230000D03*"
+            "%TO.P,L902,2*%\n%TO.N,+3V3*%\nX89450000Y-85130000D03*"
         )
         part = sd.inductor(segment)
-        self.assertTrue(part.contains(Point(89.45, 84.53)))
+        self.assertTrue(part.contains(Point(89.45, 84.48)))
+        self.assertAlmostEqual(part.centroid.y, 84.48)
         self.assertAlmostEqual(part.area, 2.3 * 2.7)
         with self.assertRaisesRegex(ValueError, "orientation"):
             sd.inductor(segment.replace("83830000", "83930000"))
+        with self.assertRaisesRegex(ValueError, "orientation"):
+            sd.inductor(segment.replace("85130000", "85230000"))
         with self.assertRaisesRegex(ValueError, "L902"):
             sd.inductor(segment.replace("U7-SW", "U7-FB"))
 
 
-@unittest.skipUnless(os.getenv("GERBER_JOB_DIR"), "Requires the D3-01 X2 and drill job")
+@unittest.skipUnless(os.getenv("GERBER_JOB_DIR"), "Requires the D3-02 X2 and drill job")
 class Artwork(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -42,8 +45,13 @@ class Artwork(unittest.TestCase):
     def test_measurement(self):
         rows = sd.inspect(self.root)
         self.assertEqual(len(rows), 6)
-        longest = max(abs(r["vs_clock_mm"]) for r in rows)
-        self.assertLess(longest, 1.8)
+        # Trace and barrel lengths exclude R203. The clock now turns at
+        # x = 96.996 mm. Catch movement of either the clock or CMD.
+        lengths = {r["signal"]: r["length_mm"] for r in rows}
+        self.assertAlmostEqual(lengths["CLK"], 81.266897, places=5)
+        self.assertAlmostEqual(lengths["CMD"], 84.037717, places=5)
+        self.assertAlmostEqual(max(abs(r["vs_clock_mm"]) for r in rows), 2.77082)
+        self.assertLess(max(lengths.values()) - min(lengths.values()), 12.7)
         for row in rows:
             self.assertEqual(row["vias"], 2)
             self.assertAlmostEqual(row["vertical_mm"], 3.067920)
@@ -94,7 +102,7 @@ class Artwork(unittest.TestCase):
     def test_coil_shift(self):
         # Relocate just the projected inductor, across the route.
         moved = self.rear.replace("89450000Y-83830000", "89450000Y-86330000").replace(
-            "89450000Y-85230000", "89450000Y-87730000"
+            "89450000Y-85130000", "89450000Y-87630000"
         )
         with self.assertRaisesRegex(ValueError, "under or too close"):
             sd.separation(self.front, moved)

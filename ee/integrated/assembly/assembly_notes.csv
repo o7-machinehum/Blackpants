@@ -4,6 +4,7 @@ BT2,Fit,Fit without a cell. Test with a current-limited emulator and check TH903
 C701,DNP,DNP until RF matching on the final stack.
 C702,DNP,DNP until RF matching on the final stack.
 D701,DNP,Leave open until RF and ESD qualification. Check installed capacitance and matching.
+DS801,Fit,Install after reflow
 F1,Fit,Inspect for open circuit and rule out a downstream fault before replacing a blown fuse.
 F2,Fit,Inspect for open circuit and rule out a downstream fault before replacing a blown fuse.
 R5,DNP,DNP. Hub has an internal 1 MΩ bias resistor.

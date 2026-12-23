@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blackhat · W395 insertion check</title>
+<style>
+:root{color-scheme:dark;--paper:#091624;--field:#071420;--tint:#12263a;--rule:#2d455b;--text:#f2f7ff;--muted:#b1c5d6;--aqua:#5adccb;--gold:#ffd18d;--salmon:#ff968a}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1320px;padding:21px 30px;font:15px/1.48 system-ui,sans-serif;color:var(--text);background:var(--paper)}
+header,nav,.row,.choice,footer{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+nav{gap:17px}header{margin-bottom:17px}h1,h2,p{margin:0}h1{font-size:clamp(26px,3vw,36px);line-height:1.27;letter-spacing:-1.1px;font-weight:655}
+h2{font-weight:620;font-size:17px}p,footer,details{color:var(--muted);font-size:14px}a{color:var(--aqua);text-decoration:none;font-size:14px}a:hover{text-decoration:underline}
+small{color:var(--aqua);text-transform:uppercase;letter-spacing:1.7px;font-weight:630;font-size:11px}
+main{display:grid;grid-template-columns:minmax(0,1.47fr) minmax(340px,1fr);gap:16px}
+article,section{background:var(--tint);border:1px solid var(--rule);border-radius:15px;padding:16px 18px;min-width:0}
+aside{display:grid;gap:14px;align-content:start;min-width:0}
+#wide,#close{display:block;background:var(--field);width:100%;border-radius:9px;margin-top:11px}
+#wide{aspect-ratio:1.87;max-height:395px}#close{aspect-ratio:2.35}
+button,select{font:550 14px/1.3 system-ui,sans-serif;color:var(--text);border-radius:7px;padding:8px 12px;border:1px solid #48617b;background:#0b1928;cursor:pointer}
+button:hover,button[aria-pressed=true],select:hover{border-color:var(--aqua);background:#0c393a;color:#b7ffef}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+button.alert{color:var(--salmon)}button.alert[aria-pressed=true]{border-color:currentColor;background:#482535}
+input{accent-color:var(--aqua);width:100%;margin:7px 0;padding:0;height:21px}
+#readout{font:500 14px/1.5 ui-monospace,monospace;color:var(--aqua)}
+.choice{justify-content:flex-start;gap:7px;margin-top:11px}
+.row+input{margin-top:9px}#stage{margin-top:12px;font-size:20px;letter-spacing:-.45px}
+#desc{margin-top:3px;min-height:4.4em}hr{border:none;border-top:1px solid var(--rule);margin:14px 0}
+table{border-collapse:collapse;margin:8px 0;width:100%;font:14px/1.45 ui-monospace,monospace;text-align:right}th,td{padding:5px 2px;border-bottom:1px solid var(--rule)}
+th{font:500 12px/1.35 system-ui,sans-serif;color:var(--muted)}
+th:first-child,td:first-child{text-align:left}
+caption{color:var(--muted);font-size:12px;text-align:left}
+.stat{font-size:28px;letter-spacing:-1px;font-weight:620;font-variant-numeric:tabular-nums}
+.emph{color:var(--gold)}.danger{color:var(--salmon)}.quiet{color:var(--muted);font-size:13px}
+.chip{font-weight:600;font-size:12px;color:var(--gold);padding:4px 9px;background:#382f25;border-radius:6px}
+#tiplabel{display:block;margin-top:12px;color:var(--muted);font-size:13px}select{margin-top:6px;width:100%;min-width:0}
+section p{margin-top:8px}summary{cursor:pointer;font-weight:580;color:var(--text)}details,footer{margin-top:16px}details p{max-width:105ch;margin-top:8px}
+@media(max-width:920px){body{padding:15px 17px}main{grid-template-columns:minmax(0,1fr)}aside{grid-template-columns:1fr 1fr}#wide{max-height:none}}
+@media(max-width:690px){body{padding:12px}article,section{padding:13px}aside{grid-template-columns:1fr}.choice{gap:5px}button{padding:7px 8px;font-size:13px}h2{font-size:16px}#desc{min-height:0}#close{min-height:141px}#wide{min-height:190px}.stat{font-size:24px}#stepbar{position:sticky;top:0;padding:7px 0;background:var(--tint)}}
+@media print{body{max-width:1100px;padding:0}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}button{display:none}nav{display:none}main{display:grid;grid-template-columns:1.35fr 1fr}article,section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div><small>Blackhat &nbsp; / &nbsp; D3-02 &nbsp; / &nbsp; W395HDC001-A</small><h1>Inserting the display cable</h1></div>
+<nav><a href="fit.html#exploded">3D assembly ↗</a><a href="fit.html#jig">Locator ↗</a><a href="window.html">Window check ↗</a></nav></header>
+<main>
+<article>
+<div class="row"><h2>From the right side of the board</h2><span class="chip">Proposed dry fit</span></div>
+<svg id="wide" viewBox="0 0 710 380" role="img" aria-label="Side projection across the PCB. The display pivots around a rolling flex bend."></svg>
+<div id="stepbar">
+<div class="choice">
+<button data-step="0">1 &nbsp; Align</button><button data-step="120">2 &nbsp; Latch</button><button data-step="200">3 &nbsp; Fold</button><button data-step="360">4 &nbsp; Seat</button>
+<button data-step="-1" class="alert">Flat check</button>
+</div>
+<input type="range" min="0" max="360" step="1" value="0" id="scrub" aria-label="Advance from alignment to seated position">
+<div class="row"><span class="quiet">6 mm approach</span><output id="readout"></output><span class="quiet">Seated</span></div></div>
+<h2 id="stage" aria-live="polite"></h2><p id="desc"></p>
+<hr>
+<p class="quiet" id="access"></p>
+</article>
+<aside>
+<section>
+<div class="row"><h2>Under the tip</h2><small>J801 &nbsp; / &nbsp; mm</small></div>
+<svg id="close" viewBox="0 0 456 194" role="img" aria-label="Magnified section through the tip, its stiffener and nearby capacitors. Vertical scale exaggerated."></svg>
+<label for="tip" id="tiplabel">Tip thickness at the assumed 1.36 mm contact level</label>
+<select id="tip">
+<option value="0.30">0.30 mm · nominal</option>
+<option value="0.33" selected>0.33 mm · thick limit</option>
+<option value="0.27">0.27 mm · thin limit</option>
+</select>
+<table><thead><tr><th>Part</th><th>Height</th><th>Shown gap</th><th>Minimum</th></tr></thead><tbody id="gaps"></tbody></table>
+<div class="row"><span class="quiet">Smallest gap over one full stroke</span><span class="stat emph" id="gap"></span></div>
+<p id="sensitivity"></p>
+</section>
+<section>
+<h2>Before trying this</h2>
+<p>Remove power and leave the bays empty. Use a flexible gauge with dummy glass first. Confirm the contact face, latch motion, tip height, free cable length and allowable bend with the actual parts.</p>
+<p>Keep fingers and tools off the flex. Stop if it rubs, twists or needs force. The assumed path has a 1.395 mm neutral radius and 27.43 mm of free length including the stiffener.</p>
+</section>
+</aside>
+</main>
+<details><summary>What was checked and what still needs a sample</summary>
+<p>The side view projects features across the tray width. The board edge, J801, switch and limiting packages are shown. Copper, joints, contacts, latch travel, fingers and the fixture are omitted from the drawing. The face stripe identifies the viewing side. All clearances in the table refer to the cable.</p>
+<p>The 6 mm approach at 60° uses 121 positions. The 120° roll to the supports uses another 2,400. The minimum tray separation from U701 is 0.50 mm, from J801 is 1.15 mm, from the J4 envelope is 1.53 mm and from the power switch is 1.75 mm. A conservative bound for motion between samples is 0.036 mm. The eight intended support contacts are excluded from these clearances.</p>
+<p>The cable section assumes a 0.12 mm film and a 6 mm stiffener. Package heights include 0.10 mm for solder. Additional droop, board bow or contact-height error consumes the shown clearance directly. This model imposes the fold. It cannot predict how the flex will spring, buckle or age. Obtain the exact drawing and inspect the first assembly before release.</p>
+</details>
+<footer><span>Engineering review · unpowered trial</span><a href="https://jlcpcb.com/partdetail/JUSHUO-AFC07_S30ECA00/C262645">J801 · Jushuo AFC07-S30ECA-00 ↗</a></footer>
+<script>
+'use strict';
+const ref = {
+  tipX:93.975, radius:1.395, run:22.82, lip:.23, panel:78.98,
+  back:.94, face:1.16, height:1.36, web:.12, stiff:6, open:6,
+  power:[117.8,120.7,-2.6246,.3754], usb:[106.6,121.4,-9.3246,.2254], socket:[91.455,96.655,0,2],
+  caps:[['C501',98.375,99.075,.80],['C553',99.475,100.175,.80],['C502',101.05,102.95,.90]]
+};
+const rad = a => a * Math.PI / 180;
+function fold(deg, slide) {
+  const r=ref.radius, a=rad(deg), c=Math.cos(a),s=Math.sin(a);
+  const start=ref.tipX+slide, root=start+ref.run+r*(Math.PI-a), z=ref.height-ref.web/2;
+  const arc=t=>[root+r*Math.sin(t),z+r*(1-Math.cos(t))];
+  const [px,pz]=arc(a);
+  const panel=(x,y)=>[px+c*(ref.lip+x)+s*y,pz+s*(ref.lip+x)-c*y];
+  const strip=[[start,z],...Array.from({length:121},(_,i)=>arc(a*i/120)),panel(0,0)];
+  const tray=[panel(0,-ref.back),panel(ref.panel,-ref.back),panel(ref.panel,ref.face),panel(0,ref.face)];
+  return {deg,slide,start,root,strip,tray,panel,axes:[[1,0],[0,1],[c,s],[s,-c]]};
+}
+function separation(f, box) {
+  const [x0,x1,z0,z1]=box;
+  const proj=(arr,a,b)=>arr.map(([x,z])=>x*a+z*b);
+  return Math.max(...f.axes.map(([a,b])=>{
+    const t=proj(f.tray,a,b),p=proj([[x0,z0],[x0,z1],[x1,z0],[x1,z1]],a,b);
+    return Math.max(Math.min(...t)-Math.max(...p),Math.min(...p)-Math.max(...t));
+  }));
+}
+function phase(step) {
+  if(step<0)return fold(0,0);
+  return fold(60+Math.max(0,step-120)*.5,Math.max(0,120-step)*.05);
+}
+function localGaps(f, underside, thickness, caps=ref.caps) {
+  return caps.map(([name,x0,x1,h])=>{
+    const under=f.start<=x1 && f.start+ref.stiff>=x0;
+    const visible=f.start<=x1;
+    const gap=visible?underside+(under?0:thickness-ref.web)-h:null;
+    return {name,x0,x1,h,gap,under,worst:underside-h};
+  });
+}
+
+const $=key=>document.getElementById(key);
+const aqua='#5adccb', muted='#a5bdcf', white='#edf6ff',gold='#ffcb80', amber='#bd771d',red='#ff9385',grey='#748ca1',quiet='#193044', board='#15786f', pink='#d78286';
+const fnum=(v,d=2)=>v.toFixed(d);
+function drawStep(i) {
+ const stroke=phase(i),t=Number($('tip').value), u=ref.height-t;
+ const flat=i<0, latch=i===120,end=i===360,angle=stroke.deg;
+ const danger=separation(stroke,ref.usb)<0.1;
+ let desc,stage;
+ if(flat){
+   stage='Flat approach leaves almost no tolerance';
+   desc='A conservative rectangular envelope leaves only 0.008 mm beside J4. The detailed connector shape has 2.34 mm clearance in this position. Use the tilted path until the real connector, cable and switch have been checked.';
+ }else if(i<120){
+   stage='1  ·  Align at 60°';
+   desc='The viewing face points out to the right. With the covers off and the latch fully open, guide the reinforced end straight into J801 from the right. The contact side faces up.';
+ }else if(latch){
+   stage='2  ·  Check insertion and lock';
+   desc='Keep the tray tilted. Verify both corners of the tip have reached the stop evenly. Close the slide lock without loading the cable. Confirm the real travel and finger clearance.';
+ }else if(!end){
+   stage='3  ·  Roll the tray toward the board';
+   desc='Support the tray and move the bend toward the case. Keep the stiffener flat and the cable untwisted. The drawing keeps the arc length plus straight runs constant.';
+ }else{
+   stage='4  ·  Seat on all eight supports';
+   desc='Check the bend and centre the tray in the removable locator. Lift the tool clear before fitting the seals and covers. Verify all four edges of the lit area separately.';
+ }
+ $('stage').textContent=stage;$('stage').className=danger?'danger':'';
+ $('desc').textContent=desc;
+ $('scrub').value=Math.max(0,i);
+ $('scrub').setAttribute('aria-valuetext',stage);
+ $('readout').textContent=fnum(angle,angle%1===0?0:1)+'°  ·  '+fnum(stroke.slide)+' mm to stop';
+ $('readout').style.color=danger?red:aqua;
+ $('access').textContent='Allow at least 48 mm to the right of the bare board and 82 mm above the front seating plane for the nominal sweep, plus space for the fixture and hands. The 0° comparison needs 81 mm to the right with the tip seated.';
+ for(const n of document.querySelectorAll('[data-step]'))n.setAttribute('aria-pressed',Number(n.dataset.step)===i);
+ const gaps=localGaps(stroke,u,t);
+ const min=Math.min(...gaps.map(q=>q.worst));
+ $('gaps').innerHTML=gaps.map(q=>'<tr><td>'+q.name+'</td><td>'+fnum(q.h)+'</td><td class="'+(q.under?'emph':'')+'">'+(q.gap===null?'—':fnum(q.gap))+'</td><td>'+fnum(q.worst)+'</td></tr>').join('');
+ $('gap').textContent=fnum(min)+' mm';
+ $('sensitivity').textContent='At C502, another '+fnum(min)+' mm of sag or height error would use the entire gap. C501 and C553 stay under the stiffener when seated. Check board bow and the actual cable thickness.';
+ const svg=(key,X,Z)=>{
+   let list=[];
+   const pt=([x,z])=>[X(x),Z(z)].map(v=>fnum(v,3)).join(',');
+   const tag=(name,attr,text='')=>list.push('<'+name+' '+Object.entries(attr).map(([k,v])=>k+'="'+v+'"').join(' ')+'>'+text+'</'+name+'>');
+   const rect=(x0,x1,z0,z1,col,r=0)=>tag('rect',{x:X(x0),y:Z(z1),width:X(x1)-X(x0),height:Z(z0)-Z(z1),fill:col,rx:r});
+   const shape=(pts,col)=>tag('polygon',{points:pts.map(pt).join(' '),fill:col});
+   const line=(pts,col,width=1,dash='none')=>tag('polyline',{points:pts.map(pt).join(' '),stroke:col,'stroke-width':width,'stroke-dasharray':dash,'stroke-linejoin':'round',fill:'none'});
+   const text=(x,z,s,col=muted,size=14,align='middle',bold=500)=>tag('text',{x:X(x),y:Z(z),fill:col,'text-anchor':align,'font-size':size,'font-weight':bold,'font-family':'system-ui,sans-serif'},s);
+   const circle=(x,z,r,c)=>tag('circle',{cx:X(x),cy:Z(z),r,fill:c});
+   const draw=()=>{$(key).innerHTML=list.join('\n')};
+   return {rect,shape,line,text,circle,draw};
+ };
+ {
+  const S=flat?3.40:3.97, A=svg('wide',x=>35+(x-20)*S,z=>342-z*S);
+  for(let x=30;x<=(flat?210:180);x+=10) A.line([[x,-1],[x,85]],quiet,.8);
+  for(let z=0;z<=80;z+=10) A.line([[30,z],[flat?210:180,z]],quiet,.8);
+  A.line([[116.565,4.09],[37.585,4.09]],aqua,4,'5 5');
+  A.rect(30,120,-1.58,0,board);
+  for(const [x,X] of [[38.175,39.525],[39.3,44.5],[54,66.2],[85.65,92.95],[114.525,115.875]]) A.rect(x,X,0,3.15,'#2a8574');
+  A.rect(40.8,52.80,0,2.65,grey);
+  A.rect(...ref.socket,grey);
+  for(const {x0,x1,h} of gaps) A.rect(x0,x1,0,h,pink);
+  if(flat) A.rect(106.6,121.4,-1.5,.2254,red);
+  A.rect(...ref.power,'#b08db4');
+  A.line(stroke.strip,gold,2.2);
+  A.shape(stroke.tray,'#dae5ec');
+  A.line([stroke.panel(5.60,1.16),stroke.panel(77.53,1.16)],aqua,3.4);
+  A.line([[93.975,-2],[93.975,-5.2],[86,-5.2]],gold,1.35);
+  A.text(84,-6.8,'J801',gold,15,'end',650);
+  A.text(32,-6.8,'PCB',aqua,15,'start',600);
+  A.line([[119.25,-2.7],[119.25,-5.2],[125,-5.2]],muted,1.35);
+  A.text(126.5,-6.8,'Power',muted,15,'start',620);
+  if(flat||angle<=94){
+    A.text(33,74,flat?'Flat check at 0°':'Approach at '+fnum(angle,angle%1?1:0)+'°',flat?red:white,20,'start',650);
+    A.text(33,67,flat?'0.008 mm to the J4 envelope':'Face angled outward',flat?red:aqua,16,'start');
+  }else{
+    A.text(178,74,end?'Seated':'Roll to '+fnum(angle,angle%1?1:0)+'°',white,20,'end',650);
+    A.text(178,67,end?'Face up':'Face turning up',aqua,16,'end');
+  }
+  if(flat){
+   A.circle(121.40,.4,9,red); A.line([[121.4,1.8],[131,31],[155,31]],red,2);
+   A.text(132,35,'J4 envelope',red,17,'start',640);
+  }else{
+   const [p,z]=stroke.panel(42,1.16), [q,b]=stroke.panel(42,9.0);
+   A.line([[p,z],[q,b]],aqua,1.5);
+   A.circle(p,z,2.5,aqua);
+   A.text(q+(angle<133?1.2:0),b+(angle<120?-.8:1.5),'Face',aqua,15,angle<143?'start':'middle',640);
+   A.line([[100,3],[100,12.9],[85,12.9]],gold,1.15);
+   A.text(83.2,11.4,'Tip',gold,15,'end',620);
+  }
+  A.draw();
+ }
+ {
+  const B=svg('close',x=>16+(x-90.75)*26.5,z=>157-z*60);
+  B.rect(90.27,106.40,-.22,0,board);
+  B.rect(91.455,96.655,0,.84,grey,2);
+  B.rect(91.455,92.425,.68,1.85,grey,2);
+  B.rect(91.455,96.655,1.73,2,grey,2);
+  B.rect(93.975,95.195,1.36,1.73,gold,2);
+  B.text(93.95,.335,'J801','#061622',14,'middle',660);
+  B.line([[93.975,1.14],[93.975,2.26]],amber,1.3,'3 3');
+  B.text(93.975,2.40,'Stop',muted,14);
+  B.rect(stroke.start,106.35,1.24,1.36,gold);
+  B.rect(stroke.start,stroke.start+6,u,1.24,'#7e9def');
+  B.rect(stroke.start,stroke.start+3,1.334,1.36,'#fce5b0');
+  B.line([[stroke.start+3,1.37],[stroke.start+3,1.675],[99.7,1.675]],'#92aeff',1.6);
+  B.text(99.72,1.86,'6 mm stiffener','#a5baff',14,'start',620);
+  for(const {name,x0,x1,h,under,gap} of gaps) {
+    B.rect(x0,x1,0,.1,'#7f868f');
+    B.rect(x0,x1,.1,h,pink,1);
+    const x=(x0+x1)/2;
+    B.text(x+(name==='C553'?.21:name==='C501'?-.26:0),-.48,name,muted,12);
+    if(gap!==null){
+      const top=h+gap;
+      B.line([[x-.13,top],[x+.13,top],[x,top],[x,h],[x-.13,h],[x+.13,h]],under?gold:aqua,1.5);
+      if(name==='C502'){
+        const mid=(top+h)/2;
+        B.line([[x+.15,mid],[103.35,mid]],under?gold:aqua,1.25);
+        B.text(103.55,mid-.068,fnum(gap),under?gold:aqua,14,'start',660);
+      }
+    }
+  }
+  B.text(106,2.40,'Height exaggerated',muted,12,'end');
+  B.draw();
+ }
+}
+let current=0;
+$('scrub').addEventListener('input',e=>drawStep(current=Number(e.target.value)));
+$('tip').addEventListener('change',()=>drawStep(current));
+for(const b of document.querySelectorAll('[data-step]'))b.addEventListener('click',()=>drawStep(current=Number(b.dataset.step)));
+drawStep(current);
+
+</script>
+</body>
+</html>

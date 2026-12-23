@@ -1,7 +1,6 @@
-"""Prepare one D3-01 assembly from independent, unmodified KiCad exports."""
+"""Prepare one D3-02 assembly from independent, unmodified KiCad exports."""
 
 import argparse
-import csv
 import hashlib
 import json
 import math
@@ -9,6 +8,7 @@ import tempfile
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
+from bill import emit, read as rows
 import processor
 from stencil import PASTE, POST_REFLOW, STAKES, parse, prepare, read_drills, require
 
@@ -24,21 +24,10 @@ BODY_OFFSET = {
     "J101": (1.14, 0),
     "PWR_BUTTON1": (-1.25, 0),
     "J301": (0, -4.60),
+    "J801": (-0.54, 0),
 }
 for led in range(15, 23):
     BODY_OFFSET[f"D{led}"] = (0, -0.085 if led <= 18 else 0.085)
-
-
-def rows(path):
-    with path.open(newline="", encoding="utf-8-sig") as stream:
-        return list(csv.DictReader(stream))
-
-
-def emit(path, items):
-    with path.open("w", newline="", encoding="utf-8") as stream:
-        out = csv.DictWriter(stream, fieldnames=list(items[0]), lineterminator="\n")
-        out.writeheader()
-        out.writerows(items)
 
 
 def parts(bom):
@@ -60,10 +49,10 @@ def parts(bom):
         "Review DNP list",
     )
     expected_clock = {
-        **{ref: "LQG15HS6N8G02D" for ref in {"L302", "L303"}},
+        **{ref: "LQG15HN6N8G02D" for ref in {"L302", "L303"}},
         **{ref: "LQG15HS7N5G02D" for ref in LINKS},
-        "L306": "LQG15HS5N6B02D",
-        "L307": "LQG15HS5N6B02D",
+        "L306": "LQG15HS6N2B02D",
+        "L307": "LQG15HS6N2B02D",
         "C338": "GRM0335C1H4R0BA01D",
         "C339": "GRM0335C1H2R7BA01D",
         "C340": "GRM0335C1H3R9BA01D",
@@ -94,11 +83,23 @@ def variant_bom(bom, omitted):
     return sorted(result, key=lambda r: r["Population"] == "DNP")
 
 
+def lcd_position():
+    """DS801 is intentionally omitted from KiCad placement and stencil exports.
+
+    Check its installed pose and part number independently against IPC-2581.
+    The datum is the centre of the lit image. This row belongs only in
+    the after-reflow work instructions.
+    """
+    return dict(Ref="DS801", Val="W395HDC001-A", Package="W395HDC001-A",
+                PosX="75.000000", PosY="-71.500000", Rot="0.000000", Side="top")
+
+
 def check_positions(bill, positions, ipc):
+    positions = [*positions, lcd_position()]
     pos = {p["Ref"]: p for p in positions}
     require(
         len(positions) == len(pos) and pos.keys() == bill.keys(),
-        "Position CSV needs every BOM reference exactly once, including DNP",
+        "Position CSV needs every BOM reference except DS801 exactly once, including DNP",
     )
     data = ET.parse(ipc)
     refs = set()
@@ -131,9 +132,11 @@ def check_positions(bill, positions, ipc):
                 f"Package mismatch {k}",
             )
             require(
-                p["Val"] == chars.get("Value")
+                p["Val"] == row["Value"] == chars.get("Value")
+                and "LCSC" in chars
                 and all(
-                    chars.get(field) == row[field] for field in ("MPN", "Manufacturer")
+                    chars.get(field, "") == row[field]
+                    for field in ("MPN", "Manufacturer", "Voltage", "Dielectric", "Tolerance", "LCSC")
                 ),
                 f"Value or order code mismatch {k}",
             )
@@ -200,6 +203,37 @@ def check_origins(source, side, positions):
         require(math.dist(centre, expected) < 0.001, f"Wrong paste origin at {k}")
 
 
+def export_assembly(dest, variant, placed):
+    """Use the same absolute KiCad datum and rotations on both sides."""
+    cpl = [
+        {"Designator": p["Ref"], "Mid X": p["PosX"], "Mid Y": p["PosY"],
+         "Rotation": p["Rot"], "Layer": p["Side"]}
+        for p in placed
+    ]
+    bill, seen = [], set()
+    for row in variant:
+        if row["Population"] != "Fit":
+            continue
+        refs = [k for k in row["References"].split() if k not in POST_REFLOW]
+        if not refs:
+            continue
+        require(not seen.intersection(refs), f"Duplicate JLC designators {refs}")
+        seen.update(refs)
+        bill.append({
+            "Comment": row["Value"],
+            "Designator": ",".join(refs),
+            "Footprint": row["Footprint"].split(":")[-1],
+            "Quantity": len(refs),
+            "LCSC Part #": row["LCSC"],
+            "Manufacturer": row["Manufacturer"],
+            "MPN": row["MPN"],
+        })
+    require(len(cpl) == len(seen) and {r["Designator"] for r in cpl} == seen,
+            "JLC BOM and placements disagree")
+    emit(dest / "jlc-bom.csv", bill)
+    emit(dest / "jlc-cpl.csv", cpl)
+
+
 def build(root, csv_path, ipc_path, build_name, output):
     require(
         not output.exists(), f"Choose a fresh output folder, {output} already exists"
@@ -211,7 +245,7 @@ def build(root, csv_path, ipc_path, build_name, output):
     omitted = DEFAULT_DNP | BUILDS[build_name]
     placed = []
     secondary = []
-    for p in positions:
+    for p in [*positions, lcd_position()]:
         k = p["Ref"]
         if k in omitted:
             continue
@@ -224,7 +258,8 @@ def build(root, csv_path, ipc_path, build_name, output):
                     record,
                     Operation=f"Solder {TAB_JOINTS[k]} shield tabs"
                     if k in TAB_JOINTS
-                    else "Fit after reflow",
+                    else "Verify flex orientation, mate to J801 unpowered and align the lit image to this centre before bonding"
+                    if k == "DS801" else "Fit after reflow",
                 )
             )
     require(
@@ -245,6 +280,7 @@ def build(root, csv_path, ipc_path, build_name, output):
         "status": "Engineering evaluation. Hardware qualification pending.",
         "dnp": sorted(omitted),
         "smt": len(placed),
+        "smt_without_lcsc": sorted(p["Ref"] for p in placed if not byref[p["Ref"]]["LCSC"]),
         "after_reflow": sorted(POST_REFLOW),
         "shield_tabs": TAB_JOINTS,
     }
@@ -272,7 +308,9 @@ def build(root, csv_path, ipc_path, build_name, output):
     with tempfile.TemporaryDirectory(dir=output.parent) as tmp:
         dest = Path(tmp) / build_name
         dest.mkdir()
-        emit(dest / "bom.csv", variant_bom(bom, omitted))
+        variant = variant_bom(bom, omitted)
+        emit(dest / "bom.csv", variant)
+        export_assembly(dest, variant, placed)
         emit(dest / "place.csv", placed)
         emit(dest / "secondary.csv", secondary)
         emit(dest / "fiducials.csv", marks)

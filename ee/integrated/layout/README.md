@@ -1,4 +1,4 @@
-# D3-01 board review
+# D3-02 board review
 
 Open the [KiCad 10 project](../blackpants.kicad_pro) or inspect the
 [front](top.svg), [rear](bottom.svg) and [assembled STEP](../blackpants.step).
@@ -29,15 +29,15 @@ insulators are FR-4, with nominal loss tangent 0.02.
 | In6.Cu | Ground reference | 15.24 | 73.66 prepreg | 4.0 |
 | B.Cu | Rear signals, ground and local supplies | 40.64 | — | — |
 
-All 1,366 routed vias are plated through from F.Cu to B.Cu. Plated
+All 1,372 routed vias are plated through from F.Cu to B.Cu. Plated
 component holes and thermal barrels in footprints are separate.
 
 | Via land / drill, mm | Count |
 | --- | ---: |
-| 0.35 / 0.15 | 962 |
-| 0.40 / 0.20 | 284 |
+| 0.35 / 0.15 | 969 |
+| 0.40 / 0.20 | 281 |
 | 0.45 / 0.25 | 8 |
-| 0.50 / 0.30 | 112 |
+| 0.50 / 0.30 | 114 |
 
 The board shop accepted 0.35/0.15 mm geometry. Confirm that this
 also covers plating and registration through the proposed eight-layer
@@ -66,7 +66,11 @@ distance to such a barrel is 2.602 mm at AH22. This is a continuity
 screen. It does not estimate loop inductance or simulate etching.
 
 The five CPU-L and nine CPU-B vias near U201 share current in two
-small In5 pours as well as the existing feeds. C226.1 now reaches
+small In5 pours as well as the existing feeds. A 0.35 mm parallel
+trace on In2 links two CPU-L barrels at the load. Seven 0.30 mm
+drilled vias at L501 bring current into the board. See the
+[before and after views of all three regulator outputs](core-feeds.svg).
+C226.1 now reaches
 the upper CPU-B via on the front. A new SYS via sits on the M15
 escape, outside C226's lands. Six 0.30 mm drilled vias connect the
 L502 output. A separate 55 mm² area of B.Cu links the SYS vias at
@@ -80,14 +84,18 @@ a 0.06 mm inward offset and removal of the drills. It also checks a
 connections, independent of the actual etching allowance. See the
 [load and temperature estimates](../capture/power.md#current-sharing-at-u201).
 
-U302.7 and L301.1 share a straight, 1.82 mm centre-to-centre
-connection. The front switch copper is 0.42 mm wide under the
-IC pad and flares at 45° to meet the inductor land. It covers
-2.14 mm² including the two pads. The closest adjacent pad is
-0.14 mm away. A resistive sheet estimate at 85 °C with 40.64 µm
-copper gives 1.32 mΩ between the contact regions, about 17 mW
-at 3.60 A RMS. This term excludes leads, solder, winding and
-switching losses. See the [inductor calculations](../capture/bypass.md#inductors-and-switch-current).
+The switch-node figures use the R1.1 positive copper plots and
+[resistive sheet model](dc_sheet.py). The electrodes span 64% of each
+land dimension. At 85 °C with 40.64 µm copper, the 0.020 mm mesh gives
+the following results. The 0.025 mm mesh differs by less than 0.002 mΩ.
+
+| Pins | Length, mm | Widths, mm | Copper with pads, mm² | Closest other net, mm | mΩ | mW at nominal RMS current |
+| --- | ---: | --- | ---: | ---: | ---: | ---: |
+| U302.7 to L301.1 | 1.82 | 0.30 to 0.56 | 2.095 | 0.140 | 0.925 | 12.0 at 3.596 A |
+| U7.7 to L902.1 | 1.42 | 0.295 to 0.62 | 1.942 | 0.1505 | 1.067 | 1.42 at 1.154 A |
+
+Both paths are straight. These figures exclude lead, solder, winding
+and switching losses. See the [inductor calculations](../capture/bypass.md#inductors-and-switch-current).
 
 ## Impedance
 
@@ -143,8 +151,10 @@ processor and memory vendor review and qualify the complete channel.
   The unused-branch columns record the open length for each plug
   orientation. Verify both orientations with a USB eye test. Each
   other pair differs by less than 0.001 mm. Each DSI leg has one through via
-  between the rear SoC and the front display connector. Data is
-  3.006 mm longer than clock, below the 4.064 mm reference difference.
+  between the rear SoC and the front display connector. Clock and D1
+  measure 34.807 mm. D0 measures 37.682 mm. The 2.876 mm span is below
+  the 4.064 mm carrier reference limit. The lengths exclude the FPC
+  and panel routing. Confirm the complete timing budget at operating speed.
 * [Spacing](pair-spacing.csv) compares the traces and via lands of
   22 USB and display nets to unrelated signal and supply tracks and
   vias. It excludes each partner, ground, component pads and zones.
@@ -154,7 +164,7 @@ processor and memory vendor review and qualify the complete channel.
   The two display data lanes now clear one another by at least
   0.402 mm. At U201 the D0 pair leaves on the outer side of A24
   with both traces 0.095 mm wide. The two vias change layers at
-  Y = 69.53 mm and lie within 0.631 mm of a ground via.
+  Y = 69.55 and 69.95 mm and lie within 0.621 mm of a ground via.
   **D1N still passes close to CKP under U201.** The minimum gap
   between the tracks is 0.174 mm. They spend 0.857 mm and 0.454 mm
   respectively below 0.381 mm. The D1N to CKN trace gap now reaches
@@ -170,16 +180,16 @@ processor and memory vendor review and qualify the complete channel.
   six paths run to J105 through a protection pad on the final
   segment. The clock reaches R203 after 2.812 mm on B.Cu. Each
   signal uses two through vias and turns by at most 45°. Including
-  the barrels, board lengths are 81.681 to 84.038 mm. CMD has the
-  largest difference from CLK at 1.798 mm, inside the 12.7 mm
+  the barrels, board lengths are 81.267 to 84.038 mm. CMD has the
+  largest difference from CLK at 2.771 mm, inside the 12.7 mm
   limit in the [A523 PCB guide, page 13](<../../../docs/a523/A523_hwref/设计指南/硬件设计指南/A523 PCB设计指南-V1.1.pdf>).
   The [measurement](verify_sdcard.py) excludes package delay,
   resistor body, card contacts and pull-up branches. The longest
   branch is 1.73 mm. Front trace gaps within the bus are at least
   0.230 mm and 0.355 mm at the clock. Local rear escapes between
   balls and socket pads use smaller clearances. The nearest front
-  trace passes 0.58 mm outside the rear L902 courtyard in plan
-  view. CLK has 1.466 mm here.
+  trace passes 0.630 mm outside the rear L902 courtyard in plan
+  view. CLK has 1.513 mm here.
 * [SDIO](sdio.csv) uses In2 with In1 and a dedicated In3 ground
   region on either side. The clock has a separate guard. The six
   paths each measure 37.753 mm to the precision of the layout model.
@@ -210,8 +220,14 @@ The clock escapes at a 0.200 mm centre spacing, then opens out
 to 0.300 mm. Both D1 traces use 0.0875 mm on the 0.250 mm pitch
 diagonals outside the ball field. The [artwork checks](test_launch.py)
 cover the pad mapping, nominal sections, clearances and transition.
-Only the clock and D1 breakout changed in this trial. The meanders,
-all via locations and total pair lengths stayed fixed.
+The W395HDC001-A version retains this breakout at the balls. The
+tracks then change sides in three staggered groups. D0 crosses at
+X = 68.06 and 68.64 mm, D1 at X = 71.45 mm and clock at X = 75.41 mm.
+Each pair returns to the nominal 0.300 mm pitch on the front. The short
+rear D0P tuning section and front bends compensate length differences.
+All six tracks reach the top-contact J801 on the front. The surrounding
+ground pins have short connections to In1. Inspect the panel tail and
+connector contact face against the [wiring table](../capture/display.md).
 
 [Local field results](dsi-launch.csv) use the [rear copper and lands](dsi_launch.py)
 over solid In6 ground. The [electrostatic model](surface_field.py)
@@ -223,7 +239,7 @@ the actual mask, air gap, solder balls or package substrate.
 
 The last column is the magnitude of the mutual capacitance cross term
 for opposite unit excursions on each pair. In a 2.4 mm square window
-with a 5 µm step and air above the board, the previous routing gave
+with a 5 µm step and air above the board, the earlier breakout trial gave
 3.07 fF. The changed routing gives 2.66 fF. With a cover permittivity of
 2 the corresponding results are 5.42 and 4.64 fF. A shifted grid and
 a larger window retain the same trend. The calculation omits inductive
@@ -233,27 +249,32 @@ spacing exception with the actual stack, package and panel. See
 
 ## Bypass capacitors
 
-The [review of 131 shunt capacitors](decoupling-review.md) compares
+The [review of 141 shunt capacitors](decoupling-review.md) compares
 distance to the nearest IC land with the actual approach to a via or
-another pad. It includes the two new SYS and CPU-B vias near C212 and
-C224, plus the remaining long AVCC connections.
+another pad. C284 now feeds W6 and W7 through a local AVCC via. C804
+connects to J801.22 in 1.60 mm. C401 and C402 share a nearby ground
+via with 0.61 mm of surface travel each.
+
+The [display feeds](display-supply.svg) are separate on both the schematic
+and PCB. [The regulator comparison](supply-comparison.svg) shows where
+the long 3.3 V run was widened to 0.95 mm and the two unused branches
+were removed. See [the DC sheet model](dc_sheet.py) and the
+[reproduction steps](../capture/README.md#repeat-the-checks).
 
 ## Surface ground
 
 A [ground access check](ground-access.csv) follows connected outer
-copper to the nearest plated ground barrel. Each face has 744 such
-connections, including component holes. All 31 separate front and
-40 rear ground regions reach one or more barrels. A 21.7 mm² area
-on the front near U201 has 11 ground vias. Opening the SYS loop at
-C206 reconnected a 1.30 mm² area to the main front pour. The internal
+copper to the nearest plated ground barrel. Each face has 757 such
+connections, including component holes. All 27 separate front and
+41 rear ground regions reach one or more barrels. The internal
 references remain In1 and In6.
 
-| Window | Longest surface path before stitching | D3-01 |
+| Window | Longest surface path before stitching | D3-02 |
 | --- | ---: | ---: |
 | Front | 64.77 mm | 13.94 mm |
 | Rear | 49.18 mm | 13.91 mm |
 | DQ8 to DQ11 on the front | 15.59 mm | 6.07 mm |
-| Display on the rear | 15.50 mm | 8.84 mm |
+| Display on the rear | 15.50 mm | 8.79 mm |
 
 The earlier ground review added 32 ground vias. It also shifted the straight rear COL_1
 trace and its two vias 0.25 mm toward COL_2 to remove a long 0.29 mm wide
@@ -267,6 +288,56 @@ Digitization and direction rounding affect the result. A few percent
 difference is possible even in straight open areas. These figures help
 find long fingers of copper. They do not measure return current,
 resonance or immunity to interference.
+
+## Silkscreen
+
+The [front](top.svg) and [rear](bottom.svg) drawings combine the
+positive outer copper, solder mask, plated and non-plated drills and
+plotted legend. All 39 front and 79 rear text items appear in the
+print. The eight unlabelled front strokes mark the keyboard corners.
+The nearest text-to-mask separations are 0.291 and 0.255 mm. The
+smallest text-to-other-ink gaps are 0.234 and 0.227 mm respectively.
+Footprint outlines get as close as 0.10 mm to the mask. Review print
+registration and line width with the assembler. Check J801 pin 1, the
+two bay polarities and both fuse markings on the actual build.
+
+## R1.1 verification
+
+The independent plot check reconstructed eight layers, 1,466 plated
+drills and 663 named copper groups, including N/C. It found no cross-net
+short, split net or extra island. The PCB contains 4,910 routed segments.
+The 753 grounded plated holes include 734 routed vias and 19 component
+holes. Both the standard and single-rank stencil checks used the released
+layout.
+
+The [KiCad 10.0.9 report](drc.json) shows zero errors and zero unconnected
+items after zone refill. These warnings remain, including 11 existing exclusions.
+
+| PCB warning | Count | Review |
+| --- | ---: | --- |
+| Solder mask bridge | 199 | U14 shares each front mask opening across a dome's centre and outer contacts. Inspect the printed sheet and adhesive before bonding. |
+| Plated hole within courtyard | 31 | Keyboard contacts project under the cell holders. Nine were already excluded. Verify isolation and post clearance on the sample. |
+| Library footprint mismatch | 131 | Includes project-specific model, legend and copper changes. Two were already excluded. Compare the plotted lands before refreshing library parts. |
+| Starved thermal | 3 | U201 ground balls AA3, AA11 and W9 straddle pours. Check the spoke geometry with the fabricator. |
+
+The [keyboard check](test_contacts.py) compares the final front solder
+mask, copper and drills with the [71 contact assignments](key-matrix.csv).
+It verifies the exposed centre and both outer arcs at each position.
+Only the assigned row and column are visible. The closest via land
+is 0.158 mm outside the opening at the 4 key. At F4 the gap is 0.179 mm.
+Check the [four centres without plated holes](battery-and-models.md#four-changed-dome-centres)
+for feel and venting with the dome sheet fitted.
+
+On the combined ground plot each flagged ball retained at least
+three full paths, about 0.11 mm wide, to the grounded network.
+The check removed the pad centre and also inset the ground copper
+by 33.5 µm. A joined plot cannot establish solderability. The project
+disables checks for centring endpoints on vias and for tuning profile
+geometry. The 18 schematic comparison warnings are footprint filters.
+ERC reported six pin-type warnings on the hub’s unused port strap
+and the rail selections of U306. Review these alongside the assembly
+and bring-up instructions. None of these checks establishes functional
+operation.
 
 ## Repeat the inspection
 
@@ -285,13 +356,14 @@ python3 -B layout/processor_lands.py "$GERBER_JOB_DIR"
 python3 -B layout/verify_sdcard.py "$GERBER_JOB_DIR"
 python3 -B layout/verify_sdio.py "$GERBER_JOB_DIR"
 python3 -B layout/ground_access.py "$GERBER_JOB_DIR"
+python3 -B layout/bypass_paths.py "$GERBER_JOB_DIR"
 python3 -B layout/impedance.py
 export OPENBLAS_NUM_THREADS=1
 python3 -B layout/dsi_launch.py "$GERBER_JOB_DIR"
-(cd layout && python3 -B -m unittest test_pairs test_spacing test_planes test_impedance test_ground test_sdio test_launch test_sdcard test_lands test_core_paths test_bypass_paths)
+(cd layout && python3 -B -m unittest test_pairs test_spacing test_planes test_impedance test_ground test_sdio test_launch test_sdcard test_lands test_core_paths test_bypass_paths test_contacts)
 ```
 
 The September LPDDR4 baseline and migration programs in this directory
 describe a retired six-layer design. This includes `validate.py`,
 `ddr_frozen.py`, `validation.json`, `unconnected-nets.json` and
-`cross-section-estimates.json`. Keep those generators away from D3-01.
+`cross-section-estimates.json`. Keep those generators away from D3-02.

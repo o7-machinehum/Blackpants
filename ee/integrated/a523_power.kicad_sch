@@ -272,16 +272,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 53.34) (xy 48.26 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a503a9b8-d1fb-5f0f-b8c4-3fe4732bff6b")
-	)
-	(wire
-		(pts
 			(xy 55.88 33.02) (xy 48.26 33.02)
 		)
 		(stroke
@@ -299,16 +289,6 @@
 			(type default)
 		)
 		(uuid "bf5322d0-f990-5c79-84c7-fd1376933ab2")
-	)
-	(wire
-		(pts
-			(xy 116.84 162.56) (xy 129.54 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0fcaeb7-dd25-5f7a-a567-fbacdde84e76")
 	)
 	(wire
 		(pts
@@ -400,16 +380,6 @@
 		)
 		(uuid "25a7b621-3eb7-5616-a7f1-d0a6515a3b43")
 	)
-	(label "CHGLED_N"
-		(at 129.54 162.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2ebcf4ea-90cb-5617-b57e-d0d8635e42cd")
-	)
 	(label "PMU_SCL"
 		(at 180.34 109.22 180)
 		(effects
@@ -459,16 +429,6 @@
 			(justify left)
 		)
 		(uuid "6782c8c4-73b9-5df9-b5c9-aad3e8268038")
-	)
-	(label "CHGLED_N"
-		(at 48.26 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "69faa24e-ce83-5853-bc77-dfc62d75e090")
 	)
 	(label "PMIC_CC2"
 		(at 48.26 35.56 180)
@@ -841,17 +801,6 @@
 		)
 		(uuid "8cc1d65c-2ce0-5adc-8340-5ae611a7d0f3")
 	)
-	(hierarchical_label "CHGLED_N"
-		(shape bidirectional)
-		(at 116.84 162.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a16a8c69-ec92-513d-a557-df3a1fb325bb")
-	)
 	(hierarchical_label "PMU_SCL"
 		(shape bidirectional)
 		(at 40.64 177.8 180)
@@ -980,113 +929,103 @@
 		)
 		(pin "PMIC_USB_DM" bidirectional
 			(at 55.88 27.94 180)
-			(uuid "0aca742d-b015-4537-a725-9f66855ec471")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "0aca742d-b015-4537-a725-9f66855ec471")
 		)
 		(pin "PMIC_USB_DP" bidirectional
 			(at 55.88 30.48 180)
-			(uuid "d9c13092-d2ea-4512-b69d-131177e75576")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "d9c13092-d2ea-4512-b69d-131177e75576")
 		)
 		(pin "PMIC_CC1" bidirectional
 			(at 55.88 33.02 180)
-			(uuid "c41b360e-c6e0-4610-8749-2a557e78e21e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "c41b360e-c6e0-4610-8749-2a557e78e21e")
 		)
 		(pin "PMIC_CC2" bidirectional
 			(at 55.88 35.56 180)
-			(uuid "0da66b4f-ae37-4bda-8b71-6226b6fd34fa")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "0da66b4f-ae37-4bda-8b71-6226b6fd34fa")
 		)
 		(pin "PMU_SDA" bidirectional
 			(at 55.88 38.1 180)
-			(uuid "7685b4f3-6973-438f-a99a-f51db4d1c217")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "7685b4f3-6973-438f-a99a-f51db4d1c217")
 		)
 		(pin "PMU_SCL" bidirectional
 			(at 55.88 40.64 180)
-			(uuid "fc2c107f-061a-496b-b02b-0ed8bf64e4f7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "fc2c107f-061a-496b-b02b-0ed8bf64e4f7")
 		)
 		(pin "PWRON" bidirectional
 			(at 55.88 43.18 180)
-			(uuid "080750ed-27b6-40cb-b033-54e2daa3f996")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "080750ed-27b6-40cb-b033-54e2daa3f996")
 		)
 		(pin "BAT_TS" bidirectional
 			(at 55.88 45.72 180)
-			(uuid "56898d73-ac7a-4bc6-874a-74360329dc95")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "56898d73-ac7a-4bc6-874a-74360329dc95")
 		)
 		(pin "AP_RESET_N" bidirectional
 			(at 55.88 48.26 180)
-			(uuid "affdb693-5a3e-47d5-907b-bc9f2b325470")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
+			(uuid "affdb693-5a3e-47d5-907b-bc9f2b325470")
 		)
 		(pin "AP_NMI" bidirectional
 			(at 55.88 50.8 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
 			(uuid "a7146cd4-3f03-45e0-b497-6a908edb78eb")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "CHGLED_N" bidirectional
-			(at 55.88 53.34 180)
-			(uuid "60c2032e-d564-4d73-9ef9-936d8dd683d8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
 		)
 		(instances
 			(project "blackpants"

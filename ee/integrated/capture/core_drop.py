@@ -1,4 +1,4 @@
-"""D3-01 DC drop from the inductor lands to the processor, in mV.
+"""D3-02 DC drop from the inductor lands to the processor, in mV.
 
 Read the reduced 85 °C copper matrices in core_paths.csv. Each peak
 assumes a fixed total current on a single rail. The positive load may

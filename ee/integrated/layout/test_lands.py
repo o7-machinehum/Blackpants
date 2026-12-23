@@ -1,4 +1,4 @@
-"""Solder mask and ground continuity on the D3-01 A523 array."""
+"""Solder mask and ground continuity on the D3-02 A523 array."""
 
 import csv
 import io
@@ -53,7 +53,7 @@ class Aperture(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "lost its ground"):
             lands.check_ground(b.buffer(0.175), {"P13": ORIGIN}, [b])
 
-    @unittest.skipUnless(os.getenv("GERBER_JOB_DIR"), "Requires D3-01 X2 and drills")
+    @unittest.skipUnless(os.getenv("GERBER_JOB_DIR"), "Requires D3-02 X2 and drills")
     def test_retained_artwork(self):
         rows = lands.inspect(Path(os.environ["GERBER_JOB_DIR"]))
         self.assertEqual(len(rows), 522)

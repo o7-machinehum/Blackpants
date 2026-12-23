@@ -6,10 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / A523 ground connections")
-		(rev "D3-01")
+		(rev "D3-02")
 	
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523:A523"
@@ -14652,7 +14652,7 @@
 			)
 		)
 	
-		(property "MPN" "A523"
+		(property "MPN" "A523H00X0000"
 			(at 208.28 40.64 0)
 			(hide yes)
 			(effects
@@ -14662,6 +14662,15 @@
 			)
 		)
 		(property "Manufacturer" "Allwinner"
+			(at 208.28 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
 			(at 208.28 40.64 0)
 			(hide yes)
 			(effects
@@ -16311,7 +16320,7 @@
 			)
 		)
 	
-		(property "MPN" "A523"
+		(property "MPN" "A523H00X0000"
 			(at 76.2 142.24 0)
 			(hide yes)
 			(effects
@@ -16321,6 +16330,15 @@
 			)
 		)
 		(property "Manufacturer" "Allwinner"
+			(at 76.2 142.24 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
 			(at 76.2 142.24 0)
 			(hide yes)
 			(effects
@@ -18120,7 +18138,7 @@
 			)
 		)
 	
-		(property "MPN" "A523"
+		(property "MPN" "A523H00X0000"
 			(at 76.2 40.64 0)
 			(hide yes)
 			(effects
@@ -18130,6 +18148,15 @@
 			)
 		)
 		(property "Manufacturer" "Allwinner"
+			(at 76.2 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
 			(at 76.2 40.64 0)
 			(hide yes)
 			(effects

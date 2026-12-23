@@ -1,6 +1,6 @@
 """Measure access to ground barrels along the two outer copper layers.
 
-For D3-01 KiCad 10 positive X2 and plated drills. This is a geometry screen
+For D3-02 KiCad 10 positive X2 and plated drills. This is a geometry screen
 for narrow, single-ended fingers of ground and for large areas between keys.
 It cannot predict the impedance or the path taken by a signal's return.
 """

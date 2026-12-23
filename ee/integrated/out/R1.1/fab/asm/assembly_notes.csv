@@ -1,0 +1,17 @@
+Reference,Population,Schematic note
+BT1,Fit,Fit without a cell. Test with a current-limited emulator and check TH902 retention. Fit TH901 for PMIC monitoring.
+BT2,Fit,Fit without a cell. Test with a current-limited emulator and check TH903 retention. Check post clearance to the dome sheet.
+C701,DNP,DNP until RF matching on the final stack.
+C702,DNP,DNP until RF matching on the final stack.
+D701,DNP,Leave open until RF and ESD qualification. Check installed capacitance and matching.
+DS801,Fit,Install after reflow
+F1,Fit,Inspect for open circuit and rule out a downstream fault before replacing a blown fuse.
+F2,Fit,Inspect for open circuit and rule out a downstream fault before replacing a blown fuse.
+R5,DNP,DNP. Hub has an internal 1 MΩ bias resistor.
+R719,Fit,Zero-ohm link in the path from U701 RTS to the PG9 CTS input.
+TH901,Fit,"10 kΩ at 25 °C, B25/50 3450 K. Sleeve leads and thermally bond the insulated sensor to BT1. Verify TS thresholds before charging."
+TH902,Fit,Sleeve both leads and add strain relief. Thermally couple the insulated bead to BT1 without contacting either terminal. Verify the charging temperature window.
+TH903,Fit,Sleeve both leads and add strain relief. Thermally couple the insulated bead to BT2 without contacting either terminal. Verify the charging temperature window.
+U501,Fit,"Confirm A523 single-cell OTP settings, TS, rail sequence and USB input limits before use."
+U502,Fit,"Require A523 EN mode, 1.8 V RTCLDO always on and approved DCDC1 plus DCDC2 dual-phase startup. Verify settings before population."
+U701,Fit,Fit FCS950RACMD. Pin 1 is the top left land on the antenna side. Keep the center free of paste.

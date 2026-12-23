@@ -1,4 +1,4 @@
-"""Check the raster edges against a direct graph search and D3-01 plots."""
+"""Check the raster edges against a direct graph search and D3-02 plots."""
 
 import heapq
 import os
@@ -74,14 +74,14 @@ class Ground(unittest.TestCase):
         self.assertEqual(ga.connections(area, holes)[0], 2)
 
     @unittest.skipUnless(
-        os.getenv("GERBER_JOB_DIR"), "Requires D3-01 X2 and both drill files"
+        os.getenv("GERBER_JOB_DIR"), "Requires D3-02 X2 and both drill files"
     )
     def test_all_ground(self):
         rows = list(ga.measurements(ga.inspect(Path(os.environ["GERBER_JOB_DIR"]))))
         self.assertEqual(len(rows), 6)
         for row in rows:
-            self.assertEqual(row["face_regions"], 31 if row["layer"] == "F.Cu" else 40)
-            self.assertEqual(row["face_barrels"], 744)
+            self.assertEqual(row["face_regions"], 26 if row["layer"] == "F.Cu" else 40)
+            self.assertEqual(row["face_barrels"], 753)
             self.assertGreater(row["longest_mm"], 0)
             self.assertLess(
                 row["longest_mm"],

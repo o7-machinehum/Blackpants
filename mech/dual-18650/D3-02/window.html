@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blackhat · W395 window fit</title>
+<style>
+:root{color-scheme:dark;--paper:#0b1724;--layer:#112437;--field:#091929;--rule:#2b455b;--text:#eef6ff;--quiet:#acc2d5;--aqua:#57dbc7;--gold:#ffd088;--red:#ff8b88}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1376px;padding:22px 32px;background:var(--paper);color:var(--text);font:15px/1.5 system-ui,sans-serif}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(24px,3vw,36px);letter-spacing:-1.3px;line-height:1.22;font-weight:660}
+h2{font-size:17px;font-weight:610}
+h3,small{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:var(--aqua);font-weight:650}
+a{color:var(--aqua);text-decoration:none}a:hover{text-decoration:underline}
+p{color:var(--quiet)}button,input{color:inherit;background:var(--field);border:1px solid #39556c;border-radius:7px;padding:6px 9px;font:inherit}
+button,a,summary{cursor:pointer}button:hover{border-color:var(--aqua);background:#163842}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+button{font-size:13px;font-weight:570;padding:8px 12px}
+header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+header{margin-bottom:16px}header p{font-size:14px;margin-top:5px}nav{justify-content:flex-start}
+main{display:grid;grid-template-columns:minmax(278px,305px) minmax(340px,1fr) minmax(257px,309px);align-items:start;gap:16px}
+section,aside,article{border:1px solid var(--rule);background:var(--layer);border-radius:15px;overflow:hidden}
+section,aside{padding:16px 18px}article{padding:15px 17px}
+.annot{color:var(--quiet);font-size:13px}
+.group+.group,.line{border-top:1px solid var(--rule);padding-top:12px;margin-top:13px}
+.group p{margin-top:5px;line-height:1.35}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px 12px;margin-top:8px}
+label{display:flex;flex-direction:column;gap:3px;color:var(--quiet);font-size:13px}
+label input{font:500 15px/1.4 ui-monospace,monospace;color:var(--text);width:100%;min-width:0}
+input:invalid{border-color:var(--red)}input[type=range]{padding:0;margin:0;width:100%;accent-color:var(--aqua)}
+.range{display:grid;grid-template-columns:1fr 98px;column-gap:10px;align-items:center;margin-top:7px}
+.range span{grid-column:1/-1}
+#status{font-size:18px;font-weight:630;letter-spacing:-.35px}
+#status[data-mode=ok]{color:var(--aqua)}#status[data-mode=warn]{color:var(--gold)}#status[data-mode=bad]{color:var(--red)}
+#gap{font-size:31px;line-height:1.4;letter-spacing:-1.5px;font-weight:620;font-variant-numeric:tabular-nums}
+.output{display:grid;grid-template-columns:1fr auto;gap:5px;font-size:13px;color:var(--quiet);margin-top:9px}
+.output b{font:500 13px/1.5 ui-monospace,monospace;color:var(--text);text-align:right}
+.output b.bad{color:var(--red)}#advice{margin-top:9px;font-size:13px;line-height:1.44;color:var(--quiet)}
+svg{display:block;width:100%;border-radius:10px;background:#0a1927}
+#full{margin:11px auto;max-height:min(57vh,530px);aspect-ratio:1.03}
+#detail{margin:10px auto 2px;aspect-ratio:1.46;max-height:214px}
+.legend{display:flex;align-items:center;justify-content:center;font-size:12px;gap:8px 14px;color:var(--quiet);flex-wrap:wrap}
+.legend span::before{content:'';display:inline-block;border-radius:2px;width:11px;height:9px;margin-right:5px;background:var(--dot)}
+.legend span:nth-child(2)::before{border:1.5px solid var(--gold);background:none}
+details{font-size:14px;margin-top:16px;color:var(--quiet)}details p{margin-top:7px;max-width:95ch}
+summary{color:var(--text);font-weight:570}#print{display:none}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--quiet);margin-top:16px}
+@media(max-width:1120px){body{padding:18px}main{gap:12px;grid-template-columns:274px 1fr 251px}section,aside,article{padding:13px}}
+@media(max-width:938px){main{grid-template-columns:minmax(258px,33%) 1fr}aside{grid-column:2;grid-row:2}section{grid-row:1/3}#detail{max-height:202px}#full{max-height:405px}}
+@media(max-width:668px){main{display:flex;flex-direction:column}main>*{width:100%}article{order:-2}aside{order:-1}body{padding:12px}nav{gap:5px}button{font-size:12px;padding:7px}#full{max-height:305px}}
+@page{margin:16mm}
+@media print{body{background:white;padding:0;color:#111;font:11pt/1.5 sans-serif}header,main,details,footer{display:none}#print{display:block}#print svg{background:white;margin:10mm 0}#print p{color:#222;margin-top:4mm}}
+</style>
+</head>
+<body>
+<header>
+<div><small>Blackhat &nbsp; / &nbsp; D3-02 &nbsp; / &nbsp; W395HDC001-A</small>
+<h1>Will the frame cover any pixels?</h1>
+<p>Check the lit image against the front cover before bonding the display.</p></div>
+<nav aria-label="Scenarios"><button id="reset">Nominal fit</button><button id="old">Try 2.025 mm inset</button><button id="tilt">View at 15°</button><button id="paper">Print 1∶1</button></nav>
+</header>
+<noscript>Enable JavaScript to calculate clearances locally.</noscript>
+<main>
+<section aria-label="Measurements">
+<div class="group"><div class="row"><h2>Measured panel</h2><span class="annot">mm</span></div>
+<p class="annot">Measure from each metal edge to the first lit pixel. Keep the flex on the right.</p>
+<div id="module" class="grid"></div></div>
+<div class="group"><h2>Installed position</h2>
+<p class="annot">Tray centre relative to the pocket. Positive values move right and down.</p>
+<div id="position" class="grid"></div><div id="angles"></div></div>
+<div class="group"><h2>Onshape window</h2>
+<div id="windowDims"></div>
+<p class="annot">Changing the inset moves the opening and seals. The tray stays put.</p></div>
+</section>
+<article>
+<div class="row"><h2>Front view</h2><span class="annot" id="viewTag"></span></div>
+<svg role="img" aria-label="Installed panel, projected image, seals and viewing aperture" id="full" viewBox="30 28 90 87"></svg>
+<div class="legend"><span style="--dot:#49ceb8">Lit area</span><span>Opening</span><span style="--dot:#ac9bea">Seal</span><span style="--dot:#ff706a">Clipped</span></div>
+<div class="output line" id="centres"></div>
+</article>
+<aside aria-label="Clearance results">
+<div aria-live="polite"><div id="status"></div><div id="gap"></div></div>
+<div class="annot">Tightest gap to the window</div>
+<div class="output" id="scores"></div>
+<div class="line"><div class="row"><h2 id="corner">Corner detail</h2><span class="annot" id="plane"></span></div>
+<svg id="detail" role="img" aria-label="Detail of the most constrained corner"></svg></div>
+<div class="output" id="planes"></div>
+<div id="advice" class="line"></div>
+</aside>
+</main>
+<details><summary>How to read these clearances</summary>
+<p>The square image is 71.93 mm on each side. Each of its 720 pixels spans about 0.100 mm. The light blue dashed line marks the pocket. The main view follows the projected image at the most restrictive height. The white dot marks the tested corner. Equally tight corners share the same gap.</p>
+<p>The rounded aperture has 0.58 mm corner radii. Above the compressed seal, its walls run straight for 0.77 mm and then widen by 0.63 mm over a 45° chamfer. The values are signed distances to the boundary at each height. A negative value means that the projected image crosses the edge. Straight-edge clearance ignores corner rounding.</p>
+<p>Horizontal viewing angles shift parallel rays from the glass surface toward the right for positive angles. This simplified check omits refraction, depth of the emitting layer, eye distance, vertical viewing angles, distortion and tolerances. The pocket calculation assumes square tray corners. The seal check uses the four nominal strips. Confirm the result on an actual powered sample after the electrical checks.</p>
+<p>In Onshape, set <b>Left tray edge to active image</b> and <b>Compressed seal thickness</b> in both features. Set <b>Margin on each active edge</b> in the housing. The nominal pocket and the pocket in this check have a fixed centre at X 75.00, Y 71.50. Editing measurements here changes only this local calculation.</p>
+</details>
+<footer><span>For sample inspection · all dimensions in millimetres</span><a href="fit.html">Explore the assembly in 3D ↗</a></footer>
+<div id="print"></div>
+<script>
+// Signed distances in millimetres. Coordinates are in the front view, Y down.
+const nominal = {width:78.98,height:74.83,left:1.45,top:1.45,dx:0,dy:0,
+    twist:0,angle:0,inset:1.45,margin:0.355,seal:0.35};
+const half = 71.93/2, r = 0.58, rad = Math.PI/180;
+const tags = ["Upper left","Upper right","Lower right","Lower left"];
+function box(x,y,w,h) { return [[x,y],[x+w,y],[x+w,y+h],[x,y+h]]; }
+function clearance([x,y],cx,cy,hx,hy,radius) {
+    let u=Math.abs(x-cx)-hx+radius,v=Math.abs(y-cy)-hy+radius;
+    return radius-Math.hypot(Math.max(0,u),Math.max(0,v))-Math.min(Math.max(u,v),0);
+}
+// Test two convex polygons for overlap by projecting onto their edge normals.
+function overlaps(a,b) {
+    for (const poly of [a,b]) for(let i=0;i<poly.length;i++) {
+        const [x,y]=poly[i],[xx,yy]=poly[(i+1)%poly.length];
+        if(Math.abs(x-xx)+Math.abs(y-yy)<1e-10) continue;
+        const axis=([u,v])=>(xx-x)*v-(yy-y)*u, A=a.map(axis),B=b.map(axis);
+        if(Math.min(...A)>Math.max(...B)+1e-9 || Math.min(...B)>Math.max(...A)+1e-9) return false;
+    }
+    return true;
+}
+function calculate(v) {
+    const sx=77.075+v.dx,sy=71.50+v.dy,t=v.twist*rad,c=Math.cos(t),s=Math.sin(t);
+    const move=([a,b])=>[sx+c*a-s*b, sy+s*a+c*b];
+    const tray=box(-v.width/2,-v.height/2,v.width,v.height).map(move);
+    const x0=-v.width/2+v.left,y0=-v.height/2+v.top;
+    const image=box(x0,y0,2*half,2*half).map(move);
+    const center=move([x0+half,y0+half]),cx=37.585+v.inset+half,cy=71.5,h=half+v.margin;
+    const shift=v.inset-1.45, tan=Math.tan(v.angle*rad);
+    const seals=[[37.990,35.30,0.52,72.4],[111.770,35.30,1,72.4],
+                 [38.675,34.5,72.95,0.52],[38.675,107.98,72.95,0.52]].map(([x,y,w,b])=>[x+shift,y,w,b]);
+    // The projection is linear across each section of constant wall angle.
+    // Rounded square openings are convex. Testing each corner at the end
+    // planes bounds the entire square throughout the intervening section.
+    const sections=[["Lower lip",v.seal,0],["Chamfer start",v.seal+0.77,0],
+                    ["Outer face",v.seal+1.40,0.63]].map(([name,z,b])=>{
+        const poly=image.map(([x,y])=>[x+z*tan,y]);
+        const gap=poly.map(p=>clearance(p,cx,cy,h+b,h+b,r+b));
+        return {name,z,b,poly,gap,min:Math.min(...gap)};
+    });
+    const worst=sections.reduce((a,b)=>a.min<=b.min+1e-10?a:b);
+    const i=worst.gap.findIndex(n=>n<=worst.min+1e-10);
+    const [px,py]=worst.poly[i];
+    // A ray may hit a side of the seal before reaching the lower lip.
+    // Sweep from glass to seal top, including all four side faces.
+    const far=sections[0].poly;
+    const swept=[image,far,...image.map((p,i)=>[p,image[(i+1)%4],far[(i+1)%4],far[i]])];
+    const sealHit=seals.some(rect=>swept.some(p=>overlaps(p,box(...rect))));
+    const pocket=Math.min(...tray.map(p=>clearance(p,77.075,71.5,39.99,37.915,0.6)));
+    const straight=Math.min(...sections.map(f=>h+f.b-Math.max(...f.poly.flatMap(([x,y])=>[Math.abs(x-cx),Math.abs(y-cy)]))));
+    const invalid=v.width<2*half+v.left-1e-8 || v.height<2*half+v.top-1e-8;
+    const outline=box(cx-h,cy-h,h*2,h*2);
+    return {cx,cy,h,center,tray,image,outline,seals,sections,worst,i,px,py,sealHit,pocket,straight,invalid};
+}
+
+const $=id=>document.getElementById(id);
+const fields=[
+    ["module","width","Tray width",72,86,0.01],["module","height","Tray height",72,86,0.01],
+    ["module","left","Left inset",0,10,0.005],["module","top","Top inset",0,10,0.005],
+    ["position","dx","Right shift",-2,2,0.005],["position","dy","Down shift",-2,2,0.005],
+    ["angles","twist","Clockwise rotation (°)",-2,2,0.01],
+    ["angles","angle","Horizontal view (°)",-45,45,0.5],
+    ["windowDims","inset","Left tray edge to active image",1.45,2.2,0.005],
+    ["windowDims","margin","Margin on each active edge",0.25,0.50,0.005],
+    ["windowDims","seal","Compressed seal thickness",0.15,0.70,0.005]];
+for(const [area,key,name,min,max,step] of fields) {
+    const slider=area==="angles"||area==="windowDims";
+    const label=document.createElement("label");
+    if(slider) label.className="range";
+    label.htmlFor=key;
+    const attr=' min="'+min+'" max="'+max+'" value="'+nominal[key]+'"';
+    label.innerHTML='<span>'+name+'</span>'+(slider?'<input type="range" aria-label="'+name+' slider" id="range-'+key+'" step="'+step+'"'+attr+'>':'')+
+        '<input required type="number" id="'+key+'" step="any"'+attr+'>';
+    $(area).appendChild(label);
+    $(key).addEventListener("input",()=>{
+        if(slider) $("range-"+key).value=$(key).value;
+        refresh();
+    });
+    if(slider) $("range-"+key).addEventListener("input",()=>{
+        $(key).value=$("range-"+key).value;
+        refresh();
+    });
+}
+const fix=n=>(Math.abs(n)<0.0005?0:n).toFixed(3);
+const coords=p=>p.map(fix).join("  /  ");
+const fmt=n=>fix(n)+" mm";
+const pair=(key,value,bad=false)=>'<span>'+key+'</span><b'+(bad?' class="bad"':'')+'>'+value+'</b>';
+const polygon=(p,attrs)=>'<polygon points="'+p.map(a=>a.join(",")).join(" ")+'" '+attrs+'/>';
+const rect=(x,y,w,h,r,attrs)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" '+attrs+'/>';
+const circle=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>';
+const text=(x,y,size,txt,color="#cddeed",anchor="middle")=>'<text x="'+x+'" y="'+y+'" font-family="system-ui,sans-serif" font-size="'+size+'" text-anchor="'+anchor+'" fill="'+color+'">'+txt+'</text>';
+function diagram(d,detail) {
+    const suffix=detail?"-d":"-f",clip="opening"+suffix,seal="strips"+suffix;
+    const {cx,cy,h,worst:f,px,py,tray,seals,i}=d,H=h+f.b;
+    const aperture=attrs=>rect(cx-H,cy-H,2*H,2*H,r+f.b,attrs);
+    const strips=attr=>seals.map(a=>rect(...a,0,attr)).join("");
+    const a=i===0||i===3?-1:1,b=i<2?-1:1;
+    const w=detail?0.029:0.21;
+    const stroke=(s,k=1,add="")=>'fill="none" stroke="'+s+'" stroke-width="'+w*k+'" '+add;
+    let out='<defs><clipPath id="'+clip+'">'+aperture("")+'</clipPath><clipPath id="'+seal+'">'+strips("")+'</clipPath></defs>';
+    out+=rect(37.085,33.585,79.98,75.83,0.60,stroke("#85bde2",0.74,'stroke-dasharray="0.75 .44"'));
+    out+=polygon(tray,'fill="#31495e" stroke="#8da9bc" stroke-width="'+w+'"');
+    out+=strips('fill="#ac9bea"');
+    out+=polygon(f.poly,'fill="#ff706a"');
+    out+=polygon(f.poly,'fill="#155e62" stroke="#54e4c9" stroke-width="'+2*w+'" clip-path="url(#'+clip+')"');
+    if(d.sealHit) out+=polygon(d.image,'fill="#ff706a" clip-path="url(#'+seal+')"');
+    out+=aperture(stroke("#ffd088",detail?1.1:1.15));
+    out+=circle(px,py,w*1.8,"#0a1927")+circle(px,py,w*1.2,"#f6faff");
+    if(detail) {
+        const ex=cx+a*H,ey=cy+b*H;
+        const span=Math.max(3.85,Math.abs(ex-px)+1.65,(Math.abs(ey-py)+1.35)*1.46);
+        $("detail").setAttribute("viewBox",[(ex+px)/2-span/2,(ey+py)/2-span/2.92,span,span/1.46].join(" "));
+        const x=(ex+px)/2-span*.444,y=(ey+py)/2+span*.285,len=span>6?1:.5;
+        out+='<path d="M'+x+' '+y+'v.06h'+len+'v-.06" stroke="white" stroke-width="'+span*.006+'" fill="none"/>';
+        out+=text(x+len+.085,y+.065,span*.036,len+" mm","#fff","start");
+    } else {
+        out+='<path d="M'+(cx-4)+' 71.5h8M'+cx+' 68v7" stroke="#fff" stroke-opacity=".27" stroke-width=".15"/>';
+        out+=text(75,31.9,1.62,"TOP   ·   SO-DIMM END","#9bbad4");
+        out+='<g transform="rotate(90 117.9 71.5)">'+text(117.9,71.5,1.6,"FLEX EXIT","#9bbad4")+'</g>';
+        out+=text(75,112.6,1.62,"KEYBOARD","#9bbad4");
+        out+=text(cx,62,3.9,"720 × 720","#d1fff4");
+        out+=text(cx,65.7,1.87,"71.93 mm square","#b0dfde");
+        out+=text(cx,80,1.9,"Opening   "+(2*h).toFixed(3)+" mm","#ffdb9f");
+        out+=circle(px,py,1.85,"none").replace('fill="none"',stroke("#fff",1,'stroke-dasharray=".45 .32"'));
+    }
+    return out;
+}
+function page(v,d) {
+    const cut=d.outline[0],pr=(t,w=0.14,more="")=>'fill="none" stroke="'+t+'" stroke-width="'+w+'" '+more;
+    const view='<svg width="100mm" height="109mm" style="width:100mm;height:109mm" viewBox="25 25 100 109">'+
+        rect(37.085,33.585,79.98,75.83,0.6,pr("#555",0.14,'stroke-dasharray="1 0.65"'))+
+        polygon(d.tray,pr("#333"))+polygon(d.image,pr("#007a78",0.16))+
+        rect(cut[0],cut[1],2*d.h,2*d.h,r,pr("#b26400",0.13))+
+        text(75,30,2.5,"TOP","#111")+text(75,114,2.5,"KEYBOARD","#111")+
+        text(75,65,3,"71.93 × 71.93 mm","#111")+text(75,71,2.6,"Front view   ·   Flex to right →","#111")+
+        '<path d="M50 121v4m0-2h50m0-2v4" stroke="#111" stroke-width=".17"/>'+text(75,130,2.7,"50.00 mm","#111")+'</svg>';
+    $("print").innerHTML='<h2>Blackhat D3-02 &nbsp; / &nbsp; W395HDC001-A</h2><p>Print at 100%. Verify the 50 mm reference with calipers. This sheet shows the normal view at the lower lip.</p>'+view+
+        '<p>Solid grey tray, dashed pocket, green lit image and amber aperture. The tray measures '+v.width+' × '+v.height+' mm. Left inset '+v.left+' mm, top inset '+v.top+' mm.</p>'+
+        '<p>Installed shifts X '+v.dx+' and Y '+v.dy+' mm, clockwise rotation '+v.twist+'°. Window inset '+v.inset+' mm, edge margin '+v.margin+' mm.</p>'+
+        '<p>Tightest gap at normal incidence '+fmt(d.worst.min)+'. Seal overlap '+(d.sealHit?'present':'absent')+'. Check the physical sample before bonding.</p>';
+}
+function refresh() {
+    const v=Object.fromEntries(fields.map(([,key])=>[key,$(key).valueAsNumber]));
+    const bad=fields.find(([,key])=>!$(key).validity.valid);
+    const d=bad?null:calculate(v);
+    if(bad||d.invalid){
+        $("status").dataset.mode="bad";
+        $("status").textContent="Check measurements";
+        for(const id of ["full","detail","gap","scores","planes","centres","viewTag","plane","print"]) $(id).innerHTML="";
+        $("corner").textContent="Corner detail";
+        $("advice").textContent=bad?bad[2]+" must be between "+bad[3]+" and "+bad[4]+".":"The image would extend past the tray. Check the insets and dimensions.";
+        $("paper").disabled=true;
+        return;
+    }
+    $("paper").disabled=false;
+    const {worst:f,i,straight,pocket,sealHit}=d;
+    const collision=pocket< -1e-8,clip=f.min< -1e-8,touch=f.min<0.0005||pocket<0.0005;
+    $("status").dataset.mode=collision||clip||sealHit?"bad":touch?"warn":"ok";
+    $("status").textContent=clip?"Frame clips image":sealHit?"Seal overlaps image":collision?"Tray exceeds pocket":touch?"At the boundary":"Image clears frame";
+    $("gap").textContent=fmt(f.min);
+    $("scores").innerHTML=pair("Straight edges",fmt(straight),straight< -1e-8)+pair("Pocket clearance",fmt(pocket),collision)+pair("Seal overlap",sealHit?"Yes":"No",sealHit);
+    $("viewTag").textContent=v.angle===0?"Straight on":Math.abs(v.angle)+"° from the "+(v.angle>0?"right":"left");
+    $("full").innerHTML=diagram(d,false);
+    $("corner").textContent=tags[i];
+    $("plane").textContent=f.name;
+    $("detail").innerHTML=diagram(d,true);
+    $("planes").innerHTML=d.sections.map(s=>pair(s.name,fmt(s.min),s.min< -1e-8)).join("");
+    $("centres").innerHTML=pair("Image centre",coords(d.center))+pair("Window centre",coords([d.cx,d.cy]))+pair("X and Y offset",coords([d.center[0]-d.cx,d.center[1]-d.cy]));
+    const notes=[];
+    if(clip)notes.push("The projected image crosses the opening by "+fmt(-f.min)+" at the "+f.name.toLowerCase()+".");
+    if(sealHit)notes.push("Check the seal placement before bonding.");
+    if(collision)notes.push("The square tray outline crosses the pocket. Measure the actual corner radii.");
+    if(!notes.length)notes.push(touch?"There is no useful clearance for tolerances.":"Check that all four edges and the corner pixels remain visible with the screws tightened.");
+    $("advice").textContent=notes.join(" ");
+    page({...v,angle:0},calculate({...v,angle:0}));
+}
+function preset(update={}) {
+    const v={...nominal,...update};
+    for(const [,key] of fields) {
+        $(key).value=v[key];
+        if($("range-"+key)) $("range-"+key).value=v[key];
+    }
+    refresh();
+}
+$("reset").onclick=()=>preset();
+$("old").onclick=()=>preset({inset:2.025});
+$("tilt").onclick=()=>preset({angle:15});
+$("paper").onclick=()=>window.print();
+preset();
+
+</script>
+</body>
+</html>

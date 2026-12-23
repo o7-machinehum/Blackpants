@@ -57,7 +57,7 @@ class Check(unittest.TestCase):
             with self.assertRaises(ValueError):
                 list(audit.collect(source, 7))
 
-    @unittest.skipUnless(os.getenv("GERBER_JOB_DIR"), "Needs D3-01 Gerbers")
+    @unittest.skipUnless(os.getenv("GERBER_JOB_DIR"), "Needs D3-02 Gerbers")
     def test_reference_resistors(self):
         folder = Path(os.environ["GERBER_JOB_DIR"])
         names = {
@@ -86,11 +86,11 @@ class Check(unittest.TestCase):
             self.assertAlmostEqual(mm, length, 5)
         self.assertEqual(covered, set(edges))
 
-    @unittest.skipUnless(os.getenv("GERBER_JOB_DIR"), "Needs D3-01 Gerbers")
+    @unittest.skipUnless(os.getenv("GERBER_JOB_DIR"), "Needs D3-02 Gerbers")
     def test_routes(self):
         locations = []
         rows = list(audit.measure(Path(os.environ["GERBER_JOB_DIR"]), locations))
-        # On D3-01 the only narrow intervals are at U201, on rear copper.
+        # On D3-02 the only narrow intervals are at U201, on rear copper.
         # Cover every clipped interval, including clipped arcs at trace ends.
         for n, layer, first, last in locations:
             self.assertEqual(layer, 7)

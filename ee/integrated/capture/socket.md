@@ -58,7 +58,8 @@ charge or change the supply before releasing the two-rank build.
 There are 18 VDD fingers and 52 VSS fingers. Pins 197 and 201 are SPD
 straps and carry no assigned return current. VSS includes up to 600 mA
 of termination current and 21.2 mA from idle-byte bias in addition to
-the module load. See the separate [VTT sharing model](termination.md)
+the module load. The 10 mA SPD allocation returns uniformly as a fixed
+background load on those 52 lands. See the separate [VTT sharing model](termination.md)
 for contacts 203 and 204.
 
 The highest modeled current occurs at **124 on VDD and 196 on VSS**
@@ -71,14 +72,14 @@ the module bus. The temperature sweep probes copper sensitivity only.
 
 | Contact interval | VDD peak | VSS peak | Regulation loss | Monitor loss |
 | --- | ---: | ---: | ---: | ---: |
-| 5–20 mΩ | 409.8 mA | 318.8 mA | 15.724 mV | 8.759 mV |
-| 5–30 mΩ | 539.0 mA | 407.0 mA | 17.668 mV | 10.701 mV |
-| 5–60 mΩ | 841.9 mA | 632.9 mA | 23.447 mV | 16.478 mV |
-| 10–50 mΩ | 506.0 mA | 323.8 mA | 21.525 mV | 14.556 mV |
-| 10–60 mΩ | 576.3 mA | 368.7 mA | 23.447 mV | 16.478 mV |
-| 15–60 mΩ | 438.1 mA | 260.1 mA | 23.447 mV | 16.478 mV |
-| 20–60 mΩ | 353.4 mA | 200.9 mA | 23.447 mV | 16.478 mV |
-| 60–60 mΩ | 141.0 mA | 71.2 mA | 23.447 mV | 16.478 mV |
+| 5–20 mΩ | 407.6 mA | 328.7 mA | 15.703 mV | 8.835 mV |
+| 5–30 mΩ | 536.0 mA | 417.4 mA | 17.650 mV | 10.780 mV |
+| 5–60 mΩ | 837.5 mA | 643.7 mA | 23.431 mV | 16.560 mV |
+| 10–50 mΩ | 504.3 mA | 329.7 mA | 21.508 mV | 14.637 mV |
+| 10–60 mΩ | 574.4 mA | 374.6 mA | 23.431 mV | 16.560 mV |
+| 15–60 mΩ | 437.1 mA | 264.2 mA | 23.431 mV | 16.560 mV |
+| 20–60 mΩ | 352.8 mA | 204.0 mA | 23.431 mV | 16.560 mV |
+| 60–60 mΩ | 141.0 mA | 72.3 mA | 23.431 mV | 16.560 mV |
 
 A uniform high resistance produces the largest bus loss. A single
 low resistance amongst high ones can draw **more than 500 mA**.
@@ -112,7 +113,7 @@ OPENBLAS_NUM_THREADS=1 python3 -B -m unittest -v test_contacts
 ```
 
 The matrices in [socket/18um](socket/18um) and [socket/25um](socket/25um)
-use the D3-01 [eight-layer geometry](../layout/README.md). Each layer
+use the D3-02 [eight-layer geometry](../layout/README.md). Each layer
 is a triangular resistive sheet. Plated barrels connect the sheets
 at their copper midplanes. At 20 °C the copper resistivity is
 0.01724 mΩ·mm with temperature coefficient 0.00393/K. VDD uses L301
@@ -126,12 +127,13 @@ if the copper, stack, plating or placed loads change.
 | 18 µm barrel | 0.150 mm | 0.360 mm | VDD disk at pad centre, diameter 64% of short side. VSS uses 64% of both dimensions. |
 | 25 µm barrel | 0.075 mm | 0.270 mm | 64% of both pad dimensions on both rails. |
 
-The fine-grid case changes the solder and plating assumptions too.
-In a separate VDD comparison at 85 °C with 18 µm barrels, the same
-pad-centre disk and 10–60 mΩ contacts, halving the grid changed the
-peak from 533.5 to 532.9 mA. Extending the solder area on the fine
-grid raised it to 553.7 mA. Increasing plating to 25 µm then raised
-it to 561.6 mA. Treat these as model sensitivities.
+The second case varies plating and contact geometry together with
+resolution. Reproduce both using [carrier_drop.py](carrier_drop.py)
+and the [export procedure](README.md#repeat-the-checks). The ground
+network includes both backlights, separate display supplies, CC logic
+and the peripheral currents listed in [power.md](power.md#reset-margins).
+The 10–50 mΩ interval is already above 500 mA on VDD. Confirm actual
+current distribution before allowing a full-load refresh sequence.
 
 [contacts.py](contacts.py) solves for a common module potential on
 each rail and enforces current conservation. It includes reverse

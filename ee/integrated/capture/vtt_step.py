@@ -1,4 +1,4 @@
-"""Offline D3-01 VTT transient sensitivity experiment, not a TPS51206 macromodel.
+"""Offline D3-02 VTT transient sensitivity experiment, not a TPS51206 macromodel.
 
 Supply the unmodified TI sbom272b.zip for OPA334. No network access.
 See termination.md for the assumptions, sources and interpretation.
@@ -59,25 +59,42 @@ def trials(stress=False):
 
 def rails(q):
     # Regulator start after control, total rail ramp, VSYS and VCC_DRAM.
-    return (34, 180, 4.5, 1.45) if q.fast else (362, 440, 3.1, 1.283)
+    return (33, 180, 4.5, 1.45) if q.fast else (366, 440, 3.1, 1.283)
 
 
-def circuit(q):
+def discharge_ohms(q):
+    # R350 at 5% plus 200 ppm/K for 100 K. Allow 0 to 180 mΩ for Q301.
+    return 1.5 * 1.07 + 0.180 if q.full_cap else 1.5 * 0.93
+
+
+@dataclass(frozen=True)
+class Feedback:
+    local_pF: float = 18
+    trim_nF: float = 10
+    input_pF: float = 6
+    gain_S: float | None = None
+    pole_ns: float | None = None
+
+
+def circuit(q, feedback=Feedback()):
     delay, rise, vsys, vdd = rails(q)
     # Deliberately vary U303 dynamics with capacitor population.
     # This is a pair of stress profiles, not a fitted parameter distribution.
-    cap, gm, pole, bleed = (
-        (26.5, 85.0, 132, 1.68) if q.full_cap else (14.3, 160.0, 92, 1.50)
-    )
+    cap, gm, pole = (26.5, 85.0, 132) if q.full_cap else (14.3, 160.0, 92)
+    if feedback.gain_S is not None:
+        gm = feedback.gain_S
+    if feedback.pole_ns is not None:
+        pole = feedback.pole_ns
+    bleed = discharge_ohms(q)
     slope = q.edge_us
     step = q.load_A
-    return f"""Blackpants D3-01. VTT control model and installed OPA334
+    return f"""Blackpants D3-02. VTT control model and installed OPA334
 .include model.lib
 .option method=gear maxord=2 itl4=70 reltol=2e-5 abstol=1e-10 vntol=1e-7
 Vsys sys 0 {vsys}
 Ven en 0 PWL(0 0 9.9u 0 10u 1 2220u 1 2220.1u 0)
 Bcontrol ctl 0 V=v(sys)*v(en)
-Vdd dram 0 PWL(0 0 {10 + delay}u 0 {10 + delay + rise}u {vdd} 2800u {vdd} 2840u 0)
+Vdd dram 0 PWL(0 0 {10 + delay}u 0 {10 + delay + rise}u {vdd} 2785u {vdd} 2825u 0)
 
 * Behavioral source / sink. Offset and gain are independent, so a
 * loaded error may exceed the manufacturer's stated DC tolerance.
@@ -110,37 +127,37 @@ Lcommon z p .15n
 Rcap2 p c2 3.82m
 Lcap2 c2 c330 .55n
 C330 c330 0 {cap}u
-Rfork p f 2.60m
+Rfork p f 2.572423m
 Lfork f fork .9n
-Rleg1 fork a1 1.964m
+Rleg1 fork a1 2.052481m
 Lleg1 a1 a .8n
-Rleg2 fork q2 1.268m
+Rleg2 fork q2 1.324m
 Lleg2 q2 q .5n
-Rleg3 q b2 .702m
+Rleg3 q b2 .734117m
 Lleg3 b2 b .3n
 Vgate gate 0 PWL(0 1 9.9u 1 10.1u 0 2220.1u 0 2220.3u 1)
 Rtrace q dis 9.515m
 Bpull dis 0 I=v(dis)*v(gate)/{bleed}
 
-* Two WSL0603 parts per leg. Use low tolerance extremes at the lower
-* contact resistance. Include 0.66 milliohm between the resistors.
-R336 a u1 9.78m
-Ra u1 mid1 .33m
+* 10 and 25 milliohm PE shunts. Pair low resistance extremes with
+* the lower contact resistance. Include 0.6015 milliohm between shunts.
+R336 a u1 9.825m
+Ra u1 mid1 .300737m
 Rc331 mid1 e1 7m
 Lc331 e1 i1 .55n
 C331 i1 0 {cap}u
-Rb mid1 u2 .33m
-R346 u2 u3 21.516m
-Rv1 u3 u4 3.886m
+Rb mid1 u2 .300737m
+R346 u2 u3 24.5625m
+Rv1 u3 u4 3.141753m
 Lv1 u4 pad1 1n
-R337 b v1 10.22m
-Rc v1 mid2 .33m
+R337 b v1 10.175m
+Rc v1 mid2 .300737m
 Rc336 mid2 e2 7m
 Lc336 e2 i2 .55n
 C336 i2 0 {cap}u
-Rd mid2 v2 .33m
-R347 v2 v3 22.484m
-Rv2 v3 v4 3.705m
+Rd mid2 v2 .300737m
+R347 v2 v3 25.4375m
+Rv2 v3 v4 2.961112m
 Lv2 v4 pad2 1n
 R203 pad1 aa {q.contact_mohm}m
 L203 aa mem 2n
@@ -154,15 +171,15 @@ Iload mem 0 PWL(0 0 920u 0 {920 + slope}u {step} 1120u {step} {1120 + slope}u {-
 * Feedback. TI supplies a one-channel model for both OPA334 and OPA2334.
 R338 pad1 fb 2200
 R339 pad2 fb 2200
-C342 p fb 10n
-Cpin fb 0 6p
+C342 p fb {feedback.local_pF}p
+Cpin fb 0 {feedback.input_pF}p
 R340 op fb 10k
 R341 pad1 plus 2200
 R342 pad2 plus 2200
 C343 plus 0 1n
-R343 dram minus 2200
-R344 minus 0 2200
-C344 op minus 10n
+R343 dram minus 2000
+R344 minus 0 2000
+C344 op minus {feedback.trim_nF}n
 R345 op minus 1Meg
 Xtrim op 0 plus minus ctl sys OPA2334
 .control
@@ -213,20 +230,19 @@ def summarize(q, data):
         start_mA=max(current[pre]),
         step_mA=max(current[active]),
         off_mA=max(current[off]),
-        residual_mV=1e3 * max(mem[t >= 2800]),
+        residual_mV=1e3 * max(mem[t >= 2785]),
         vtt_over_vdd_mV=1e3 * max(mem - vdd),
         trim_low_mV=1e3 * min(op[active]),
         trim_high_mV=1e3 * max(op[active]),
-        peak_discharge_mA=max(dis * gate) * 1e3 / (1.68 if q.full_cap else 1.50),
+        peak_discharge_mA=max(dis * gate) * 1e3 / discharge_ohms(q),
     )
 
 
-def simulate(args):
-    q, model = args
+def ngspice(model, netlist, *outputs):
     with tempfile.TemporaryDirectory() as work:
         wd = Path(work)
         (wd / "model.lib").write_bytes(model)
-        (wd / "trial.cir").write_text(circuit(q))
+        (wd / "trial.cir").write_text(netlist)
         # Skip user configuration and write all temporary files locally.
         p = subprocess.run(
             ["ngspice", "-n", "-b", "trial.cir"],
@@ -237,10 +253,19 @@ def simulate(args):
             stderr=subprocess.STDOUT,
             timeout=120,
         )
-        tr = wd / "tr.dat"
-        if p.returncode or b"aborted" in p.stdout or not tr.exists():
-            raise RuntimeError(f"{q} {p.stdout[-480:]!r}")
-        return {**asdict(q), **summarize(q, np.loadtxt(tr, skiprows=1).T)}
+        paths = [wd / name for name in outputs]
+        if p.returncode or b"aborted" in p.stdout or not all(f.exists() for f in paths):
+            raise RuntimeError(f"ngspice failed {p.stdout[-480:]!r}")
+        return tuple(np.loadtxt(f, skiprows=1).T for f in paths)
+
+
+def simulate(args):
+    q, model = args
+    try:
+        (data,) = ngspice(model, circuit(q), "tr.dat")
+        return {**asdict(q), **summarize(q, data)}
+    except RuntimeError as error:
+        raise RuntimeError(f"{q} {error}") from error
 
 
 if __name__ == "__main__":

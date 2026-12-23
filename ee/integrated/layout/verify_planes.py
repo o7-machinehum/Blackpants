@@ -1,4 +1,4 @@
-"""Check signal footprints against the two ground fills in D3-01 X2 artwork.
+"""Check signal footprints against the two ground fills in D3-02 X2 artwork.
 
 Trace width is included. Ignore a disk at each signal's own transition and
 the inscribed circle of the SMA signal land. Checks geometry only. This

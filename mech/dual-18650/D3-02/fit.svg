@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="962" viewBox="0 0 1460 962" font-family="DejaVu Sans,sans-serif"><title>Blackhat D3-02 panel, tail and keyboard fit</title>
+<rect x="0" y="0" width="1460" height="962" rx="0" fill="#f1f4f6" />
+<rect x="0" y="0" width="1460" height="91" rx="0" fill="#142f3d" />
+<text x="34" y="41" font-size="28" fill="white" text-anchor="start" font-weight="700">Blackhat   /   W395HDC001-A</text>
+<text x="35" y="69" font-size="16" fill="#b8d0dc" text-anchor="start" font-weight="400">D3-02     •     Panel location and stack dimensions in mm</text>
+<text x="1415" y="48" font-size="18" fill="#96e5cf" text-anchor="end" font-weight="700">MECHANICAL REVIEW</text>
+<rect x="25" y="115" width="510" height="818" rx="14" fill="white" />
+<text x="50" y="156" font-size="22" fill="#142f3d" text-anchor="start" font-weight="700">01   Front projection</text>
+<rect x="85.0" y="183.0" width="390.59999999999997" height="664.02" rx="10.85" fill="#dfe9e7" stroke="#8faeae" stroke-width="2"/>
+<circle cx="98.02" cy="196.02" r="10.2" fill="#95a9ac"/>
+<circle cx="98.02" cy="196.02" r="5.85" fill="#fff"/>
+<circle cx="462.58" cy="196.02" r="10.2" fill="#95a9ac"/>
+<circle cx="462.58" cy="196.02" r="5.85" fill="#fff"/>
+<circle cx="98.02" cy="834.0" r="10.2" fill="#95a9ac"/>
+<circle cx="98.02" cy="834.0" r="5.85" fill="#fff"/>
+<circle cx="462.58" cy="834.0" r="10.2" fill="#95a9ac"/>
+<circle cx="462.58" cy="834.0" r="5.85" fill="#fff"/>
+<circle cx="98.02" cy="534.54" r="10.2" fill="#95a9ac"/>
+<circle cx="98.02" cy="534.54" r="5.85" fill="#fff"/>
+<circle cx="462.58" cy="534.54" r="10.2" fill="#95a9ac"/>
+<circle cx="462.58" cy="534.54" r="5.85" fill="#fff"/>
+<rect x="117.91890000000001" y="213.7489" width="342.7731999999999" height="324.76220000000006" rx="1.953" fill="#142f3d" />
+<rect x="124.21189999999999" y="220.0419" width="312.1762" height="312.1762" rx="0.0" fill="#cfede7" />
+<rect x="122.6712" y="218.50119999999998" width="315.2575999999999" height="315.2575999999999" rx="2.5172" fill="none" stroke="#ffffff" stroke-width="1.45" stroke-dasharray="3 3"/>
+<rect x="125.362" y="216.201" width="22.568000000000012" height="5.859000000000006" rx="0.0" fill="#08a98c" />
+<rect x="189.16" y="216.201" width="52.94800000000001" height="5.859000000000006" rx="0.0" fill="#08a98c" />
+<rect x="326.521" y="216.201" width="31.681999999999988" height="5.859000000000006" rx="0.0" fill="#08a98c" />
+<rect x="120.47949999999999" y="353.996" width="5.859000000000006" height="99.82" rx="0.0" fill="#08a98c" />
+<rect x="451.8385" y="261.554" width="5.858999999999975" height="55.98599999999999" rx="0.0" fill="#08a98c" />
+<rect x="451.8385" y="418.228" width="5.858999999999975" height="35.58800000000001" rx="0.0" fill="#08a98c" />
+<rect x="135.2355" y="529.5924" width="95.47999999999999" height="5.858999999999975" rx="0.0" fill="#08a98c" />
+<rect x="337.0455" y="529.5924" width="106.33" height="5.858999999999975" rx="0.0" fill="#08a98c" />
+<rect x="351.7147" y="331.428" width="22.568000000000012" height="89.40399999999997" rx="0.0" fill="#365777" />
+<rect x="362.65149999999994" y="342.495" width="105.35350000000003" height="67.27" rx="0.0" fill="#ffc86d" fill-opacity=".90" stroke="#c37112" stroke-width="1.5"/>
+<rect x="362.65149999999994" y="342.495" width="26.04" height="67.27" rx="0.0" fill="#8b5013" />
+<rect x="381.7475" y="356.5132" width="3.0379999999999505" height="5.208000000000012" rx="0.0" fill="#874735" />
+<rect x="386.5215" y="356.5132" width="3.0379999999999505" height="5.208000000000012" rx="0.0" fill="#874735" />
+<rect x="393.35699999999997" y="355.60179999999997" width="8.246000000000024" height="4.774000000000036" rx="0.0" fill="#874735" />
+<text x="280.29999999999995" y="274.14" font-size="25" fill="#142f3d" text-anchor="middle" font-weight="700">71.93 × 71.93</text>
+<text x="280.29999999999995" y="300.18" font-size="17" fill="#08796c" text-anchor="middle" font-weight="400">720 × 720</text>
+<text x="208.25599999999997" y="363.761" font-size="17" fill="#365777" text-anchor="start" font-weight="700">J801</text>
+<polyline fill="none" stroke="#365777" stroke-width="1.4" points="254.26,358.11899999999997 353.863,358.11899999999997" />
+<text x="208.25599999999997" y="400.0" font-size="17" fill="#8b5013" text-anchor="start" font-weight="700">FPC</text>
+<polyline fill="none" stroke="#8b5013" stroke-width="1.4" points="254.26,394.358 388.8,394.358" />
+<polyline fill="none" stroke="#6c8290" stroke-width="1" points="98.02,376.13 466.91999999999996,376.13" stroke-dasharray="4 3"/>
+<text x="280.29999999999995" y="473.78" font-size="16" fill="#142f3d" text-anchor="middle" font-weight="400">Optical centre</text>
+<text x="280.29999999999995" y="499.82" font-size="17" fill="#142f3d" text-anchor="middle" font-weight="700">75.000, 71.50</text>
+<circle cx="115.22810000000001" cy="580.92278652" r="10.5" fill="#7d999d"/>
+<circle cx="115.22810000000001" cy="580.92278652" r="6" fill="#c8dcda"/>
+<circle cx="157.2176" cy="580.92278652" r="10.5" fill="#7d999d"/>
+<circle cx="157.2176" cy="580.92278652" r="6" fill="#c8dcda"/>
+<circle cx="199.20709999999997" cy="580.92278652" r="10.5" fill="#7d999d"/>
+<circle cx="199.20709999999997" cy="580.92278652" r="6" fill="#c8dcda"/>
+<circle cx="241.19659999999996" cy="580.92278652" r="10.5" fill="#7d999d"/>
+<circle cx="241.19659999999996" cy="580.92278652" r="6" fill="#c8dcda"/>
+<circle cx="319.64209999999997" cy="580.92278652" r="10.5" fill="#7d999d"/>
+<circle cx="319.64209999999997" cy="580.92278652" r="6" fill="#c8dcda"/>
+<circle cx="361.6316" cy="580.92278652" r="10.5" fill="#7d999d"/>
+<circle cx="361.6316" cy="580.92278652" r="6" fill="#c8dcda"/>
+<circle cx="403.6211" cy="580.92278652" r="10.5" fill="#7d999d"/>
+<circle cx="403.6211" cy="580.92278652" r="6" fill="#c8dcda"/>
+<circle cx="445.6106" cy="580.92278652" r="10.5" fill="#7d999d"/>
+<circle cx="445.6106" cy="580.92278652" r="6" fill="#c8dcda"/>
+<circle cx="108.54449999999999" cy="617.76938652" r="10.5" fill="#7d999d"/>
+<circle cx="108.54449999999999" cy="617.76938652" r="6" fill="#c8dcda"/>
+<circle cx="137.18849999999998" cy="617.76938652" r="10.5" fill="#7d999d"/>
+<circle cx="137.18849999999998" cy="617.76938652" r="6" fill="#c8dcda"/>
+<circle cx="165.83249999999998" cy="617.76938652" r="10.5" fill="#7d999d"/>
+<circle cx="165.83249999999998" cy="617.76938652" r="6" fill="#c8dcda"/>
+<circle cx="194.4765" cy="617.76938652" r="10.5" fill="#7d999d"/>
+<circle cx="194.4765" cy="617.76938652" r="6" fill="#c8dcda"/>
+<circle cx="223.12050000000002" cy="617.76938652" r="10.5" fill="#7d999d"/>
+<circle cx="223.12050000000002" cy="617.76938652" r="6" fill="#c8dcda"/>
+<circle cx="251.76449999999997" cy="617.76938652" r="10.5" fill="#7d999d"/>
+<circle cx="251.76449999999997" cy="617.76938652" r="6" fill="#c8dcda"/>
+<circle cx="280.4085" cy="617.76938652" r="10.5" fill="#7d999d"/>
+<circle cx="280.4085" cy="617.76938652" r="6" fill="#c8dcda"/>
+<circle cx="309.0525" cy="617.76938652" r="10.5" fill="#7d999d"/>
+<circle cx="309.0525" cy="617.76938652" r="6" fill="#c8dcda"/>
+<circle cx="337.69649999999996" cy="617.76938652" r="10.5" fill="#7d999d"/>
+<circle cx="337.69649999999996" cy="617.76938652" r="6" fill="#c8dcda"/>
+<circle cx="366.3405" cy="617.76938652" r="10.5" fill="#7d999d"/>
+<circle cx="366.3405" cy="617.76938652" r="6" fill="#c8dcda"/>
+<circle cx="394.98449999999997" cy="617.76938652" r="10.5" fill="#7d999d"/>
+<circle cx="394.98449999999997" cy="617.76938652" r="6" fill="#c8dcda"/>
+<circle cx="423.62850000000003" cy="617.76938652" r="10.5" fill="#7d999d"/>
+<circle cx="423.62850000000003" cy="617.76938652" r="6" fill="#c8dcda"/>
+<circle cx="452.2725" cy="617.76938652" r="10.5" fill="#7d999d"/>
+<circle cx="452.2725" cy="617.76938652" r="6" fill="#c8dcda"/>
+<circle cx="108.54449999999999" cy="652.05538652" r="10.5" fill="#7d999d"/>
+<circle cx="108.54449999999999" cy="652.05538652" r="6" fill="#c8dcda"/>
+<circle cx="137.18849999999998" cy="652.05538652" r="10.5" fill="#7d999d"/>
+<circle cx="137.18849999999998" cy="652.05538652" r="6" fill="#c8dcda"/>
+<circle cx="165.83249999999998" cy="652.05538652" r="10.5" fill="#7d999d"/>
+<circle cx="165.83249999999998" cy="652.05538652" r="6" fill="#c8dcda"/>
+<circle cx="194.4765" cy="652.05538652" r="10.5" fill="#7d999d"/>
+<circle cx="194.4765" cy="652.05538652" r="6" fill="#c8dcda"/>
+<circle cx="223.12050000000002" cy="652.05538652" r="10.5" fill="#7d999d"/>
+<circle cx="223.12050000000002" cy="652.05538652" r="6" fill="#c8dcda"/>
+<circle cx="251.76449999999997" cy="652.05538652" r="10.5" fill="#7d999d"/>
+<circle cx="251.76449999999997" cy="652.05538652" r="6" fill="#c8dcda"/>
+<circle cx="280.4085" cy="652.05538652" r="10.5" fill="#7d999d"/>
+<circle cx="280.4085" cy="652.05538652" r="6" fill="#c8dcda"/>
+<circle cx="309.0525" cy="652.05538652" r="10.5" fill="#7d999d"/>
+<circle cx="309.0525" cy="652.05538652" r="6" fill="#c8dcda"/>
+<circle cx="337.69649999999996" cy="652.05538652" r="10.5" fill="#7d999d"/>
+<circle cx="337.69649999999996" cy="652.05538652" r="6" fill="#c8dcda"/>
+<circle cx="366.3405" cy="652.05538652" r="10.5" fill="#7d999d"/>
+<circle cx="366.3405" cy="652.05538652" r="6" fill="#c8dcda"/>
+<circle cx="394.98449999999997" cy="652.05538652" r="10.5" fill="#7d999d"/>
+<circle cx="394.98449999999997" cy="652.05538652" r="6" fill="#c8dcda"/>
+<circle cx="423.62850000000003" cy="652.05538652" r="10.5" fill="#7d999d"/>
+<circle cx="423.62850000000003" cy="652.05538652" r="6" fill="#c8dcda"/>
+<circle cx="452.2725" cy="652.05538652" r="10.5" fill="#7d999d"/>
+<circle cx="452.2725" cy="652.05538652" r="6" fill="#c8dcda"/>
+<circle cx="108.54449999999999" cy="686.34138652" r="10.5" fill="#7d999d"/>
+<circle cx="108.54449999999999" cy="686.34138652" r="6" fill="#c8dcda"/>
+<circle cx="137.18849999999998" cy="686.34138652" r="10.5" fill="#7d999d"/>
+<circle cx="137.18849999999998" cy="686.34138652" r="6" fill="#c8dcda"/>
+<circle cx="165.83249999999998" cy="686.34138652" r="10.5" fill="#7d999d"/>
+<circle cx="165.83249999999998" cy="686.34138652" r="6" fill="#c8dcda"/>
+<circle cx="194.4765" cy="686.34138652" r="10.5" fill="#7d999d"/>
+<circle cx="194.4765" cy="686.34138652" r="6" fill="#c8dcda"/>
+<circle cx="223.12050000000002" cy="686.34138652" r="10.5" fill="#7d999d"/>
+<circle cx="223.12050000000002" cy="686.34138652" r="6" fill="#c8dcda"/>
+<circle cx="251.76449999999997" cy="686.34138652" r="10.5" fill="#7d999d"/>
+<circle cx="251.76449999999997" cy="686.34138652" r="6" fill="#c8dcda"/>
+<circle cx="280.4085" cy="686.34138652" r="10.5" fill="#7d999d"/>
+<circle cx="280.4085" cy="686.34138652" r="6" fill="#c8dcda"/>
+<circle cx="309.0525" cy="686.34138652" r="10.5" fill="#7d999d"/>
+<circle cx="309.0525" cy="686.34138652" r="6" fill="#c8dcda"/>
+<circle cx="337.69649999999996" cy="686.34138652" r="10.5" fill="#7d999d"/>
+<circle cx="337.69649999999996" cy="686.34138652" r="6" fill="#c8dcda"/>
+<circle cx="366.3405" cy="686.34138652" r="10.5" fill="#7d999d"/>
+<circle cx="366.3405" cy="686.34138652" r="6" fill="#c8dcda"/>
+<circle cx="394.98449999999997" cy="686.34138652" r="10.5" fill="#7d999d"/>
+<circle cx="394.98449999999997" cy="686.34138652" r="6" fill="#c8dcda"/>
+<circle cx="423.62850000000003" cy="686.34138652" r="10.5" fill="#7d999d"/>
+<circle cx="423.62850000000003" cy="686.34138652" r="6" fill="#c8dcda"/>
+<circle cx="452.2725" cy="686.34138652" r="10.5" fill="#7d999d"/>
+<circle cx="452.2725" cy="686.34138652" r="6" fill="#c8dcda"/>
+<circle cx="108.54449999999999" cy="720.62738652" r="10.5" fill="#7d999d"/>
+<circle cx="108.54449999999999" cy="720.62738652" r="6" fill="#c8dcda"/>
+<circle cx="137.18849999999998" cy="720.62738652" r="10.5" fill="#7d999d"/>
+<circle cx="137.18849999999998" cy="720.62738652" r="6" fill="#c8dcda"/>
+<circle cx="165.83249999999998" cy="720.62738652" r="10.5" fill="#7d999d"/>
+<circle cx="165.83249999999998" cy="720.62738652" r="6" fill="#c8dcda"/>
+<circle cx="194.4765" cy="720.62738652" r="10.5" fill="#7d999d"/>
+<circle cx="194.4765" cy="720.62738652" r="6" fill="#c8dcda"/>
+<circle cx="223.12050000000002" cy="720.62738652" r="10.5" fill="#7d999d"/>
+<circle cx="223.12050000000002" cy="720.62738652" r="6" fill="#c8dcda"/>
+<circle cx="251.76449999999997" cy="720.62738652" r="10.5" fill="#7d999d"/>
+<circle cx="251.76449999999997" cy="720.62738652" r="6" fill="#c8dcda"/>
+<circle cx="280.4085" cy="720.62738652" r="10.5" fill="#7d999d"/>
+<circle cx="280.4085" cy="720.62738652" r="6" fill="#c8dcda"/>
+<circle cx="309.0525" cy="720.62738652" r="10.5" fill="#7d999d"/>
+<circle cx="309.0525" cy="720.62738652" r="6" fill="#c8dcda"/>
+<circle cx="337.69649999999996" cy="720.62738652" r="10.5" fill="#7d999d"/>
+<circle cx="337.69649999999996" cy="720.62738652" r="6" fill="#c8dcda"/>
+<circle cx="366.3405" cy="720.62738652" r="10.5" fill="#7d999d"/>
+<circle cx="366.3405" cy="720.62738652" r="6" fill="#c8dcda"/>
+<circle cx="394.98449999999997" cy="720.62738652" r="10.5" fill="#7d999d"/>
+<circle cx="394.98449999999997" cy="720.62738652" r="6" fill="#c8dcda"/>
+<circle cx="423.62850000000003" cy="720.62738652" r="10.5" fill="#7d999d"/>
+<circle cx="423.62850000000003" cy="720.62738652" r="6" fill="#c8dcda"/>
+<circle cx="452.2725" cy="720.62738652" r="10.5" fill="#7d999d"/>
+<circle cx="452.2725" cy="720.62738652" r="6" fill="#c8dcda"/>
+<circle cx="108.54449999999999" cy="754.91338652" r="10.5" fill="#7d999d"/>
+<circle cx="108.54449999999999" cy="754.91338652" r="6" fill="#c8dcda"/>
+<circle cx="137.18849999999998" cy="754.91338652" r="10.5" fill="#7d999d"/>
+<circle cx="137.18849999999998" cy="754.91338652" r="6" fill="#c8dcda"/>
+<circle cx="165.83249999999998" cy="754.91338652" r="10.5" fill="#7d999d"/>
+<circle cx="165.83249999999998" cy="754.91338652" r="6" fill="#c8dcda"/>
+<circle cx="194.4765" cy="754.91338652" r="10.5" fill="#7d999d"/>
+<circle cx="194.4765" cy="754.91338652" r="6" fill="#c8dcda"/>
+<circle cx="237.4425" cy="754.91338652" r="10.5" fill="#7d999d"/>
+<circle cx="237.4425" cy="754.91338652" r="6" fill="#c8dcda"/>
+<circle cx="280.4085" cy="754.91338652" r="10.5" fill="#7d999d"/>
+<circle cx="280.4085" cy="754.91338652" r="6" fill="#c8dcda"/>
+<circle cx="323.3745" cy="754.91338652" r="10.5" fill="#7d999d"/>
+<circle cx="323.3745" cy="754.91338652" r="6" fill="#c8dcda"/>
+<circle cx="366.3405" cy="754.91338652" r="10.5" fill="#7d999d"/>
+<circle cx="366.3405" cy="754.91338652" r="6" fill="#c8dcda"/>
+<circle cx="394.98449999999997" cy="754.91338652" r="10.5" fill="#7d999d"/>
+<circle cx="394.98449999999997" cy="754.91338652" r="6" fill="#c8dcda"/>
+<circle cx="423.62850000000003" cy="754.91338652" r="10.5" fill="#7d999d"/>
+<circle cx="423.62850000000003" cy="754.91338652" r="6" fill="#c8dcda"/>
+<circle cx="452.2725" cy="754.91338652" r="10.5" fill="#7d999d"/>
+<circle cx="452.2725" cy="754.91338652" r="6" fill="#c8dcda"/>
+<circle cx="124.86290000000001" cy="703.91838652" r="5.22" fill="#8b5013"/>
+<circle cx="124.7327" cy="810.9979999999999" r="5.22" fill="#8b5013"/>
+<polyline fill="none" stroke="#8b5013" stroke-width="2" points="124.86290000000001,703.9171799999999 167.45999999999998,794.9399999999999 210.86,794.9399999999999" />
+<text x="215.2" y="802.318" font-size="14" fill="#8b5013" text-anchor="start" font-weight="700">BT2 locating post</text>
+<rect x="60" y="885" width="15" height="15" rx="3" fill="#08a98c" />
+<text x="84" y="899" font-size="16" fill="#284150" text-anchor="start" font-weight="400">Support</text>
+<rect x="198" y="885" width="15" height="15" rx="3" fill="#365777" />
+<text x="222" y="899" font-size="16" fill="#284150" text-anchor="start" font-weight="400">Socket</text>
+<rect x="309" y="885" width="15" height="15" rx="3" fill="#ffc86d" />
+<text x="333" y="899" font-size="16" fill="#284150" text-anchor="start" font-weight="400">Folded tail</text>
+<rect x="555" y="115" width="880" height="456" rx="14" fill="white" />
+<text x="582" y="156" font-size="22" fill="#142f3d" text-anchor="start" font-weight="700">02   Flex return over the charger input</text>
+<text x="582" y="185" font-size="16" fill="#284150" text-anchor="start" font-weight="400">Section through the cable. Height is exaggerated. Component envelopes are projected.</text>
+<rect x="591.55" y="473" width="809.25" height="23.399999999999977" rx="0" fill="#08796c" />
+<rect x="591.55" y="268.25" width="723.7185" height="81.89999999999998" rx="0" fill="#142f3d" />
+<rect x="591.55" y="268.25" width="584.2785000000001" height="2.339999999999975" rx="0" fill="#15b694" />
+<rect x="591.55" y="343.90999999999997" width="723.7185" height="6.240000000000009" rx="0" fill="#879cac" />
+<rect x="1195.8729999999998" y="254.60000000000002" width="24.90000000000009" height="13.649999999999977" rx="0" fill="#365777" />
+<rect x="1184.6679999999997" y="200.0" width="223.60200000000032" height="54.60000000000002" rx="0" fill="#dc8417" />
+<rect x="1376.5225" y="254.60000000000002" width="31.747499999999945" height="214.89" rx="0" fill="#dc8417" />
+<text x="602" y="236" font-size="16" fill="#08796c" text-anchor="start" font-weight="700">Active surface</text>
+<text x="631" y="318" font-size="20" fill="#fff" text-anchor="start" font-weight="700">Panel body   ·   2.10</text>
+<text x="1143" y="230" font-size="15" fill="#8b5013" text-anchor="start" font-weight="700">Lip</text>
+<rect x="690.0295" y="395" width="129.48000000000002" height="78" rx="0" fill="#365777" />
+<rect x="752.7774999999999" y="424.64" width="149.39999999999986" height="7.019999999999982" rx="0" fill="#69739e" />
+<rect x="752.7774999999999" y="419.96" width="568.2180000000001" height="4.680000000000007" rx="0" fill="#ffc86d" />
+<rect x="1315.2685" y="311.15" width="5.727000000000089" height="4.680000000000007" rx="0" fill="#ffc86d" />
+<polygon fill="#ffc86d" points="1321.00,424.64 1323.27,424.53 1325.54,424.19 1327.78,423.63 1330.01,422.86 1332.19,421.86 1334.33,420.66 1336.42,419.24 1338.45,417.62 1340.41,415.81 1342.29,413.80 1344.09,411.62 1345.80,409.26 1347.41,406.74 1348.91,404.07 1350.31,401.25 1351.59,398.30 1352.74,395.23 1353.78,392.06 1354.68,388.78 1355.45,385.43 1356.09,382.01 1356.58,378.53 1356.94,375.01 1357.15,371.46 1357.22,367.89 1357.15,364.33 1356.94,360.78 1356.58,357.26 1356.09,353.78 1355.45,350.36 1354.68,347.01 1353.78,343.73 1352.74,340.56 1351.59,337.49 1350.31,334.54 1348.91,331.72 1347.41,329.05 1345.80,326.53 1344.09,324.17 1342.29,321.99 1340.41,319.98 1338.45,318.17 1336.42,316.55 1334.33,315.13 1332.19,313.93 1330.01,312.93 1327.78,312.16 1325.54,311.60 1323.27,311.26 1321.00,311.15 1321.00,315.83 1323.08,315.93 1325.16,316.24 1327.22,316.75 1329.26,317.47 1331.27,318.38 1333.23,319.49 1335.15,320.79 1337.01,322.27 1338.81,323.94 1340.53,325.77 1342.18,327.78 1343.75,329.94 1345.23,332.25 1346.61,334.71 1347.89,337.29 1349.06,340.00 1350.13,342.81 1351.07,345.73 1351.90,348.73 1352.61,351.81 1353.19,354.95 1353.65,358.14 1353.97,361.37 1354.17,364.63 1354.24,367.89 1354.17,371.16 1353.97,374.42 1353.65,377.65 1353.19,380.84 1352.61,383.98 1351.90,387.06 1351.07,390.06 1350.13,392.98 1349.06,395.79 1347.89,398.50 1346.61,401.08 1345.23,403.54 1343.75,405.85 1342.18,408.01 1340.53,410.02 1338.81,411.85 1337.01,413.52 1335.15,415.00 1333.23,416.30 1331.27,417.41 1329.26,418.32 1327.22,419.04 1325.16,419.55 1323.08,419.86 1321.00,419.96"/>
+<rect x="862.3375" y="441.8" width="17.429999999999723" height="31.19999999999999" rx="0" fill="#995056" />
+<rect x="889.7275000000002" y="441.8" width="17.429999999999723" height="31.19999999999999" rx="0" fill="#995056" />
+<rect x="928.9449999999999" y="437.9" width="47.31000000000017" height="35.10000000000002" rx="0" fill="#995056" />
+<text x="754.7695000000001" y="461" font-size="16" fill="#fff" text-anchor="middle" font-weight="700">J801</text>
+<text x="884.7475000000002" y="490" font-size="12" fill="white" text-anchor="middle" font-weight="700">C501/553</text>
+<text x="952.5999999999999" y="490" font-size="12" fill="white" text-anchor="middle" font-weight="700">C502</text>
+<text x="753" y="382" font-size="15" fill="#365777" text-anchor="start" font-weight="700">6.00 stiffener</text>
+<polyline fill="none" stroke="#365777" stroke-width="1.2" points="801,389 801,430" />
+<text x="1025" y="380" font-size="15" fill="#8b5013" text-anchor="start" font-weight="700">R 1.395 assumed</text>
+<polyline fill="none" stroke="#8b5013" stroke-width="1.4" points="1183,375 1290,375 1345,373" />
+<text x="595" y="533" font-size="17" fill="#913e47" text-anchor="start" font-weight="700">0.26 at C501/553</text>
+<text x="795" y="533" font-size="17" fill="#913e47" text-anchor="start" font-weight="700">0.34 at C502</text>
+<text x="967" y="533" font-size="16" fill="#284150" text-anchor="start" font-weight="400">Seated gaps with 0.10 solder under each part.</text>
+<text x="595" y="557" font-size="15" fill="#8b5013" text-anchor="start" font-weight="700">During insertion a 0.33 tip leaves 0.23 over C501/553 and 0.13 over C502. Verify with the parts.</text>
+<rect x="555" y="590" width="880" height="343" rx="14" fill="white" />
+<text x="582" y="634" font-size="22" fill="#142f3d" text-anchor="start" font-weight="700">03   Dimensions to qualify</text>
+<polyline fill="none" stroke="#dae3e9" stroke-width="1" points="582,658 1404,658" />
+<text x="582" y="684" font-size="16" fill="#142f3d" text-anchor="start" font-weight="700">Panel / housing</text>
+<text x="810" y="684" font-size="16" fill="#08796c" text-anchor="start" font-weight="700">0.50 per side</text>
+<text x="989" y="684" font-size="15" fill="#284150" text-anchor="start" font-weight="400">Check the actual display frame and adhesive.</text>
+<polyline fill="none" stroke="#dae3e9" stroke-width="1" points="582,701 1404,701" />
+<text x="582" y="727" font-size="16" fill="#142f3d" text-anchor="start" font-weight="700">Window / image</text>
+<text x="810" y="727" font-size="16" fill="#08796c" text-anchor="start" font-weight="700">0.355 per side</text>
+<text x="989" y="727" font-size="15" fill="#284150" text-anchor="start" font-weight="400">Check image position, tilt and viewing angle.</text>
+<polyline fill="none" stroke="#dae3e9" stroke-width="1" points="582,744 1404,744" />
+<text x="582" y="770" font-size="16" fill="#142f3d" text-anchor="start" font-weight="700">BT2 tip / dome sheet</text>
+<text x="810" y="770" font-size="16" fill="#913e47" text-anchor="start" font-weight="700">0.075 nominal</text>
+<text x="989" y="770" font-size="15" fill="#284150" text-anchor="start" font-weight="400">The upper post tolerance can lift the sheet.</text>
+<polyline fill="none" stroke="#dae3e9" stroke-width="1" points="582,787 1404,787" />
+<text x="582" y="813" font-size="16" fill="#142f3d" text-anchor="start" font-weight="700">Keymat / opening</text>
+<text x="810" y="813" font-size="16" fill="#08796c" text-anchor="start" font-weight="700">0.173 nominal</text>
+<text x="989" y="813" font-size="15" fill="#284150" text-anchor="start" font-weight="400">Check full travel, return and adjacent keys.</text>
+<polyline fill="none" stroke="#dae3e9" stroke-width="1" points="582,830 1404,830" />
+<text x="582" y="856" font-size="16" fill="#142f3d" text-anchor="start" font-weight="700">USB-A / rear</text>
+<text x="810" y="856" font-size="16" fill="#08796c" text-anchor="start" font-weight="700">0.450 nominal</text>
+<text x="989" y="856" font-size="15" fill="#284150" text-anchor="start" font-weight="400">Verify case alignment with plugs inserted.</text>
+<text x="582" y="905" font-size="16" fill="#8b5013" text-anchor="start" font-weight="700">Use inert cylinders in both bays. Check tolerances on the actual parts before tooling.</text>
+</svg>

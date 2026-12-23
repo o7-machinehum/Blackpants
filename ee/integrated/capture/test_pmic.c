@@ -50,7 +50,8 @@ static int exercise(void) {
     p[0x91] = 0x15;
     p[0x95] = p[0x9d] = 28;
     p[0x96] = p[0x98] = p[0x9b] = 13;
-    p[0x9e] = 25;
+    p[0x9c] = 13;
+    p[0x9e] = 28;
     p[0x9f] = 9;
     p[0xe3] = 0x11;
     p[0xe7] = 0x33;
@@ -64,7 +65,7 @@ static int exercise(void) {
     CHECK(run(1000, BP_BOOT).status == BP_MATCH);
     CHECK(run(1000, BP_AUX_LOAD_PREFLIGHT).status == BP_MATCH);
     unsigned reads = s.reads;
-    CHECK(reads == 41);
+    CHECK(reads == 43);
     CHECK(bp_check_power(0, 0, 0x36, 100, BP_BOOT).status == BP_INVALID);
     CHECK(bp_check_power(read_mock, &s, 0x37, 1000, BP_BOOT).status == BP_READ_ERROR);
     s.address = 0x34;
@@ -83,9 +84,14 @@ static int exercise(void) {
         CHECK(run(1000, BP_AUX_LOAD_PREFLIGHT).status == BP_READ_ERROR);
     }
     /* Control register changed between first check and last sample. */
-    s.override_at = reads - 5;
+    s.override_at = reads - 6;
     s.substitute = 0;
     CHECK(run(1000, BP_BOOT).status == BP_PHASE_MODE);
+    s.override_at++;
+    s.substitute = 0x17;
+    CHECK(run(1000, BP_BOOT).status == BP_ENABLE);
+    s.substitute = 0x1d;
+    CHECK(run(1000, BP_AUX_LOAD_PREFLIGHT).status == BP_ENABLE);
     s.override_at++;
     s.substitute = 2;
     CHECK(run(1000, BP_BOOT).status == BP_CHARGE_MODE);
@@ -132,7 +138,9 @@ static int exercise(void) {
         {0, 0x80, 3, BP_ENABLE},
         {0, 0x90, 0x0c, BP_ENABLE},
         {0, 0x91, 5, BP_ENABLE},
-        {0, 0x91, 0x1d, BP_ENABLE}, /* Panel enabled before qualification */
+        {0, 0x91, 0x17, BP_ENABLE}, /* Logic enabled early */
+        {0, 0x91, 0x1d, BP_ENABLE}, /* Panel enabled early */
+        {0, 0x91, 0x1f, BP_ENABLE},
         {0, 0x83, 40, BP_SETPOINT},
         {0, 0x84, 47, BP_SETPOINT},
         {0, 0x85, 86, BP_SETPOINT},
@@ -140,8 +148,9 @@ static int exercise(void) {
         {0, 0x96, 28, BP_SETPOINT},
         {0, 0x98, 28, BP_SETPOINT},
         {0, 0x9b, 28, BP_SETPOINT},
+        {0, 0x9c, 28, BP_SETPOINT}, /* 3.3 V would overdrive the logic rail */
         {0, 0x9d, 13, BP_SETPOINT},
-        {0, 0x9e, 28, BP_SETPOINT}, /* 3.3 V plus tolerance may exceed IOVCC */
+        {0, 0x9e, 25, BP_SETPOINT}, /* Obsolete single-rail setting */
         {0, 0x9e, 23, BP_SETPOINT},
         {0, 0x9f, 8, BP_SETPOINT},
         {0, 0xe1, 0x20, BP_TYPE_C},
@@ -162,6 +171,19 @@ static int exercise(void) {
         CHECK(r.address == (failures[i].secondary ? 0x37 : 0x34));
         v[reg] = saved;
     }
+    /* Check every pair of panel voltage codes, including reserved values. */
+    for (int logic = 0; logic < 32; ++logic) {
+        for (int panel = 0; panel < 32; ++panel) {
+            p[0x9c] = logic;
+            p[0x9e] = panel;
+            int ok = logic == 13 && panel == 28;
+            CHECK((run(1000, BP_BOOT).status == BP_MATCH) == ok);
+            CHECK((run(1000, BP_AUX_LOAD_PREFLIGHT).status == BP_MATCH) == ok);
+        }
+    }
+    p[0x9c] = 13;
+    p[0x9e] = 28;
+
     /* Check every Type-C indication and every input limit. */
     for (int cc = 0; cc < 64; ++cc) {
         p[0xe7] = cc;

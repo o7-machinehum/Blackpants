@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / Keyboard lighting")
-		(date "2026-12-16")
-		(rev "D3-01")
+		(date "2026-12-23")
+		(rev "D3-02")
 		(company "Rootkit Labs")
 	)
 	(lib_symbols
@@ -2080,7 +2080,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5175309.pdf"
 			(at 102.87 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2091,7 +2091,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "White side-emitting keyboard LED. Cathode mark at pad 1. Populate both strings from one bin."
 			(at 102.87 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2103,7 +2103,7 @@
 			)
 		)
 		
-		(property "MPN" "LTW-010DCG"
+		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 102.87 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -2130,6 +2130,15 @@
 		)
 	
 		(property "Manufacturer" "Lite-On"
+			(at 102.87 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5175309"
 			(at 102.87 63.5 0)
 			(hide yes)
 			(effects
@@ -2523,7 +2532,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Vishay_IFSC-1515AH_4x4x1.8mm"
+		(property "Footprint" "blackpants:L_MetalLions_MNR4018_4x4mm"
 			(at 57.15 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2534,7 +2543,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C20612489"
 			(at 57.15 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2545,7 +2554,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "Shielded inductor, 1.70 A minimum saturation current, 1.50 A minimum heat rating."
 			(at 57.15 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2557,7 +2566,7 @@
 			)
 		)
 		
-		(property "MPN" "IFSC1515AHER6R8M01"
+		(property "MPN" "MNR4018T6R8MT"
 			(at 57.15 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -2583,7 +2592,25 @@
 			)
 		)
 	
-		(property "Manufacturer" "Vishay"
+		(property "Manufacturer" "MetalLions"
+			(at 57.15 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20612489"
+			(at 57.15 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "20%"
 			(at 57.15 63.5 0)
 			(hide yes)
 			(effects
@@ -2634,7 +2661,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5175309.pdf"
 			(at 92.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2645,7 +2672,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "White side-emitting keyboard LED. Cathode mark at pad 1. Populate both strings from one bin."
 			(at 92.71 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2657,7 +2684,7 @@
 			)
 		)
 		
-		(property "MPN" "LTW-010DCG"
+		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 92.71 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -2684,6 +2711,15 @@
 		)
 	
 		(property "Manufacturer" "Lite-On"
+			(at 92.71 63.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5175309"
 			(at 92.71 63.5 0)
 			(hide yes)
 			(effects
@@ -2734,7 +2770,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5175309.pdf"
 			(at 92.71 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -2745,7 +2781,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "White side-emitting keyboard LED. Cathode mark at pad 1. Populate both strings from one bin."
 			(at 92.71 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -2757,7 +2793,7 @@
 			)
 		)
 		
-		(property "MPN" "LTW-010DCG"
+		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 92.71 52.07 90)
 			(hide yes)
 			(show_name no)
@@ -2784,6 +2820,15 @@
 		)
 	
 		(property "Manufacturer" "Lite-On"
+			(at 92.71 52.07 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5175309"
 			(at 92.71 52.07 0)
 			(hide yes)
 			(effects
@@ -2834,7 +2879,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5175309.pdf"
 			(at 92.71 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -2845,7 +2890,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "White side-emitting keyboard LED. Cathode mark at pad 1. Populate both strings from one bin."
 			(at 92.71 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -2857,7 +2902,7 @@
 			)
 		)
 		
-		(property "MPN" "LTW-010DCG"
+		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 92.71 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -2884,6 +2929,15 @@
 		)
 	
 		(property "Manufacturer" "Lite-On"
+			(at 92.71 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5175309"
 			(at 92.71 40.64 0)
 			(hide yes)
 			(effects
@@ -3339,7 +3393,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5175309.pdf"
 			(at 92.71 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3350,7 +3404,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "White side-emitting keyboard LED. Cathode mark at pad 1. Populate both strings from one bin."
 			(at 92.71 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3362,7 +3416,7 @@
 			)
 		)
 		
-		(property "MPN" "LTW-010DCG"
+		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 92.71 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -3396,6 +3450,15 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C5175309"
+			(at 92.71 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		))
 	(symbol
 		(lib_id "Device:C")
@@ -3409,7 +3472,7 @@
 		(dnp no)
 		(uuid "a0a0ac61-d74b-46b4-80c1-27ca836236e0")
 		(property "Reference" "C44"
-			(at 83.82 66.548 0)
+			(at 85.5 57.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3419,8 +3482,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
-			(at 83.82 71.12 0)
+		(property "Value" "2.2uF 50V"
+			(at 82.4 60.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3430,7 +3493,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 88.5952 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3441,7 +3504,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL31B225KBHNNN.do"
 			(at 87.63 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3463,7 +3526,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C50254"
 			(at 87.63 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3474,7 +3537,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A105KB8NNNC"
+		(property "MPN" "CL31B225KBHNNNE"
 			(at 87.63 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3500,7 +3563,7 @@
 			)
 		)
 	
-		(property "Dielectric" "X5R"
+		(property "Dielectric" "X7R"
 			(at 87.63 68.58 0)
 			(hide yes)
 			(effects
@@ -3706,7 +3769,7 @@
 			)
 		)
 		
-		(property "MPN" "RC0402FR-0710RL"
+		(property "MPN" "0402WGF100JTCE"
 			(at 97.79 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -3732,7 +3795,7 @@
 			)
 		)
 	
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 97.79 83.82 0)
 			(hide yes)
 			(effects
@@ -3742,6 +3805,15 @@
 			)
 		)
 		(property "Tolerance" "1%"
+			(at 97.79 83.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25077"
 			(at 97.79 83.82 0)
 			(hide yes)
 			(effects
@@ -3792,7 +3864,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5175309.pdf"
 			(at 102.87 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -3803,7 +3875,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "White side-emitting keyboard LED. Cathode mark at pad 1. Populate both strings from one bin."
 			(at 102.87 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -3815,7 +3887,7 @@
 			)
 		)
 		
-		(property "MPN" "LTW-010DCG"
+		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 102.87 52.07 90)
 			(hide yes)
 			(show_name no)
@@ -3842,6 +3914,15 @@
 		)
 	
 		(property "Manufacturer" "Lite-On"
+			(at 102.87 52.07 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5175309"
 			(at 102.87 52.07 0)
 			(hide yes)
 			(effects
@@ -3970,7 +4051,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5175309.pdf"
 			(at 102.87 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -3981,7 +4062,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "White side-emitting keyboard LED. Cathode mark at pad 1. Populate both strings from one bin."
 			(at 102.87 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -3993,7 +4074,7 @@
 			)
 		)
 		
-		(property "MPN" "LTW-010DCG"
+		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 102.87 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -4020,6 +4101,15 @@
 		)
 	
 		(property "Manufacturer" "Lite-On"
+			(at 102.87 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5175309"
 			(at 102.87 40.64 0)
 			(hide yes)
 			(effects
@@ -4224,7 +4314,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5175309.pdf"
 			(at 102.87 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4235,7 +4325,7 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
+		(property "Description" "White side-emitting keyboard LED. Cathode mark at pad 1. Populate both strings from one bin."
 			(at 102.87 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4247,7 +4337,7 @@
 			)
 		)
 		
-		(property "MPN" "LTW-010DCG"
+		(property "MPN" "LTW-010DCG-PM-HP8"
 			(at 102.87 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -4274,6 +4364,15 @@
 		)
 	
 		(property "Manufacturer" "Lite-On"
+			(at 102.87 74.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5175309"
 			(at 102.87 74.93 0)
 			(hide yes)
 			(effects

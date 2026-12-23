@@ -1,4 +1,4 @@
-"""Measure bypass land access on the D3-01 front and rear X2 artwork.
+"""Measure bypass land access on the D3-02 front and rear X2 artwork.
 
 Coordinates are mm in board view. Measure pad centre to first supply
 barrel or same-layer destination land, and ground pad centre to a barrel.
@@ -23,6 +23,10 @@ check = copper.require
 # Reference groups taken from the schematic. Include the regulators'
 # local inductors where the capacitors sit on a switching stage output.
 GROUPS = {
+    "U1": [7, 8, 9, 10, 11],
+    "U102": [123],
+    "U922": [921],
+    "U923": [925],
     "U201": [
         *range(201, 213),
         *range(220, 227),
@@ -60,9 +64,11 @@ GROUPS = {
         526,
         528,
         531,
+        532,
         533,
         534,
         535,
+        553,
     ],
     "U502": [540, 541, 542, 549, 550, 551, 552],
     "L501": [514],
@@ -72,6 +78,12 @@ GROUPS = {
     "L505": [544],
     "L506": [543],
     "L507": [545],
+    "J801": [401, 402, 804],
+    "U802": [803],
+    "U801": [801],
+    "D801": [802],  # Rectifier cathode carries LED current. U801.5 senses OVP.
+    "U15": [32],
+    "D13": [44],
 }
 
 

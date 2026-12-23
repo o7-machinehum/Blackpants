@@ -1,6 +1,7 @@
 """Independent checks for the estimated DDR3L channels."""
 
 import csv
+import os
 import unittest
 from dataclasses import replace
 from pathlib import Path
@@ -78,23 +79,38 @@ class Board(unittest.TestCase):
             net.termination(w, replace(opt, ck_bypass_pf=None), True), 1 / 30
         )
 
+    @unittest.skipUnless(os.getenv("MURATA_MODELS"), "Provide Murata model archives")
+    def test_clock_inductor_fits(self):
+        # Compare each component at its terminals before mounting.
+        fit = net.ClockParts(coil_mount_nh=0, series_mount_nh=0)
+        lib = replace(fit, archive_dir=os.environ["MURATA_MODELS"])
+        ghz = np.r_[0, np.geomspace(0.002, 3.5, 601), np.linspace(0.05, 3.5, 501)]
+        w = 2 * np.pi * ghz / 1000
+        for i in (0, 2, 4):
+            z = lib.coil_z(w, i) - 0.05
+            approx = fit.coil_z(w, i) - 0.05
+            self.assertGreater(approx.real.min(), 0)
+            error = np.abs((approx - z) / z)
+            self.assertLess(error.max(), 0.007)
+            self.assertLess(error[(ghz >= 0.3) & (ghz <= 0.4)].max(), 0.0014)
+
     def test_single_rank_option(self):
         clk = net.Channel(vdd=1.283, corner=1, ranks=1)
         fitted = net.clock_summary(clk, 360)
         isolated = net.clock_summary(replace(clk, ck2="open"), 360)
         self.assertFalse(isolated["extra_edges"])
-        # 360 MHz, 1.283 V, 3.3 pF on CK0, approximate passives.
+        # 360 MHz, 1.283 V, 3.3 pF on CK0, passive coil approximations.
         # Reference values from the independent nodal solve in test_clock_nodes.py.
-        self.assertAlmostEqual(isolated["vmin"], 0.266255, delta=0.0001)
-        self.assertAlmostEqual(fitted["vmin"], 0.216353, delta=0.0001)
+        self.assertAlmostEqual(isolated["vmin"], 0.267616, delta=0.0001)
+        self.assertAlmostEqual(fitted["vmin"], 0.216828, delta=0.0001)
         # Reproduce the earlier fixed-midpoint comparison.
         fixed = replace(clk, ck_bypass_pf=None)
         self.assertAlmostEqual(
-            net.clock_summary(fixed, 360)["vmin"], 0.218570, delta=0.0001
+            net.clock_summary(fixed, 360)["vmin"], 0.218998, delta=0.0001
         )
         self.assertAlmostEqual(
             net.clock_summary(replace(fixed, ck2="open"), 360)["vmin"],
-            0.269401,
+            0.270729,
             delta=0.0001,
         )
         with self.assertRaisesRegex(ValueError, "single-rank"):
@@ -104,7 +120,7 @@ class Board(unittest.TestCase):
         # With cross caps open and midpoints fixed, reduce to two
         # independent scalar circuits, even with mismatched inductors.
         parts = net.ClockParts(
-            inductors=(6.936, 6.664, 7.35, 7.65, 5.5, 5.7),
+            inductors=(6.936, 6.664, 7.35, 7.65, 6.1, 6.3),
             capacitor=0.0,
             upstream_pf=0.0,
         )
@@ -149,7 +165,7 @@ class Board(unittest.TestCase):
                 np.testing.assert_allclose(v, y[k][j], atol=2e-6)
 
     def test_clock_reciprocity(self):
-        parts = net.ClockParts(inductors=(6.936, 6.664, 7.35, 7.65, 5.7, 5.5))
+        parts = net.ClockParts(inductors=(6.936, 6.664, 7.35, 7.65, 6.3, 6.1))
         opt = net.Channel(ck_parts=parts)
         w = driver.angular_grid(5e5 / 348, 2, 256)
         pair = net.clock_pair(opt, w)
@@ -182,7 +198,7 @@ class Board(unittest.TestCase):
         self.assertEqual(set(p) & {"C338", "C339", "tee"}, {"C338", "C339", "tee"})
         self.assertGreater(np.max(abs(p["C339"] - p["C338"])), 0.05)
         self.assertAlmostEqual(
-            net.clock_summary(opt, 336)["vmin"], 0.206243, delta=0.0001
+            net.clock_summary(opt, 336)["vmin"], 0.203569, delta=0.0001
         )
         for mount in ("capacitor", "upstream_pf"):
             cfg = replace(opt, ck_parts=replace(opt.ck_parts, **{mount: 0.0}))

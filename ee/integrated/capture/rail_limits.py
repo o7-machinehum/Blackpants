@@ -1,4 +1,4 @@
-"""Tolerance checks for the D3-01 feedback dividers and reset chain.
+"""Tolerance checks for the D3-02 feedback dividers and reset chain.
 
 Run with Python 3.10+. Assumes settled outputs, an unloaded TP904 and
 the fitted order codes. This calculation excludes load steps, glitches,
@@ -55,14 +55,15 @@ PFM = Range(0.495, 0.500, 0.510)
 DRAM = Divider(19.6 + 19.6, 22, 70)  # R314/R315 and R316
 # R920 and R922 are 25 ppm/K. R921 is 10 ppm/K.
 IO = Divider(56 + 56, 20, 70, bottom_ppm=10)
-# TPS3780A. Both outputs drive IO_PG. R927 joins IO_PG to U302 PG and U304 MR.
-PL = Divider(33, 20, 15, top_ppm=10, bottom_ppm=10)  # R925 and R926
+# TPS3779A drives the two inputs of U923 separately. R927 joins the
+# open-drain AND output to U302 PG and U304 MR.
+PL = Divider(16.5, 10, 15, top_ppm=10, bottom_ppm=10)  # R925 and R926
 # R924 and R928. Include 100 nA U7 PG leakage plus the SENSE2 input.
 SENSE = Divider(2.2, 19.6, 100 + 15)
 FALL = Range(1.188 * 0.99, 1.188, 1.188 * 1.01)
 RISE = Range(1.194 * 0.99, 1.194, 1.194 * 1.01)
 
-# TPS389001DSER with R334 and R335. Stack ±1% reference error and
+# TPS389001QDSERQ1 with R334 and R335. Stack ±1% reference error and
 # 0.325–0.825% hysteresis on release, even though TI also limits VITP.
 # Allow the worst quoted SENSE current in either direction.
 CLDO3 = Divider(19.6, 11.8, 100)
@@ -72,17 +73,42 @@ CLDO3_RISE = Range(
 )
 
 
+def reset_levels(extra_sink_ua: float = 5.0) -> dict[str, float]:
+    """Static margins in mV at the 1.65 V end of the shared BLDO2 rail.
+
+    The TPS3779 outputs drive separate AUP inputs. The open-drain gate
+    output shares MR with U302. Budget 5 mV each for supply and ground
+    differences between the small devices, 10 mV for the converter ground.
+    Extra sink current covers the unspecified MR load, probe and leakage.
+    Negative margins identify conditions that need attention.
+    """
+    if not isfinite(extra_sink_ua) or extra_sink_ua < 0:
+        raise ValueError("Enter a finite nonnegative sink current")
+    minimum = 1650.0
+    difference = 5.0
+    # R331 at +1% initial and +200 ppm/K for 100 K. µA × kΩ gives mV.
+    rmax = 47 * 1.03
+    leakage = 0.75 + 0.10 + extra_sink_ua  # U923 IOZ, U302 PG, other
+    return {
+        "U923 input low": 0.30 * minimum - 250 - difference,
+        "U923 input high": 0.8 * (minimum - difference) - difference - 0.7 * minimum,
+        "U304 low from U923": 0.25 * minimum - 390 - difference,
+        "U304 low from U302": 0.25 * minimum - 400 - 10,
+        "U304 high": 0.30 * minimum - 2 * difference - rmax * leakage,
+    }
+
+
 def reset_delay_ms(delta_c: float, leakage_na: float = 50.0) -> Range:
     """C341 charge time from zero, plus the typical open-CT offset.
 
-    C0G tolerance is 2% and drift is 30 ppm/K. Allow leakage in both
+    C0G tolerance is 5% and drift is 30 ppm/K. Allow leakage in both
     directions. TI gives a typical time offset only. Verify on hardware.
     """
     if not isfinite(leakage_na) or not 0 <= leakage_na < 900:
         raise ValueError("Leakage must be below the minimum 900 nA CT current")
     if not isfinite(delta_c) or not 0 <= delta_c <= 100:
         raise ValueError("Use absolute temperature change from 25 °C, up to 100 °C")
-    tolerance = 0.02 + delta_c * 30e-6
+    tolerance = 0.05 + delta_c * 30e-6
     leakage_ua = leakage_na / 1000
     return Range(
         15 * (1 - tolerance) * 1.17 / (1.35 + leakage_ua) + 0.025,
@@ -162,7 +188,7 @@ class Coil:
 def winding(vin: float, vout: float, amps: float, uh: float, mhz: float) -> Coil:
     """Steady CCM approximation at measured L and frequency, TI equations 5–6.
 
-    Resistance is 26 mΩ at the catalog test point. The resulting loss omits
+    Resistance is 25 mΩ maximum at the catalog test point. The resulting loss omits
     temperature, switching loss and the AC components of magnetic loss.
     """
     if (
@@ -174,7 +200,7 @@ def winding(vin: float, vout: float, amps: float, uh: float, mhz: float) -> Coil
     if amps <= ripple / 2:
         raise ValueError("Outside positive continuous conduction")
     ms = amps**2 + ripple**2 / 12
-    return Coil(ripple, amps + ripple / 2, sqrt(ms), 26 * ms)
+    return Coil(ripple, amps + ripple / 2, sqrt(ms), 25 * ms)
 
 
 def dram_load_a() -> float:
@@ -187,6 +213,8 @@ def dram_load_a() -> float:
 
 
 def main():
+    for name, mv in reset_levels().items():
+        print(f"{name:36s} {mv:+7.3f} mV")
     for name, vout, amps in [("L301", 1.450, dram_load_a()), ("L902", 3.247, 1.120025)]:
         for uh, mhz in [(0.47, 2), (0.329, 2), (0.329, 1.6), (0.22372, 2)]:
             coil = winding(4.5, vout, amps, uh, mhz)

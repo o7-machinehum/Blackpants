@@ -6,9 +6,9 @@
 	(paper "A3")
 	(title_block
 		(title "Blackpants / DDR3L controls and supplies")
-		(rev "D3-01")
+		(rev "D3-02")
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523:A523"
@@ -16816,6 +16816,193 @@
 			)
 			(embedded_fonts no)
 		)
+	
+		(symbol
+		  "A523Power:TPS389001QDSERQ1"
+		  (pin_names
+		    (offset 1.016)
+		  )
+		  (exclude_from_sim no)
+		  (in_bom yes)
+		  (on_board yes)
+		  (in_pos_files yes)
+		  (duplicate_pin_numbers_are_jumpers no)
+		  (property "Reference" "U"
+		    (at 0 15.24 0)
+		    (show_name no)
+		    (do_not_autoplace no)
+		    (effects
+		      (font
+		        (size 1.27 1.27)
+		      )
+		    )
+		  )
+		  (property "Value" "TPS389001QDSERQ1"
+		    (at 0 -12.7 0)
+		    (show_name no)
+		    (do_not_autoplace no)
+		    (effects
+		      (font
+		        (size 1.27 1.27)
+		      )
+		    )
+		  )
+		  (property "Footprint" ""
+		    (at 0 0 0)
+		    (show_name no)
+		    (do_not_autoplace no)
+		    (hide yes)
+		    (effects
+		      (font
+		        (size 1.27 1.27)
+		      )
+		    )
+		  )
+		  (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3890-q1.pdf"
+		    (at 0 0 0)
+		    (show_name no)
+		    (do_not_autoplace no)
+		    (hide yes)
+		    (effects
+		      (font
+		        (size 1.27 1.27)
+		      )
+		    )
+		  )
+		  (property "Description" ""
+		    (at 0 0 0)
+		    (show_name no)
+		    (do_not_autoplace no)
+		    (hide yes)
+		    (effects
+		      (font
+		        (size 1.27 1.27)
+		      )
+		    )
+		  )
+		  (symbol "TPS389001QDSERQ1_0_1"
+		    (rectangle
+		      (start -10.1600 -10.1600)
+		      (end 10.1600 12.7000)
+		      (stroke
+		        (width 0.254)
+		        (type default)
+		      )
+		      (fill
+		        (type background)
+		      )
+		    )
+		    (pin power_in line
+		      (at -13.97 10.16 0)
+		      (length 3.81)
+		      (name "VDD"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "4"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin input line
+		      (at -13.97 7.62 0)
+		      (length 3.81)
+		      (name "~{MR}"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "3"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin input line
+		      (at -13.97 0 0)
+		      (length 3.81)
+		      (name "SENSE"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "1"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin power_in line
+		      (at -13.97 -7.62 0)
+		      (length 3.81)
+		      (name "GND"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "2"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin open_collector line
+		      (at 13.97 0 180)
+		      (length 3.81)
+		      (name "~{RESET}"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "6"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		    (pin input line
+		      (at 13.97 -5.08 180)
+		      (length 3.81)
+		      (name "CT"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		      (number "5"
+		        (effects
+		          (font
+		            (size 1.27 1.27)
+		          )
+		        )
+		      )
+		    )
+		  )
+		  (embedded_fonts no)
+		)
 	)
 	(junction
 		(at 109.22 64.77)
@@ -22612,7 +22799,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "A523"
+		(property "MPN" "A523H00X0000"
 			(at 71.12 41.91 0)
 			(effects
 				(font
@@ -24222,7 +24409,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 71.12 41.91 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 247.65 128.27 0)
@@ -25478,7 +25674,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d6b53221-b562-4163-9c48-2cbf9b332717")
-		(property "Datasheet" "https://ds.yuden.co.jp/TYCOMPAS/ut/detail?pn=LSEUC2016KKTR47M&u=M"
+		(property "Datasheet" "https://cdn.semikey.com/upload/pdfs/b1/76/b1760102e79afe38e35532830d61183c.pdf"
 			(at 104.14 173.99 90)
 			(effects
 				(font
@@ -25487,7 +25683,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "470 nH shielded power inductor, 6.3 A saturation, 26 mOhm max"
+		(property "Description" "470 nH molded inductor, 25 mOhm maximum DCR, 6.5 A typical saturation current"
 			(at 104.14 173.99 90)
 			(effects
 				(font
@@ -25496,7 +25692,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "blackpants:L_Taiyo-Yuden_LSEUC2016KK_2.0x1.6mm"
+		(property "Footprint" "blackpants:L_Cjiang_FTC201610S"
 			(at 104.14 173.99 90)
 			(effects
 				(font
@@ -25506,7 +25702,7 @@
 			)
 		)
 		
-		(property "MPN" "LSEUC2016KKTR47M"
+		(property "MPN" "FTC201610SR47MBCB"
 			(at 104.14 173.99 90)
 			(effects
 				(font
@@ -25515,7 +25711,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Taiyo Yuden"
+		(property "Manufacturer" "Cjiang"
 			(at 104.14 173.99 90)
 			(effects
 				(font
@@ -25548,7 +25744,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C48888280"
+			(at 104.14 173.99 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 134.62 179.07 0)
@@ -25860,7 +26065,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "25445ee1-9684-4495-b600-ca73aef7237f")
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A106KP8NNN.do"
 			(at 86.36 203.2 0)
 			(effects
 				(font
@@ -25896,7 +26101,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C962136"
+		(property "LCSC" "C19702"
 			(at 86.36 203.2 0)
 			(effects
 				(font
@@ -25905,7 +26110,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL10A106KO8NQNC"
+		(property "MPN" "CL10A106KP8NNNC"
 			(at 86.36 203.2 0)
 			(effects
 				(font
@@ -25932,7 +26137,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 10V"
 			(at 88.773 204.2795 0)
 			(effects
 				(font
@@ -25941,7 +26146,7 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "10V"
 			(at 86.36 203.2 0)
 			(effects
 				(font
@@ -25967,7 +26172,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "694969ed-f017-4529-b26d-86d4acd91547")
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A106KP8NNN.do"
 			(at 100.33 203.2 0)
 			(effects
 				(font
@@ -26003,7 +26208,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C962136"
+		(property "LCSC" "C19702"
 			(at 100.33 203.2 0)
 			(effects
 				(font
@@ -26012,7 +26217,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL10A106KO8NQNC"
+		(property "MPN" "CL10A106KP8NNNC"
 			(at 100.33 203.2 0)
 			(effects
 				(font
@@ -26039,7 +26244,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 10V"
 			(at 102.743 204.2795 0)
 			(effects
 				(font
@@ -26048,7 +26253,7 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "10V"
 			(at 100.33 203.2 0)
 			(effects
 				(font
@@ -26464,7 +26669,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cb45f8bf-9936-4a48-b93b-0a707ac538b6")
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A106KP8NNN.do"
 			(at 228.6 212.09 0)
 			(effects
 				(font
@@ -26500,7 +26705,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C962136"
+		(property "LCSC" "C19702"
 			(at 228.6 212.09 0)
 			(effects
 				(font
@@ -26509,7 +26714,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL10A106KO8NQNC"
+		(property "MPN" "CL10A106KP8NNNC"
 			(at 228.6 212.09 0)
 			(effects
 				(font
@@ -26536,7 +26741,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 10V"
 			(at 231.013 213.1695 0)
 			(effects
 				(font
@@ -26545,7 +26750,7 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "10V"
 			(at 228.6 212.09 0)
 			(effects
 				(font
@@ -26571,7 +26776,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "73696dd8-a7a6-46d8-a6b1-f7b4bd3a6a0b")
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A106KP8NNN.do"
 			(at 242.57 212.09 0)
 			(effects
 				(font
@@ -26607,7 +26812,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C962136"
+		(property "LCSC" "C19702"
 			(at 242.57 212.09 0)
 			(effects
 				(font
@@ -26616,7 +26821,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL10A106KO8NQNC"
+		(property "MPN" "CL10A106KP8NNNC"
 			(at 242.57 212.09 0)
 			(effects
 				(font
@@ -26643,7 +26848,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 10V"
 			(at 244.983 213.1695 0)
 			(effects
 				(font
@@ -26652,7 +26857,7 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "10V"
 			(at 242.57 212.09 0)
 			(effects
 				(font
@@ -26785,7 +26990,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0dd74b17-1f2f-435c-873d-3ef4b71db895")
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do"
 			(at 326.39 212.09 0)
 			(effects
 				(font
@@ -26821,7 +27026,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C5355402"
+		(property "LCSC" "C2762594"
 			(at 326.39 212.09 0)
 			(effects
 				(font
@@ -26830,7 +27035,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL10A226MPCNUBE"
+		(property "MPN" "CL10A226MO7JZNC"
 			(at 326.39 212.09 0)
 			(effects
 				(font
@@ -26866,7 +27071,7 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "10V"
+		(property "Voltage" "16V"
 			(at 326.39 212.09 0)
 			(effects
 				(font
@@ -26892,7 +27097,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "64d73417-3257-4912-96e2-350bcbca641d")
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A226MO7JZN.do"
 			(at 340.36 212.09 0)
 			(effects
 				(font
@@ -26928,7 +27133,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C5355402"
+		(property "LCSC" "C2762594"
 			(at 340.36 212.09 0)
 			(effects
 				(font
@@ -26937,7 +27142,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL10A226MPCNUBE"
+		(property "MPN" "CL10A226MO7JZNC"
 			(at 340.36 212.09 0)
 			(effects
 				(font
@@ -26973,7 +27178,7 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "10V"
+		(property "Voltage" "16V"
 			(at 340.36 212.09 0)
 			(effects
 				(font
@@ -26999,7 +27204,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cbf7f78f-df1a-46f7-a690-2e2ced5344bd")
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL05A474KP5NNN.do"
 			(at 391.16 212.09 0)
 			(effects
 				(font
@@ -27035,7 +27240,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C92361"
+		(property "LCSC" "C47339"
 			(at 391.16 212.09 0)
 			(effects
 				(font
@@ -27044,7 +27249,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL05A474KA5NNNC"
+		(property "MPN" "CL05A474KP5NNNC"
 			(at 391.16 212.09 0)
 			(effects
 				(font
@@ -27080,7 +27285,7 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "25V"
+		(property "Voltage" "10V"
 			(at 391.16 212.09 0)
 			(effects
 				(font
@@ -27442,7 +27647,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 184.15 194.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 172.72 186.69 0)
@@ -27602,7 +27816,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 134.62 205.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 160.02 205.74 0)
@@ -27664,7 +27887,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 160.02 205.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 191.77 205.74 0)
@@ -27726,7 +27958,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 191.77 205.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 133.35 259.08 90)
@@ -28076,7 +28317,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" ""
+			(at 146.05 250.19 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 67.31 273.05 0)
@@ -28085,7 +28335,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3b25c88f-ff58-45f1-97c2-291fd6e28a0d")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR014001"
 			(at 67.31 279.4 0)
 			(hide yes)
 			(effects
@@ -28132,7 +28382,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/988d3614-be63-4fa1-a3b5-9d1c0e9caf0a/3863caa2-e617-5204-8634-5ba2755eedac"
-					(reference "#PWR01")
+					(reference "#PWR014001")
 					(unit 1)
 				)
 			)
@@ -28173,7 +28423,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2024/10/C521066.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C7295738.pdf"
 			(at 307.34 49.53 0)
 			(hide yes)
 			(effects
@@ -28182,7 +28432,7 @@
 				)
 			)
 		)
-		(property "Description" "6.8 nH multilayer chip inductor, SO-DIMM clock branch"
+		(property "Description" "6.8 nH, 2% multilayer inductor. 0.6 A. SO-DIMM CK0 branch."
 			(at 307.34 49.53 0)
 			(hide yes)
 			(effects
@@ -28191,7 +28441,7 @@
 				)
 			)
 		)
-		(property "MPN" "LQG15HS6N8G02D"
+		(property "MPN" "LQG15HN6N8G02D"
 			(at 307.34 49.53 0)
 			(hide yes)
 			(effects
@@ -28200,7 +28450,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Murata Electronics"
 			(at 307.34 49.53 0)
 			(hide yes)
 			(effects
@@ -28226,7 +28476,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C7295738"
+			(at 307.34 49.53 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:L_Small")
 		(at 307.34 58.42 90)
@@ -28262,7 +28521,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2024/10/C521066.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C7295738.pdf"
 			(at 307.34 58.42 0)
 			(hide yes)
 			(effects
@@ -28271,7 +28530,7 @@
 				)
 			)
 		)
-		(property "Description" "6.8 nH multilayer chip inductor, SO-DIMM clock branch"
+		(property "Description" "6.8 nH, 2% multilayer inductor. 0.6 A. SO-DIMM CK0 branch."
 			(at 307.34 58.42 0)
 			(hide yes)
 			(effects
@@ -28280,7 +28539,7 @@
 				)
 			)
 		)
-		(property "MPN" "LQG15HS6N8G02D"
+		(property "MPN" "LQG15HN6N8G02D"
 			(at 307.34 58.42 0)
 			(hide yes)
 			(effects
@@ -28289,7 +28548,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Murata Electronics"
 			(at 307.34 58.42 0)
 			(hide yes)
 			(effects
@@ -28315,7 +28574,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C7295738"
+			(at 307.34 58.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:L_Small")
 		(at 307.34 69.85 90)
@@ -28645,7 +28913,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.6nH"
+		(property "Value" "6.2nH"
 			(at 276.86 52.07 90)
 			(effects
 				(font
@@ -28663,7 +28931,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2024/10/C521066.pdf"
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/P02/JELF243B-0010.pdf#page=3"
 			(at 274.32 49.53 0)
 			(hide yes)
 			(effects
@@ -28672,7 +28940,7 @@
 				)
 			)
 		)
-		(property "Description" "5.6 nH multilayer chip inductor, SO-DIMM clock trunk"
+		(property "Description" "6.2 nH multilayer chip inductor, SO-DIMM clock trunk"
 			(at 274.32 49.53 0)
 			(hide yes)
 			(effects
@@ -28681,7 +28949,7 @@
 				)
 			)
 		)
-		(property "MPN" "LQG15HS5N6B02D"
+		(property "MPN" "LQG15HS6N2B02D"
 			(at 274.32 49.53 0)
 			(hide yes)
 			(effects
@@ -28708,7 +28976,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C162545"
+		(property "LCSC" "C576528"
 			(at 274.32 49.53 0)
 			(hide yes)
 			(effects
@@ -28743,7 +29011,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.6nH"
+		(property "Value" "6.2nH"
 			(at 276.86 60.96 90)
 			(effects
 				(font
@@ -28761,7 +29029,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://robu-prod-media.s3.ap-south-1.amazonaws.com/uploads/2024/10/C521066.pdf"
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/P02/JELF243B-0010.pdf#page=3"
 			(at 274.32 58.42 0)
 			(hide yes)
 			(effects
@@ -28770,7 +29038,7 @@
 				)
 			)
 		)
-		(property "Description" "5.6 nH multilayer chip inductor, SO-DIMM clock trunk"
+		(property "Description" "6.2 nH multilayer chip inductor, SO-DIMM clock trunk"
 			(at 274.32 58.42 0)
 			(hide yes)
 			(effects
@@ -28779,7 +29047,7 @@
 				)
 			)
 		)
-		(property "MPN" "LQG15HS5N6B02D"
+		(property "MPN" "LQG15HS6N2B02D"
 			(at 274.32 58.42 0)
 			(hide yes)
 			(effects
@@ -28806,7 +29074,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C162545"
+		(property "LCSC" "C576528"
 			(at 274.32 58.42 0)
 			(hide yes)
 			(effects
@@ -28930,7 +29198,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C85902"
+			(at 264.16 53.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 149.86 121.92 0)
@@ -29231,7 +29508,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A523Power:TPS389001DSER")
+		(lib_id "A523Power:TPS389001QDSERQ1")
 		(at 81.28 259.08 0)
 		(unit 1)
 		(in_bom yes)
@@ -29246,7 +29523,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS389001DSER"
+		(property "Value" "TPS389001QDSERQ1"
 			(at 81.28 245.11 0)
 			(effects
 				(font
@@ -29263,7 +29540,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3890.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3890-q1.pdf"
 			(at 81.28 259.08 0)
 			(hide yes)
 			(effects
@@ -29281,7 +29558,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPS389001DSER"
+		(property "MPN" "TPS389001QDSERQ1"
 			(at 81.28 259.08 0)
 			(hide yes)
 			(effects
@@ -29307,7 +29584,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C2066939"
+			(at 81.28 259.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 22.86 254 0)
@@ -29535,7 +29821,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C19190033.pdf"
 			(at 104.14 267.97 0)
 			(hide yes)
 			(effects
@@ -29544,7 +29830,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "15 nF 25 V C0G timing capacitor. 5% initial tolerance, 30 ppm/K."
 			(at 104.14 267.97 0)
 			(hide yes)
 			(effects
@@ -29562,7 +29848,7 @@
 				)
 			)
 		)
-		(property "MPN" "C0603C153G3GACTU"
+		(property "MPN" "C0603C153J3GACTU"
 			(at 104.14 267.97 0)
 			(hide yes)
 			(effects
@@ -29580,7 +29866,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "2%"
+		(property "Tolerance" "5%"
 			(at 104.14 267.97 0)
 			(hide yes)
 			(effects
@@ -29606,7 +29892,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC" "C19190033"
+			(at 104.14 267.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 22.86 273.05 0)
@@ -29615,7 +29910,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a8996061-405b-4243-946e-b515059f2481")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR014002"
 			(at 22.86 279.4 0)
 			(hide yes)
 			(effects
@@ -29662,7 +29957,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/988d3614-be63-4fa1-a3b5-9d1c0e9caf0a/3863caa2-e617-5204-8634-5ba2755eedac"
-					(reference "#PWR02")
+					(reference "#PWR014002")
 					(unit 1)
 				)
 			)
@@ -29676,7 +29971,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "92e09a6d-6ef3-42dc-b463-a821ff07c976")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR014003"
 			(at 104.14 279.4 0)
 			(hide yes)
 			(effects
@@ -29723,7 +30018,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/988d3614-be63-4fa1-a3b5-9d1c0e9caf0a/3863caa2-e617-5204-8634-5ba2755eedac"
-					(reference "#PWR03")
+					(reference "#PWR014003")
 					(unit 1)
 				)
 			)
@@ -29746,7 +30041,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF C0G"
+		(property "Value" "18pF"
 			(at 353.314 172.72 90)
 			(effects
 				(font
@@ -29764,7 +30059,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.fhcomp.com/en/product_info/?prod_code=0402CG180J500NT"
 			(at 347.98 176.53 0)
 			(hide yes)
 			(effects
@@ -29791,7 +30086,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3855387"
+		(property "LCSC" "C1549"
 			(at 347.98 176.53 0)
 			(hide yes)
 			(effects
@@ -29800,7 +30095,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM1555C1E103JE01D"
+		(property "MPN" "0402CG180J500NT"
 			(at 347.98 176.53 0)
 			(hide yes)
 			(effects
@@ -29809,7 +30104,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Fenghua"
 			(at 347.98 176.53 0)
 			(hide yes)
 			(effects
@@ -29827,7 +30122,7 @@
 				)
 			)
 		)
-		(property "Voltage" "25V"
+		(property "Voltage" "50V"
 			(at 347.98 176.53 0)
 			(hide yes)
 			(effects

@@ -5,7 +5,7 @@ footprint is **A523:Allwinner_A523_FCCSP-522_15x15mm_P0.5mm**.
 
 [review.pdf](review.pdf) shows all 14 symbol units followed by the footprint.
 [pinout.csv](pinout.csv) lists every ball, pin type, unit, supply domain, alternate
-function and source correction. D3-01 uses this part at U201. See the
+function and source correction. D3-02 uses this part at U201. See the
 [board schematic](../capture/review.pdf) and the [assembly check](../assembly/README.md#a523-ball-array)
 for the fitted orientation and local mask setting.
 
@@ -56,7 +56,7 @@ schematic capture.
 - Courtyard: 16.1 × 16.1 mm, allowing 0.5 mm around the maximum 15.1 mm body.
 - Nominal fabrication outline, silkscreen outline, and A1 markers included.
 
-The library uses the vendor land and aperture sizes. D3-01 overrides
+The library uses the vendor land and aperture sizes. D3-02 overrides
 U201's solder-mask expansion to 0.04 mm per side, giving **0.35 mm**
 openings to clear the 0.0762 mm escapes. Retain this override after
 a library refresh. Copper and paste sizes are unchanged. The library
@@ -99,6 +99,6 @@ Validation additionally requires KiCad CLI and its `pcbnew` Python module.
 The original library validation with KiCad 10.0.6 checked 522 assignments
 against the vendor map, pad geometry, symbol round-trip and library
 association. That installation emitted three `PROPERTY_ENUM` diagnostics
-at module initialization. The separate D3-01 process checks the placed
+at module initialization. The separate D3-02 process checks the placed
 part in KiCad 10.0.9 plots. See [assembly](../assembly/README.md) for the
 export commands and physical tests.

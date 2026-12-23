@@ -6,10 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / A523 core supplies and sense")
-		(rev "D3-01")
+		(rev "D3-02")
 	
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523:A523"
@@ -16579,7 +16579,7 @@
 			)
 		)
 	
-		(property "MPN" "A523"
+		(property "MPN" "A523H00X0000"
 			(at 83.82 38.1 0)
 			(hide yes)
 			(effects
@@ -16589,6 +16589,15 @@
 			)
 		)
 		(property "Manufacturer" "Allwinner"
+			(at 83.82 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
 			(at 83.82 38.1 0)
 			(hide yes)
 			(effects

@@ -1,4 +1,4 @@
-# DDR3L SO-DIMM on Blackpants D3-01
+# DDR3L SO-DIMM on Blackpants D3-02
 
 **Engineering target, pending bring-up.** J301 is the rear-mounted
 [TE 2-2013289-1](https://datasheet.lcsc.com/datasheet/pdf/0512ca6c88f14976227c7fd47fc8a6ba.pdf?productCode=C306045),

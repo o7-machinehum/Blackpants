@@ -1,4 +1,4 @@
-# D3-01 Wi-Fi and Bluetooth
+# D3-02 Wi-Fi and Bluetooth
 
 U701 is a Quectel FCS950RACMD. Use [sheet 24](review.pdf#page=24)
 with [the A523 pins](review.pdf#page=20) and [U7](review.pdf#page=21).
@@ -52,14 +52,16 @@ actual fabrication stack.
 R710–R714 and R721 pull all six lines up through 2.2 kΩ. Each signal
 crosses its pull-up land directly. R208 provides 33 Ω at the host clock
 source. Quectel suggests pads for 0 Ω links and optional 5.6 pF shunts
-at the radio end. These are omitted on D3-01. Check overshoot and
+at the radio end. These are omitted on D3-02. Check overshoot and
 settling at both ends and data setup and hold in both directions.
 If margins require more damping, revisit the layout before release.
 
 ## Antenna
 
 From U701.2 the signal crosses C701.1, R720, C702.1 and D701.1 in
-order to J701.1. Fit R720 at 0 Ω. Leave the three shunt positions
+order to J701.1. J701 is a [BAT Wireless BWSMA-KWE-Z001](https://www.lcsc.com/product-detail/C496551.html)
+on the rear. The centre hole is 1.40 mm and the four ground holes
+are 1.60 mm on a 5.10 mm square. Fit R720 at 0 Ω. Leave the three shunt positions
 empty on the first article. The SMA launch needs separate qualification
 from the miniature connector illustrated in [Quectel's RF guide][rf].
 Confirm TVS capacitance below 0.05 pF and ESD performance before
@@ -71,15 +73,15 @@ connect the straight sections. There is no signal via. The ground
 pour meets the adjacent module lands without spokes. The minimum
 ground via to track gap is 0.498 mm, above 2 × 0.105 mm. The closest
 front ground copper lies 0.151 mm from the track. Ground planes In1
-and In6 clear the SMA centre by 1.051 mm in radius. The straight line
+and In6 clear the SMA centre by 0.8505 mm in radius. The straight line
 model gives 49.85 Ω with side ground at 0.15 mm and 51.63 Ω without it.
 
 Check the assembled launch with a calibrated VNA, including the pads,
 connector pin, cable, enclosure and final antenna. Tune C701, R720 and
 C702 from measurements at 2.4 and 5 GHz. Verify radiated performance,
 ESD, coexistence and applicable antenna limits. The nominal module
-body clears C707 by 3.09 mm and the J701 pins by 3.40 mm in CAD.
-Confirm [rework access][access] with actual part and placement tolerances.
+body and nearby connectors need [rework access][access]. Check C707,
+the J701 tails and antenna torque with the actual rear cover installed.
 
 ## Supply checks
 
@@ -104,14 +106,15 @@ case plus feedback current. The radio accounts for 0.8 A, U3 for
 0.16 A per the [hub loading check][hub], U1 for 0.05 A, PE and PG
 for 0.10 A and pull-ups for 0.01 A. These are test allocations.
 The DC model uses 85 °C copper, 18 µm barrel plating and 12 return
-cases with different termination and source locations. The largest
-change between 0.14 and 0.075 mm positive meshes was 0.0196 mV.
-The shared return mesh uses 0.36 mm cells. Each drop includes the
-shift at the feedback network.
+cases with different termination and source locations. The positive
+meshes use 0.075 mm spacing. The shared ground mesh uses 0.36 mm.
+The figures refer to the 12 operating cases in the linked extraction.
+The [model](carrier_drop.py) includes the shift at the feedback
+network, the +3V3 feed to L701 and the VCC_WIFI feed to the module.
 
-The largest calculated board drop at U701.9 was 17.590 mV before the
-bead. At 0.6 A, [50 mΩ][bead] takes 30 mV more, leaving about 3.200 V
-at the low corner. A 100 mΩ stress case leaves about 3.170 V.
+The largest calculated board drop at U701.9 is 17.616 mV excluding
+bead resistance. At 0.6 A, [50 mΩ][bead] takes 30 mV more, leaving
+about 3.200 V at the low corner. A 100 mΩ stress case leaves about 3.170 V.
 The minimum module input is 3.0 V. Neither result includes load steps
 or loss of U7 regulation. Scope both module supplies relative to their
 local ground at startup and under simultaneous transmit, hub, display

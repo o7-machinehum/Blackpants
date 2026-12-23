@@ -1,4 +1,4 @@
-"""D3-01 local DSI breakout. Compare static coupling on KiCad 10.0.9 X2.
+"""D3-02 local DSI breakout. Compare static coupling on KiCad 10.0.9 X2.
 
 The reference is the solid In6 fill. Treat nearby balls and unused metal as
 grounded and stop at the PCB copper. No BGA substrate, solder, driver or

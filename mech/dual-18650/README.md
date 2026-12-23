@@ -1,4 +1,11 @@
-# D3-01 holder, keyboard and display fit
+# Blackhat enclosure
+
+Use [D3-02](D3-02/README.md) for the **W395HDC001-A** board. Its
+[combined assembly](D3-02/Blackhat-D3-02.step), [interactive model](D3-02/fit.html)
+and [screen placement tool](D3-02/Screen-locator.step) use a shared
+datum. The translations below apply only to the older enclosure.
+
+## D3-01 holder, keyboard and display fit (archive)
 
 Use the [D3-01 rear cover](D3-01/Backpanel-Integrated.step) and one
 [D3-01 front for keyboard fit](D3-01/Frontpanel-KeebDeck.step) or

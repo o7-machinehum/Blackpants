@@ -1,4 +1,4 @@
-# D3-01 USB-C charge interlock
+# D3-02 USB-C charge interlock
 
 **Bench review only.** Keep the bays empty. The branch can be tested with
 a programmable Type-C source and instrumented cell emulators. Verify the
@@ -10,7 +10,7 @@ The PMIC still handles attach and the Type-C sink terminations at U501.4
 and U501.5. U919 checks the two lines independently of the processor.
 Its output pairs can release only when one input indicates 3 A and the
 other is inactive. The circuit inhibits the two external chargers through
-U910. U501's own current limit and charger controls are separate.
+U910. Verify [breaker trips and latch recovery](power.md#circuit-breakers). U501's own current limit and charger controls are separate.
 
 | Stage | Connections | What to check |
 | --- | --- | --- |
@@ -69,14 +69,14 @@ Noise can cause a conservative reset. Test slow ramps, repeated transitions and 
 ## Supply routing
 
 VCC_3V3 crosses USB0 on the front, returning to the rear at U917.14
-beside C986. The 85 °C sheet model gives 22.57 mΩ between U102.5
-and U917.14 including the added via. This amounts to 0.45 mV at 20 mA.
+beside C986. The 85 °C sheet model gives 18.53 mΩ between U102.5
+and U917.14 including the added via. This amounts to 0.37 mV at 20 mA.
 The USB signals stay on the rear over In6 ground.
 
 The [24 load and return cases](cc_rail.csv) add 5 mA each at U102,
-U917, U918, U919 and U920 to a 241.11 mA CLDO3 load. The largest
-calculated supply loss including local ground shift is 14.187 mV at
-U920.5 and 13.763 mV at U917.14. This exercise bounds DC board loss
+U917, U918, U919 and U920 to a 240.11 mA CLDO3 load. The largest
+calculated supply loss including local ground shift is 13.469 mV at
+U920.5 and 13.195 mV at U917.14. This estimates the DC board loss
 for those loads. It excludes regulator tolerance, transients and
 startup. Check the local supply at each IC and measure CC thresholds
 relative to J101 ground during charging and load steps.

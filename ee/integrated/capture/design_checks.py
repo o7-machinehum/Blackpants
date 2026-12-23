@@ -1,4 +1,4 @@
-"""D3-01 pin checks independent of the route extraction and CAD net names.
+"""D3-02 pin checks independent of the route extraction and CAD net names.
 
 U201 follows the DDR3 column of the Allwinner A523 standard schematic V2.4.
 J301 uses the non-ECC 204-pin SO-DIMM pin assignments for 4 Gbit x8 devices.
@@ -151,7 +151,7 @@ def check_module(b):
         b.link(r + ".2", socket(73 + i), only=True)
     for i, ball in enumerate(("AH26", "AJ26")):
         trunk = f"L{306 + i}"
-        b.value(trunk, "5.6nH")
+        b.value(trunk, "6.2nH")
         b.link("U201." + ball, f"C339.{1 + i}", trunk + ".1", only=True)
         b.link(
             trunk + ".2", f"C338.{1 + i}", f"L{302 + i}.1", f"L{304 + i}.1", only=True
@@ -252,14 +252,14 @@ def check_termination(b):
         ("OPA334AIDBVR", "OPA334AIDBVR", "U305"),
         ("TMUX1136DQAR", "TMUX1136DQAR", "U306"),
         ("AO3400A", "AO3400A", "Q301"),
-        ("WSL0603R0100FEA", "0.010", "R336 R337"),
-        ("WSL0603R0220FEA", "0.022", "R346 R347"),
+        ("PE0603FRM070R01L", "0.010", "R336 R337"),
+        ("PE0805FRM070R025L", "0.025", "R346 R347"),
         ("RT0402BRD072K2L", "2.2k", "R338 R339 R341 R342"),
-        ("ERA-2VRW2201X", "2.2k / 0.05%", "R343 R344"),
+        ("PTFR0402Q2K00N9", "2k", "R343 R344"),
         ("0402WGF1002TCE", "10k", "R340"),
         ("RE0402BRE071ML", "1M", "R345"),
         ("0402WGF1200TCE", "120 / 1%", "R348 R349"),
-        ("CRCW12061R50FKEAHP", "1.5", "R350"),
+        ("SR1206JR-7T1R5L", "1.5", "R350"),
         ("0402WGF3002TCE", "30k", "R351"),
     ]:
         for ref in refs.split():
@@ -358,7 +358,7 @@ def check_power(b):
         b.link(f"U502.{pin}", f"C{cap}.1", only=True)
     b.named("GND", *(f"C{c}.2" for c in [502, 508, 509, 516, 549, 550, 551, 552]))
     b.nc(
-        *("U501." + p for p in "2 3 13 14 18 21 22 24 36 40".split()),
+        *("U501." + p for p in "2 3 13 14 18 21 22 36 38 40".split()),
         "U502.10",
     )
     # Keep the two switch nodes distinct. The coil outputs and feedback are shared.
@@ -400,11 +400,11 @@ def check_power(b):
     b.link("U201.AD11", "U501.37", "C258.1", "R503.2", only=True)
     b.link("U501.6", "PWR_BUTTON1.1", "PWR_BUTTON1.3", "C510.1", "D123.1", only=True)
     b.named("GND", "PWR_BUTTON1.2", "C510.2", "C258.2", "C259.2", "D123.2")
-    b.value("U304", "TPS389001DSER")
+    b.value("U304", "TPS389001QDSERQ1")
     b.value("C341", "15nF")
     for ref, value in [
-        (501, "2.2k"),
-        (502, "2.2k"),
+        (501, "2.2k 1%"),
+        (502, "2.2k 1%"),
         (503, "10k"),
         (331, "47k"),
         (333, "47k"),
@@ -447,14 +447,14 @@ def check_charge_enable(b):
     )
     b.nc("U917.6", "U917.8", "U917.9", "U918.4", "U910.3", "U910.4", "U910.10")
     for i, value in enumerate(
-        ["1k", "10k", "383k", "100k", "3k", "100k", "10k", "10k", "10k", "10k"], 930
+        ["1k", "10k", "38.3k", "10k", "3k", "100k", "10k", "10k", "10k", "10k"], 930
     ):
         b.value(f"R{i}", value)
     b.value("C984", "1nF")
     b.value("C987", "10nF")
     b.value("U917", "SN74HCS74PWR")
     b.value("U918", "TPS3808EG01DBVR")
-    b.value("U910", "TPS259470LRPWR")
+    b.value("U910", "TPS259474LRPWR")
 
 
 def check_cc_interlock(b):
@@ -488,7 +488,7 @@ def check_cc_interlock(b):
         ("CL05B104KO5NNNC", "100nF", "C988 C989 C993"),
         ("CL05A105KA5NQNC", "1uF", "C994"),
         ("0402B102K500NT", "1nF", "C990 C991"),
-        ("TLV9024DYYR", "TLV9024DYYR", "U919"),
+        ("TLV9024QDYYRQ1", "TLV9024QDYYRQ1", "U919"),
         ("SN74LVC1G97DCKR", "SN74LVC1G97DCKR", "U920"),
         ("REF1112AIDBZR", "REF1112AIDBZR", "U921"),
     ]:
@@ -528,66 +528,13 @@ def check_interfaces(b):
     b.nc("U102.1")
     b.link("U102.4", "R125.1", only=True)
     b.named("/USB0_VBUS_DET", "R125.2", "U201.L26", only=True)
-    b.value("U102", "SN74LVC1G17DRLR")
+    b.value("U102", "SN74LVC1G17DCKR")
     b.value("R123", "10k")
     b.value("R124", "30k")
     b.value("C122", "1nF")
     b.value("R125", "1k")
     b.value("C123", "100nF")
-    for ball, pin in [
-        ("A24", 4),
-        ("B24", 3),
-        ("A25", 10),
-        ("B25", 9),
-        ("A26", 7),
-        ("B26", 6),
-    ]:
-        b.link("U201." + ball, f"J801.{pin}", only=True)
-    # ST7701S VDDI is limited to 3.3 V in operation. Keep PB7 and PB6
-    # on the logic side of the TXU0202. Its OE follows the panel rail.
-    b.value("U802", "TXU0202DCUR")
-    b.named("/LCD_RST", "U201.K27", "U802.5", "R803.1", only=True)
-    b.named("/LCD_TE", "U201.J29", "U802.4", only=True)
-    b.link("U802.8", "J801.12", "R804.1", only=True)
-    b.link("U802.1", "J801.13", only=True)
-    b.named("VCC_3V3", "U802.3", "C803.1", "J105.4")
-    b.named(
-        "VCC_LCD",
-        "U501.27",
-        "C534.1",
-        "C401.1",
-        "C402.1",
-        "U802.6",
-        "U802.7",
-        "C804.1",
-        "J801.14",
-        "J801.15",
-        only=True,
-    )
-    b.named(
-        "GND",
-        "C401.2",
-        "C402.2",
-        "C534.2",
-        "C803.2",
-        "C804.2",
-        "R803.2",
-        "R804.2",
-        "U802.2",
-        "J801.1",
-        "J801.2",
-        "J801.5",
-        "J801.8",
-        "J801.11",
-        "J801.MP",
-    )
-    b.nc("J801.16", "J801.18", "J801.20")
-    for part in ("R803", "R804"):
-        b.value(part, "10k")
-    for part in ("C401", "C803", "C804"):
-        b.value(part, "100nF")
-    for part in ("C402", "C534"):
-        b.value(part, "4.7uF")
+    b.named("VCC_3V3", "J105.4")
     b.link("U201.B12", "R203.1", only=True)
     b.link("R203.2", "J105.5")
     b.link("U201.R1", "R208.2", only=True)
@@ -636,6 +583,66 @@ def check_interfaces(b):
     b.link("U201.D20", "U3.31", only=True)
 
 
+def check_display(b):
+    """30-contact upper-contact connector, two data lanes, separate logic and panel rails."""
+    # The reference carrier has a lower-contact connector on the reverse.
+    # J801 is on the front. Its pad index is 31 minus the reference contact.
+    for ball, ref_pin, lane in [
+        ("A24", 14, "D0P"), ("B24", 13, "D0N"),
+        ("A25", 17, "D1P"), ("B25", 16, "D1N"),
+        ("A26", 20, "CKP"), ("B26", 19, "CKN"),
+    ]:
+        b.named("/A523 Display DSI/DSI." + lane, "U201." + ball,
+                f"J801.{31 - ref_pin}", only=True)
+    b.nc("U201.J29", "U802.1", *(f"J801.{i}" for i in (21, 25, 26, 27, 28, 29)))
+    b.named("/LCD_RST", "U201.K27", "U802.2", "R803.1", only=True)
+    b.link("U802.4", "J801.20", "R804.1", only=True)
+    b.named("VDDI_LCD", "U501.24", "J801.22", "C532.1", "C803.1",
+            "C804.1", "U802.5", only=True)
+    b.named("VCC_LCD", "U501.27", "J801.23", "C534.1", "C401.1",
+            "C402.1", only=True)
+    b.named("VSYS", "U501.25")
+    b.nc("U501.40")
+    b.named("GND", "J801.MP", "U802.3", "U801.2",
+            *(f"J801.{i}" for i in (4, 5, 6, 7, 8, 9, 10, 13, 16, 19, 24, 30)),
+            *(f"C{i}.2" for i in (401, 402, 532, 534, 801, 802, 803, 804)),
+            *(f"R{i}.2" for i in (801, 802, 803, 804)))
+    b.named("/LCD_PWM", "U201.K28", "U801.4", "R801.1", only=True)
+    b.named("+5V", "C801.1", "U801.6", "L801.1", "L3.1", "U15.6", "C32.1")
+    b.link("U801.1", "L801.2", "D801.2", only=True)
+    b.link("U801.5", "D801.1", "C802.1", "J801.3", only=True)
+    b.link("U801.3", "J801.1", "J801.2", "R802.1", only=True)
+    b.link("U15.1", "L3.2", "D13.2", only=True)
+    b.named("+13v", "U15.5", "D13.1", "C44.1", "D15.2", "D19.2", only=True)
+    for start in (15, 19):
+        for i in range(start, start + 3):
+            b.link(f"D{i}.1", f"D{i + 1}.2", only=True)
+    b.link("U15.3", "D18.1", "D22.1", "R23.1", only=True)
+    b.link("U15.4", "U1.39", "R22.1", only=True)
+    b.named("GND", "R22.2", "R23.2", "C32.2", "C44.2", "U15.2")
+    for mpn, value, refs in [
+        ("W395HDC001-A", "W395HDC001-A", "DS801"),
+        ("AFC07-S30ECA-00", "AFC07-S30ECA-00", "J801"),
+        ("SN74LVC1G34DBVR", "SN74LVC1G34", "U802"),
+        ("AP3032KTR-G1", "AP3032", "U801 U15"),
+        ("1N5819WS", "1N5819WS", "D801 D13"),
+        ("MNR4018T6R8MT", "6.8uH", "L801 L3"),
+        ("RC0402FR-075R62L", "5R62", "R802"),
+        ("0402WGF100JTCE", "10", "R23"),
+        ("0402WGF2201TCE", "2.2k 1%", "R801 R501 R502"),
+        ("0402WGF1002TCE", "10k", "R803 R804"),
+        ("CL31B225KBHNNNE", "2.2uF 50V", "C802 C44"),
+        ("CL10A106KO8NQNC", "10uF", "C801 C32"),
+        ("LTW-010DCG-PM-HP8", "LED", "D15 D16 D17 D18 D19 D20 D21 D22"),
+        ("CL05B104KO5NNNC", "100nF", "C401 C803 C804"),
+        ("CL05A475KP5NRNC", "4.7uF", "C402 C532 C534"),
+    ]:
+        for ref in refs.split():
+            b.value(ref, value)
+            if b.parts[ref].findtext("fields/field[@name='MPN']") != mpn:
+                raise ValueError(f"Check display and lighting parts at {ref}")
+
+
 def check_cells(b):
     """Trace each power path from its holder, including both MOSFETs and NTCs."""
     b.named("VBAT", "U911.6", "U912.6", "U501.41", "U501.42", "C948.1", "C968.1")
@@ -682,8 +689,8 @@ def check_cells(b):
                 "0.027",
                 "1M",
                 "499k",
-                "1M",
-                "374k",
+                "499k",
+                "187k",
                 "1k",
                 "0.22",
                 "750",
@@ -708,6 +715,7 @@ def check_cells(b):
         ):
             b.value(ref, val)
         for ref, val in (
+            (switch, "TPS259474LRPWR"),
             (level, "20k"),
             (sensor, "AO3401A"),
             (bias, "140k"),
@@ -756,8 +764,8 @@ def check_cells(b):
         for ref, mpn in (
             (sensor, "AO3401A"),
             (diode, "BZX384-B9V1,115"),
-            (bias, "RT0402BRD07140KL"),
-            (r[10], "RT0402BRD07140KL"),
+            (bias, "RP73PF1E140KBTD"),
+            (r[10], "RP73PF1E140KBTD"),
             (level, "RT0402BRB0720KL"),
         ):
             if b.parts[ref].findtext("fields/field[@name='MPN']") != mpn:
@@ -816,11 +824,52 @@ def check_design(b):
     check_cc_interlock(b)
     check_memory_power(b)
     check_interfaces(b)
+    check_display(b)
     check_cells(b)
+    check_packages(b)
+
+
+def check_packages(b):
+    """Guard changes in lead geometry and output drive at the new order codes."""
+    for refs, footprint in (
+        ("U1", "Package_QFP:LQFP-48_7x7mm_P0.5mm"),
+        ("U102 U923", "Package_TO_SOT_SMD:SOT-353_SC-70-5"),
+        ("U922", "Package_TO_SOT_SMD:SOT-23-6"),
+        ("L501 L502 L503", "blackpants:L_Cjiang_FTC252012S"),
+        ("R336 R337", "blackpants:R_Yageo_PE0603"),
+        ("R346 R347", "blackpants:R_Yageo_PE0805"),
+    ):
+        for ref in refs.split():
+            if b.parts[ref].findtext("footprint") != footprint:
+                raise ValueError(f"Recheck {ref} lead pattern")
+
+    if {pin for ref, pin in b.pins if ref == "U1"} != set(map(str, range(1, 49))):
+        raise ValueError("U1 requires LQFP48 without an exposed pad")
+    b.named("GND", "U1.8", "U1.23", "U1.35", "U1.47")
+    b.named("+3V3", "U1.1", "U1.9", "U1.24", "U1.36", "U1.48")
+    b.link("U1.7", "C6.2", "J3.3", only=True)
+    # With the rear boot switch removed, keep a defined boot strap and wired recovery.
+    b.value("R33", "1k")
+    b.link("U1.44", "R33.2", only=True)
+    b.named("GND", "R33.1", "J3.5")
+    b.named("+3V3", "J3.1")
+    b.link("U1.34", "J3.2", only=True)
+    b.link("U1.37", "J3.4", only=True)
+    for refs, number, name, kind in (
+        ("U910 U911 U912", "3", "PG", "open_collector+no_connect"),
+        ("U910 U911 U912", "4", "PGTH", "input+no_connect"),
+        ("U922", "2", "OUT1", "output"),
+        ("U922", "3", "OUT2", "output"),
+        ("U923", "4", "Y", "open_collector"),
+    ):
+        for ref in refs.split():
+            pin = (ref, number)
+            if b.names[pin] != name + "_" + number or b.types[pin] != kind:
+                raise ValueError(f"Recheck {ref}.{number} ({name}) drive")
 
 
 def check_peripheral_power(b):
-    """VSYS feeds the 5 V and 3.3 V converters separately. U922 qualifies reset."""
+    """VSYS feeds two converters. U922 and U923 qualify the reset request."""
     b.named("VSYS", "C910.1", "L901.1", "U901.10")
     b.link("U901.1", "U901.2", "L901.2", only=True)
     b.link("U901.6", "C911.1", only=True)
@@ -838,7 +887,7 @@ def check_peripheral_power(b):
         "TP901.1",
         "U4.7",
         "C30.2",
-        "U801.3",
+        "U801.6",
         "U15.6",
     )
     b.named("VSYS", "U7.1", "C920.1")
@@ -847,11 +896,14 @@ def check_peripheral_power(b):
     b.link("U7.4", "R922.2", "R921.1", only=True)
     b.link("U7.6", "R924.2", "R928.1", "TP904.1", "U922.4", only=True)
     b.named("VCC_PL", "R925.1")
-    b.named("VCC_PM_1V8", "U922.1", "C921.1")
+    b.named("VCC_PM_1V8", "U922.1", "C921.1", "U923.5", "C925.1")
+    b.named("GND", "U923.3", "C925.2")
     b.named("VCC_DRAM", "R924.1")
     b.named("GND", "R928.2")
     b.link("U922.6", "R925.2", "R926.1", only=True)
-    b.link("U922.2", "U922.3", "R927.1", only=True)
+    b.link("U922.2", "U923.2", only=True)
+    b.link("U922.3", "U923.1", only=True)
+    b.link("U923.4", "R927.1", only=True)
     b.named("IO_PG", "R927.1")
     b.link("U7.7", "L902.1", only=True)
     b.named(
@@ -887,9 +939,11 @@ def check_peripheral_power(b):
         "TP902.1",
     )
     for r, v in {
-        "U901": "TPS61230DRCR",
+        "U901": "TPS61230DRCT",
         "U7": "TPS628304ADRLR",
-        "U922": "TPS3780ADBVR",
+        "U922": "TPS3779ADBVT",
+        "U923": "74AUP1G09GW",
+        "C925": "100nF",
         "L901": "1uH",
         "L902": "470nH",
         "C911": "10nF",
@@ -906,21 +960,34 @@ def check_peripheral_power(b):
         "R923": "100k",
         "R924": "2.2k",
         "R928": "19.6k",
-        "R925": "33k",
-        "R926": "20k",
+        "R925": "16.5k",
+        "R926": "10k 0.1%",
         "R927": "0",
     }.items():
         b.value(r, v)
     # These order codes determine the tolerance and temperature terms in rail_limits.py.
     for mpn, refs in [
+        ("TPS259474LRPWR", "U910 U911 U912"),
+        ("74AUP1G09GW,125", "U923"),
+        ("TPS3779ADBVT", "U922"),
+        ("STM32F042C6T6", "U1"),
+        ("SN74LVC1G17DCKR", "U102"),
+        ("FTC252012S1R0MGCD", "L501 L502 L503"),
+        ("RT0402BRD0738K3L", "R932"),
+        ("0402WGF1002TCE", "R933"),
+        ("RT0402BRD07187KL", "R944 R964"),
+        ("HP06W2F470LT5E", "R954 R974"),
+        ("MPD151M1AD19015R", "C33 C34"),
+        ("LQG15HN6N8G02D", "L302 L303"),
         ("RT0402BRD0756KL", "R920 R922"),
-        ("ERA-2ARB333X", "R925"),
+        ("PTFR0402B16K5N9", "R925"),
         ("RT0402BRD0719K6L", "R314 R315 R334 R928"),
         ("RT0402BRD0711K8L", "R335"),
-        ("C0603C153G3GACTU", "C341"),
-        ("TPS389001DSER", "U304"),
+        ("C0603C153J3GACTU", "C341"),
+        ("TPS389001QDSERQ1", "U304"),
         ("RT0402BRD072K2L", "R924"),
-        ("RT0402BRB0720KL", "R921 R926"),
+        ("RT0402BRB0720KL", "R921"),
+        ("RT0402BRB0710KL", "R926"),
         ("RT0402BRD0722KL", "R316"),
     ]:
         for ref in refs.split():
@@ -935,9 +1002,9 @@ def check_bypass(b):
     for ref in ("L301", "L902"):
         part = b.parts[ref]
         if (
-            part.findtext("fields/field[@name='MPN']") != "LSEUC2016KKTR47M"
+            part.findtext("fields/field[@name='MPN']") != "FTC201610SR47MBCB"
             or part.findtext("footprint")
-            != "blackpants:L_Taiyo-Yuden_LSEUC2016KK_2.0x1.6mm"
+            != "blackpants:L_Cjiang_FTC201610S"
         ):
             raise ValueError(
                 f"Recheck saturation current, land pattern and DCR of {ref}"
@@ -947,7 +1014,7 @@ def check_bypass(b):
     }
     for name, parts in [
         ("VCC_DRAM", memory),
-        ("VBUS", {"C121", "C501", "C930"}),
+        ("VBUS", {"C121", "C501", "C553", "C930"}),
         ("DDR_VTT", {"C329", "C330", "C342"}),
     ]:
         actual = {r for r, p in b.nets[name] if r.startswith("C") and r[1:].isdigit()}
@@ -983,20 +1050,24 @@ def check_bypass(b):
     for mpn, value, refs in [
         ("CL21A226MAQNNNE", "22uF", "C323 C910 C912 C913 C914 C920 C922 C924"),
         (
-            "CL10A226MPCNUBE",
+            "CL10A226MO7JZNC",
             "22uF",
-            "C329 C330 C331 C336 C503 C504 C514 C515 C516 C543 C544 C545",
+            "C103 C329 C330 C331 C336 C502 C503 C504 C514 C515 C516 C543 C544 C545",
         ),
         ("CL05A475KP5NRNC", "4.7uF", "C328 C517 C525 C533"),
-        ("CL10A106KO8NQNC", "10uF", "C310 C324 C325 C326 C327 C501 C505"),
-        ("CL05A474KA5NNNC", "470nF", "C333"),
-        ("C0603C153G3GACTU", "15nF", "C347"),
+        ("CL10A106KP8NNNC", "10uF 10V", "C310 C324 C325 C326 C327 C706"),
+        ("CL10A106KO8NQNC", "10uF", "C505 C801"),
+        ("CL05A475MO5NUNC", "4.7uF 16V", "C501 C553"),
+        ("CL05B103KB5NNNC", "10nF", "C334 C335 C911 C987"),
+        ("CL05A474KP5NNNC", "470nF", "C333"),
+        ("C0603C153J3GACTU", "15nF", "C347"),
         ("0402B102K500NT", "1nF", "C343"),
-        ("GRM1555C1E103JE01D", "10nF C0G", "C342 C344"),
+        ("0402CG180J500NT", "18pF", "C28 C29 C250 C251 C342"),
+        ("GRM1555C1E103JE01D", "10nF C0G", "C344"),
         (
             "CL05B104KO5NNNC",
             "100nF",
-            "C121 C301 C302 C303 C332 C345 C346 C921 C923 C930",
+            "C121 C301 C302 C303 C332 C345 C346 C921 C923 C925 C930",
         ),
         ("GRM155R61A106ME44D", "10uF", "C304"),
         ("CL03A225MQ3CRNC", "2.2uF", "C319 C320 C321"),
@@ -1084,7 +1155,7 @@ def check_hub(b):
         "Y1": "24MHz",
         "C28": "18pF",
         "C29": "18pF",
-        "U8": "TLV809EA30DCKR",
+        "U8": "TLV809EA30DBZR",
     }.items():
         b.value(r, v)
     for j, esd, bulk, pwr, dminus, dplus in [
@@ -1149,7 +1220,7 @@ def check_radio(b):
     b.link("R720.2", "C702.1", "D701.1", "J701.1", only=True)
     b.named("GND", "J701.2", "D701.2", "D702.2", *(f"C{i}.2" for i in range(701, 709)))
     for i, value in enumerate(
-        ("1pF", "1pF", "22uF", "100nF", "4.7uF", "10uF", "10pF", "33pF"), 701
+        ("1pF", "1pF", "22uF", "100nF", "4.7uF", "10uF 10V", "10pF", "33pF"), 701
     ):
         b.value(f"C{i}", value)
     for ref in ("R719", "R720"):
@@ -1169,6 +1240,7 @@ def check_radio(b):
         b.value(ref, value)
     for ref, mpn in (
         ("U701", "FCS950RACMD"),
+        ("J701", "BWSMA-KWE-Z001"),
         ("D702", "TPD1E10B06DPYR"),
         ("D701", "AXGD10402KR"),
         ("L701", "BLM18PG121SN1D"),

@@ -1,0 +1,9 @@
+Ref,Layer,X_mm,Y_mm,Use
+FID1,F.Cu,37.25,-32.25,Global
+FID2,F.Cu,115.0,-34.75,Global
+FID3,F.Cu,110.25,-175.0,Global
+FID4,B.Cu,37.25,-32.25,Global
+FID5,B.Cu,115.0,-34.75,Global
+FID6,B.Cu,99.75,-151.5,Global
+FID7,B.Cu,46.5,-58.25,U201
+FID8,B.Cu,84.0,-56.25,U201

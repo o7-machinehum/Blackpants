@@ -312,7 +312,7 @@ class ClockNodes(unittest.TestCase):
                 parts = net.ClockParts(archive_dir=os.getenv("MURATA_MODELS", ""))
                 if skew:
                     parts = replace(
-                        parts, inductors=(6.664, 6.936, 7.65, 7.35, 5.7, 5.5)
+                        parts, inductors=(6.664, 6.936, 7.65, 7.35, 6.3, 6.1)
                     )
                 cfg = net.Channel(
                     vdd=1.283,

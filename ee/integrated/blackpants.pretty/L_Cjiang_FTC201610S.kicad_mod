@@ -1,0 +1,58 @@
+(footprint "L_Cjiang_FTC201610S"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "Cjiang FTC201610S molded power inductor, 2.0 x 1.6 x 1.0 mm. Two 0.8 x 1.7 mm pads with 0.50 mm gap.")
+  (attr smd)
+  (pad "1" smd rect (at -0.65 0) (size 0.8 1.7) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (pad "2" smd rect (at 0.65 0) (size 0.8 1.7) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (fp_rect
+    (start -1.32 -1.12)
+    (end 1.32 1.12)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "234e6bf6-7578-47e9-a0e9-91e6be668480")
+  )
+  (fp_line
+    (start -0.82 -1.11)
+    (end 0.82 -1.11)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "86f67969-6465-4e03-9ec0-67f30fcbb755")
+  )
+  (fp_line
+    (start -0.82 1.11)
+    (end 0.82 1.11)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "a6d4def6-4a91-45da-8837-600de602792b")
+  )
+  (fp_rect
+    (start -1 -0.8)
+    (end 1 0.8)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "030c370e-8385-426e-a9fd-4c0a46cc7680")
+  )
+  (fp_text reference "REF**" (at 0.0000 -2.1000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "L_Cjiang_FTC201610S" (at 0.0000 2.1000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/Cjiang-FTC201610S.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
+)

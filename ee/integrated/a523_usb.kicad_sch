@@ -6,10 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / USB PHY, PCIe and eDP")
-		(rev "D3-01")
+		(rev "D3-02")
 	
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523:A523"
@@ -13340,7 +13340,7 @@
 			)
 		)
 	
-		(property "MPN" "A523"
+		(property "MPN" "A523H00X0000"
 			(at 220.98 40.64 0)
 			(hide yes)
 			(effects
@@ -13350,6 +13350,15 @@
 			)
 		)
 		(property "Manufacturer" "Allwinner"
+			(at 220.98 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
 			(at 220.98 40.64 0)
 			(hide yes)
 			(effects
@@ -15395,7 +15404,7 @@
 			)
 		)
 	
-		(property "MPN" "A523"
+		(property "MPN" "A523H00X0000"
 			(at 85.09 40.64 0)
 			(hide yes)
 			(effects
@@ -15405,6 +15414,15 @@
 			)
 		)
 		(property "Manufacturer" "Allwinner"
+			(at 85.09 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
 			(at 85.09 40.64 0)
 			(hide yes)
 			(effects

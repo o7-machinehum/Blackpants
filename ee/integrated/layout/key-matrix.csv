@@ -3,7 +3,7 @@ U14 centre pad,Key,QMK keycode,X mm,Y mm,Row net,Column net,Row GPIO,Column GPIO
 4,F1,KC_F1,46.64,118.687278,/STM32 + Keyboard/Keyboard/ROW_0,/STM32 + Keyboard/Keyboard/COL_1,PB9,PB1,46,19,True,0.193092
 6,F2,KC_F2,56.315,118.687278,/STM32 + Keyboard/Keyboard/ROW_0,/STM32 + Keyboard/Keyboard/COL_2,PB9,PB15,46,28,True,0.208463
 8,F3,KC_F3,65.99,118.687278,/STM32 + Keyboard/Keyboard/ROW_0,/STM32 + Keyboard/Keyboard/COL_3,PB9,PA8,46,29,True,0.219528
-10,F4,KC_F4,84.065,118.687278,/STM32 + Keyboard/Keyboard/ROW_0,/STM32 + Keyboard/Keyboard/COL_4,PB9,PA15,46,38,True,0.196705
+10,F4,KC_F4,84.065,118.687278,/STM32 + Keyboard/Keyboard/ROW_0,/STM32 + Keyboard/Keyboard/COL_4,PB9,PA15,46,38,True,0.178578
 12,F5,KC_F5,93.74,118.687278,/STM32 + Keyboard/Keyboard/ROW_0,/STM32 + Keyboard/Keyboard/COL_5,PB9,PB14,46,27,True,0.212659
 14,F6,KC_F6,103.415,118.687278,/STM32 + Keyboard/Keyboard/ROW_0,/STM32 + Keyboard/Keyboard/COL_6,PB9,PB2,46,20,True,0.217659
 16,Back,KC_BSPC,113.09,118.687278,/STM32 + Keyboard/Keyboard/ROW_0,/STM32 + Keyboard/Keyboard/COL_7,PB9,PB6,46,42,True,0.212659

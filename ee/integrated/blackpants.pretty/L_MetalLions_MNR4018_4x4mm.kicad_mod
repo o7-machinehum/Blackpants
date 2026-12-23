@@ -1,0 +1,58 @@
+(footprint "L_MetalLions_MNR4018_4x4mm"
+  (version 20240108)
+  (generator "konnect")
+  (layer "F.Cu")
+  (descr "MetalLions MNR4018, shielded wirewound power inductor, 4 x 4 x 1.8 mm")
+  (attr smd)
+  (pad "1" smd rect (at -1.5 0) (size 1.1 3.7) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (pad "2" smd rect (at 1.5 0) (size 1.1 3.7) (layers "F.Cu" "F.Mask" "F.Paste"))
+  (fp_rect
+    (start -2.35 -2.35)
+    (end 2.35 2.35)
+    (stroke
+      (width 0.05)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "2335380d-a172-46cc-905d-cfc9d55caaab")
+  )
+  (fp_line
+    (start -2.05 -2.15)
+    (end 2.05 -2.15)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "1114682d-bb57-4c4f-93b8-90fbe460dc91")
+  )
+  (fp_line
+    (start -2.05 2.15)
+    (end 2.05 2.15)
+    (stroke
+      (width 0.12)
+      (type solid)
+    )
+    (layer "F.SilkS")
+    (uuid "34c8308e-3ed8-4b8e-96c5-231d8f7433c1")
+  )
+  (fp_rect
+    (start -2 -2)
+    (end 2 2)
+    (stroke
+      (width 0.1)
+      (type solid)
+    )
+    (fill no)
+    (layer "F.Fab")
+    (uuid "ff5a6b43-9f4c-4b2f-95c9-b3ed10f19965")
+  )
+  (fp_text reference "REF**" (at 0.0000 -3.1000 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text value "L_MetalLions_MNR4018_4x4mm" (at 0.0000 3.1000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/step/MetalLions-MNR4018T6R8MT.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0))
+  )
+)

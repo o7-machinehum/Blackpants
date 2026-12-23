@@ -1,4 +1,4 @@
-"""D3-01 VTT contact sharing and low-frequency error budget.
+"""D3-02 VTT contact sharing and low-frequency error budget.
 
 Requires NumPy. Run from capture/ with OPENBLAS_NUM_THREADS=1.
 All units in the nodal solve are V, A, ohm. See termination.md for
@@ -15,9 +15,9 @@ import numpy as np
 # The last two columns include the vias up to the connector lands.
 # Columns do not include any socket or component resistance.
 COPPER_MOHM = (
-    (2.875878, 3.817736, 3.701873),  # -20 °C, 25 µm barrel
-    (4.696145, 6.509730, 6.335108),  # 85 °C, 18 µm
-    (5.373390, 7.643030, 7.454774),  # 110 °C, 15 µm
+    (2.857895, 3.337633, 3.220979),  # -20 °C, 25 µm barrel
+    (4.668423, 5.795705, 5.620706),  # 85 °C, 18 µm
+    (5.350442, 6.883355, 6.694019),  # 110 °C, 15 µm
 )
 # Allow all supply and return drops simultaneously. This ignores
 # cancellation and assumes equipotential buses on the module.
@@ -34,8 +34,8 @@ class OperatingPoint:
     copper: int = 1
     contact_a: float = 0.060
     contact_b: float = 0.060
-    shunt_a: float = 0.032
-    shunt_b: float = 0.032
+    shunt_a: float = 0.035
+    shunt_b: float = 0.035
 
 
 def corners():
@@ -56,7 +56,7 @@ def solve(case, signs):
     ra += case.shunt_a
     rb += case.shunt_b
     r338, r339, r341, r342 = 2200 * (1 + 0.0035 * z[:, :4].T)
-    r343, r344 = 2200 * (1 + 0.0015 * z[:, 4:6].T)
+    r343, r344 = 2000 * (1 + 0.0012 * z[:, 4:6].T)
     r340 = 10000 * (1 + 0.02 * z[:, 6])
     r345 = 1e6 * (1 + 0.006 * z[:, 7])
     f = 0.5 * case.vdd + 0.0304 * z[:, 8]  # U303.5 including rail sample mismatch
@@ -99,7 +99,7 @@ def solve(case, signs):
 
 
 def cases():
-    shunt = (0.032 * (1 - 0.022), 0.032 * (1 + 0.022))
+    shunt = (0.035 * (1 - 0.0175), 0.035 * (1 + 0.0175))
     contact = (0, 0.030, 0.060)
     for t in product(
         (1.283, 1.35, 1.450), (-0.6, 0, 0.6), range(3), contact, contact, shunt, shunt
@@ -132,7 +132,7 @@ def rc_times():
         (3.1, 4.5),
         (120 * 0.98, 120 * 1.02 + 10),
         (30e3 * 0.98, 30e3 * 1.02),
-        (15e-9 * 0.976, 15e-9 * 1.024),
+        (15e-9 * 0.946, 15e-9 * 1.054),
         (-2.1e-6, 2.1e-6),
         (-0.1e-6, 0.1e-6),
     ):

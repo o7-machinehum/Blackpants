@@ -1,9 +1,9 @@
-# D3-01 contacts, holders and assembly
+# D3-02 contacts, holders and assembly
 
 **Fit F1 and F2. Keep both bays empty for qualification.** The
 [schematic](../capture/review.pdf#page=28), [BOM](../assembly/bom.csv)
 and [assembled STEP](../blackpants.step) describe the same two branches.
-Use the [D3-01 covers](../../../mech/dual-18650/README.md) and inert
+Use the [D3-02 covers](../../../mech/dual-18650/D3-02/README.md) and inert
 gauges for the mechanical work. Use current-limited emulators for
 the electrical tests. Keep the charger feed disabled until bench preflight.
 
@@ -80,9 +80,13 @@ looking through the front. All contacts in this table are passive.
 Both unfused traces stay on B.Cu. Their widths are 2.20 mm at BT1 and
 2.25 mm at BT2. The latter runs vertically into the full terminal, clear
 of the relocated Fn and Tab connections. No via or keyboard barrel passes
-through any terminal. The nearest positive copper, including the F1
-approach, is 5.51 mm beyond a Ø5.4 mm head centred on H4 on the rear.
-Check the screw and tool in the enclosure.
+through any terminal. At H4 the [D3-02 insert](../../../mech/dual-18650/D3-02/README.md#rear-cover-and-inserts)
+is centred at (32.90, 177.10). The nearest unfused positive copper,
+including the F1 approach, is 8.321 mm from that axis. That leaves
+6.921 mm to the Ø2.8 brass insert and 3.921 mm to the Ø8.8 plastic
+boss in plan. The screw head sits on the front. BT1 clears the rear
+cover by 0.312 mm in the model. Check holder movement and solder
+fillets with the actual parts and both bays empty.
 
 | Nominal edge clearance, mm | BT1 | BT2 |
 | --- | ---: | ---: |
@@ -142,8 +146,8 @@ Removing a vent path can change key feel. See
 | Fault and charge LEDs | D903, D904 | D907, D908 |
 
 The two positives reach VBAT through separate
-[TPS259470L](https://www.ti.com/lit/ds/symlink/tps25947.pdf) paths.
-Each switch has its own UVLO and OVLO dividers and current limit. Expect
+[TPS259474L](https://www.ti.com/lit/ds/symlink/tps25947.pdf) paths.
+Each switch has its own UVLO and OVLO dividers and trip threshold. Startup is current limited. A sustained overload in normal operation latches the path off. See the [breaker limits](../capture/power.md#circuit-breakers). Expect
 unequal current sharing as voltage and contact resistance change. Check
 the single-source cases in the [voltage model](../capture/cell_drop.py).
 Keep both the trip current and fuse clearing energy within component,
@@ -176,8 +180,8 @@ use salvaged cells or treat this carrier as a qualified consumer pack.
 
 ## 3D models
 
-[models.csv](models.csv) covers all 569 board references. Its 536 links
-use 63 distinct models. Each of the 526 fitted references and seven DNPs has
+[models.csv](models.csv) covers all 571 board references. Its 538 links
+use 65 distinct models. Each of the 528 fitted references and seven DNPs has
 a model. J301 also carries the seated module. U14 carries the keymat and
 dome sheet. The other 35 board features are copper contacts, holes, marks
 and artwork. The assembled STEP omits DNPs. Fasteners, cables, sensor
@@ -194,20 +198,28 @@ wires and cells need separate allowance.
   [module](../step/SO-DIMM-204-PC3L-8GB-2Rx8.step) are drawing-based
   models. All 204 modeled fingers meet the socket contacts. Check pin 1,
   key, seat height, insertion path and retention on samples. See the
-  [panel and display study](../../../mech/dual-18650/README.md).
+  [panel and display study](../../../mech/dual-18650/D3-02/README.md).
+* The [W395HDC001-A](../step/W395HDC001-A.step) and
+  [J801](../step/JUSHUO-AFC07-S30ECA-00.step) have all 30 fingers
+  aligned in the assembly model. Confirm the assumed cable on a sample.
+  J701 uses the [BAT Wireless SMA](../step/BAT-Wireless-BWSMA-KWE-Z001.step)
+  model. The previous Amphenol download in the archive is unused.
+  L3 and L801 use the [MNR4018 envelope](../step/MetalLions-MNR4018T6R8MT.step).
+  Check the individual part heights and coil temperature on first articles.
 * U306 uses the [DQA0010A drawing](https://www.ti.com/lit/ds/symlink/tmux1136.pdf#page=36).
-  The [Vishay WSL0603 model](../step/Vishay-WSL0603.step) and lands on
-  R336, R337, R346 and R347 follow [drawing 30100](https://www.vishay.com/docs/30100/wsl.pdf#page=2).
-  The resistor model uses the welded body, 0.406 mm high. Check the
-  delivered construction and actual body height before assembly.
-* L301 and L902 use the [Taiyo Yuden STEP](../step/Taiyo-Yuden-L_EUC2016KK.step)
-  from the [manufacturer](https://ds.yuden.co.jp/TYCOMPAS/ut/download?pn=LSEUC2016KKTR47M&fileType=3D_Filename).
-  The [2016KK drawing](https://ds.yuden.co.jp/TYCOMPAS/ut/download?pn=LSEUC2016KKTR47M&fileType=ED)
-  specifies two 0.8 × 1.8 mm lands with a 0.6 mm gap. At the maximum
-  body dimensions, 2.2 × 1.8 × 1.0 mm, the planar distances between
-  body envelopes are at least 0.86 mm to U302 and 0.91 mm to R923
-  respectively. This keeps the neighbours at nominal size and
-  excludes placement error. Use reflow for both parts.
+  R336 and R337 use the [Yageo PE0603](../step/Yageo-PE0603.step) shunt.
+  R346 and R347 use [PE0805](../step/Yageo-PE0805.step). Verify
+  these four joints, polarity of the voltage drop and actual contact
+  sharing against the [termination model](../capture/termination.md).
+  R940 and R960 use the [Milliohm 1206 body](../step/Milliohm-HoLLR1206.step).
+* L301 and L902 use [FTC201610S](../step/Cjiang-FTC201610S.step)
+  bodies with a 2.10 mm land span and 0.50 gap. L501–L503 use
+  [FTC252012S](../step/Cjiang-FTC252012S.step), 2.60 span and 0.70 gap.
+  The [package drawings](https://cdn.semikey.com/upload/pdfs/b1/76/b1760102e79afe38e35532830d61183c.pdf) list maximum heights of 1.00 and
+  1.20 mm. Verify the coil ratings and thermal rise under sustained load.
+* Check pad 1 against the **positive** bar on the [Ymin parts](https://www.lcsc.com/datasheet/C51949781.pdf)
+  at C33/C34. The 7343-20 footprint and model retain the name of the
+  former tantalum package. These are aluminium polymer capacitors.
 * U701, some other inductors and the LEDs include representative bodies. Check
   the Quectel module, J701, J801 and both crystals against actual parts.
 
@@ -220,14 +232,18 @@ nearest paste opening. The annular ring is included in the copper area.
 
 | Pad | Ground holes | Openings | Paste coverage | Minimum gap |
 | --- | ---: | ---: | ---: | ---: |
-| U1.49 · STM32 | 2 | 16 | 62.41% | 0.166 mm |
 | U3.37 · USB hub | 4 | 9 | 60.97% | 0.116 mm |
 | U303.11 · termination | 4 | 1 | 86.87% | 0.330 mm |
 | U501.53 · AXP717C | 9 | 16 | 61.93% | 0.123 mm |
 | U502.21 · AXP323 | 4 | 4 | 60.18% | 0.085 mm |
 | U901.11 · TPS61230 | 4 | 10 | 63.18% | 0.105 mm |
 
-U303 is on the front. All other entries are on the rear. These are the
+U1 now uses the STM32F042C6T6 in LQFP-48. It has no pad 49.
+The old QFN stencil cannot be used. Check the four corner leads and
+VSS pins 8, 23, 35 and 47. U304 has a six-land DSE footprint and
+U102 has the DCK footprint. U923 uses SC-70-5.
+
+U303 is on the front. All other entries in the table are on the rear. These are the
 thermal drill groups, including the holes beside the paste at U303.
 U901 uses plated component holes. Check paste release, thermal pad
 wetting and via treatment with the assembler.

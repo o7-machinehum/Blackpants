@@ -1,4 +1,4 @@
-"""Regression checks for the D3-01 representative trace cross sections."""
+"""Regression checks for the D3-02 representative trace cross sections."""
 
 import unittest
 import math

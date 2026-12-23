@@ -173,7 +173,7 @@ def main():
     ap.add_argument(
         "--models",
         type=Path,
-        help="Folder containing the Murata grm.zip and lqg15.zip archives",
+        help="Folder containing the Murata grm.zip, lqg15hn.zip and lqg15.zip archives",
     )
     args = ap.parse_args()
     verify_solver()

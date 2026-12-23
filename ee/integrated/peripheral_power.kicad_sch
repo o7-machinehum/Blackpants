@@ -6,9 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / Peripheral power")
-		(rev "D3-01")
+		(rev "D3-02")
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523Power:+3V3"
@@ -2913,6 +2913,358 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "A523Power:TPS3779ADBVT"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPS3779ADBVT"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3779.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS3779ADBVT_0_1"
+				(rectangle
+					(start -10.1600 -10.1600)
+					(end 10.1600 10.1600)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_in line
+					(at -13.97 7.62 0)
+					(length 3.81)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -13.97 2.54 0)
+					(length 3.81)
+					(name "SENSE1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -13.97 -2.54 0)
+					(length 3.81)
+					(name "SENSE2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -13.97 -7.62 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 13.97 2.54 180)
+					(length 3.81)
+					(name "OUT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 13.97 -2.54 180)
+					(length 3.81)
+					(name "OUT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "A523Power:74AUP1G09GW"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "74AUP1G09GW"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74AUP1G09.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "74AUP1G09GW_0_1"
+				(rectangle
+					(start -7.6200 -10.1600)
+					(end 7.6200 10.1600)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -11.43 2.54 0)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -11.43 -2.54 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -11.43 -7.62 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 11.43 0 180)
+					(length 3.81)
+					(name "Y"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -11.43 7.62 0)
+					(length 3.81)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 55.88 45.72)
@@ -3015,11 +3367,6 @@
 		(at 200.66 134.62)
 		(diameter 0)
 		(uuid "bc9c42e1-a678-4dff-8369-8b8d5b00a041")
-	)
-	(junction
-		(at 256.54 134.62)
-		(diameter 0)
-		(uuid "2b7be0f0-892b-4599-82d0-49ee07e47133")
 	)
 	(no_connect
 		(at 71.12 50.8)
@@ -3747,24 +4094,10 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 134.62)
-			(xy 262.89 134.62)
-		)
-		(uuid "0d799e52-9f7f-4b4f-a10d-d79f617571aa")
-	)
-	(wire
-		(pts
 			(xy 251.46 139.7)
 			(xy 256.54 139.7)
 		)
 		(uuid "76807bf4-e727-4209-8fdf-3612ce0a3437")
-	)
-	(wire
-		(pts
-			(xy 256.54 134.62)
-			(xy 256.54 139.7)
-		)
-		(uuid "02c39f33-37ee-41a9-93df-0c22ab691062")
 	)
 	(wire
 		(pts
@@ -3829,6 +4162,62 @@
 		)
 		(uuid "6574add4-ecc2-406e-ae50-88493d0cf50e")
 	)
+	(wire
+		(pts
+			(xy 240.03 63.5)
+			(xy 233.68 63.5)
+		)
+		(uuid "0590c5b8-7b3e-4194-ae4c-9e09470452a9")
+	)
+	(wire
+		(pts
+			(xy 240.03 68.58)
+			(xy 233.68 68.58)
+		)
+		(uuid "1b65e4b0-a7c3-4b12-9704-73ec6674199b")
+	)
+	(wire
+		(pts
+			(xy 240.03 58.42)
+			(xy 233.68 58.42)
+		)
+		(uuid "86efeb78-1787-4f3e-af2d-62689910afbf")
+	)
+	(wire
+		(pts
+			(xy 240.03 73.66)
+			(xy 233.68 73.66)
+		)
+		(uuid "fc7b3c1c-c822-4054-958e-b45c600aeb80")
+	)
+	(wire
+		(pts
+			(xy 233.68 73.66)
+			(xy 233.68 76.2)
+		)
+		(uuid "39860197-8af2-4829-ad9f-971defdf71cd")
+	)
+	(wire
+		(pts
+			(xy 262.89 66.04)
+			(xy 267.97 66.04)
+		)
+		(uuid "e6049ece-ebea-4dfd-a215-f772745fcbe9")
+	)
+	(wire
+		(pts
+			(xy 267.97 43.18)
+			(xy 267.97 40.64)
+		)
+		(uuid "3c9ffa20-1544-4812-b987-bdc6733efc62")
+	)
+	(wire
+		(pts
+			(xy 267.97 48.26)
+			(xy 267.97 50.8)
+		)
+		(uuid "6b7e7527-5dcc-41e2-839e-7b017611c5ee")
+	)
 	(text "U901 supplies 5.032 V nominal to both USB-A switches and the two light drivers.\nBudget for USB inrush and both lights. U7 now draws directly from VSYS.\nCheck the boost ramp and the timing of the hub enable signals."
 		(at 152.4 73.66 0)
 		(effects
@@ -3860,27 +4249,6 @@
 		)
 		(uuid "a6cd72b6-eecf-40d6-bcc5-028ab45b31bc")
 	)
-	(text "Reset qualification    /    open-drain outputs"
-		(at 187.96 101.6 0)
-		(effects
-			(font
-				(size 1.68 1.68)
-				(bold yes)
-			)
-			(justify left top)
-		)
-		(uuid "7a230a68-d5b0-4ab3-9020-46a6bf680b75")
-	)
-	(text "U922 checks VCC_PL, U7 and the DRAM voltage. R927 connects IO_PG to the U304 timer on sheet 14."
-		(at 187.96 106.68 0)
-		(effects
-			(font
-				(size 1.17 1.17)
-			)
-			(justify left top)
-		)
-		(uuid "1e8ea17d-aeb7-4311-9fdb-2cae7ff2b0cf")
-	)
 	(text "VCC_PL trips near 3.148 V on the way down. Use 10 ppm/K parts for R925 and R926."
 		(at 187.96 151.13 0)
 		(effects
@@ -3890,16 +4258,6 @@
 			(justify left top)
 		)
 		(uuid "c7a01f3d-bd85-4c92-a575-28170c5c78bd")
-	)
-	(text "On loss of either input U922 pulls IO_PG low. Verify restart timing."
-		(at 187.96 156.21 0)
-		(effects
-			(font
-				(size 1.11 1.11)
-			)
-			(justify left top)
-		)
-		(uuid "da395b73-fe1f-41c9-9b4b-b7eb91d15899")
 	)
 	(text "TP901–903    /    rear, 2.54 mm pitch            TP904    /    front"
 		(at 24.13 163.83 0)
@@ -3921,6 +4279,77 @@
 			(justify left top)
 		)
 		(uuid "fc0ac851-17c0-4ef8-9b8f-e889be8cc00c")
+	)
+	(text "U7 pulls TP904 low on startup or a fault. Otherwise TP904 reads 89.9% of DRAM VDD."
+		(at 24.13 190.5 0)
+		(effects
+			(font
+				(size 1.11 1.11)
+			)
+			(justify left top)
+		)
+		(uuid "f83a0d58-a553-4226-8241-6af5a34eebf4")
+	)
+	(text "Use a high-impedance probe. SENSE2 trips near 1.321 V on a falling memory supply."
+		(at 24.13 194.31 0)
+		(effects
+			(font
+				(size 1.11 1.11)
+			)
+			(justify left top)
+		)
+		(uuid "339dac50-5c27-491b-bf72-9e162aa3d20a")
+	)
+	(text "Reset qualification    /    rail sensing"
+		(at 187.96 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "553cf94b-f89c-4906-a46d-dfd6e2dec248")
+	)
+	(text "U922 monitors VCC_PL and the U7 / DRAM sense node. Keep the two outputs separate."
+		(at 187.96 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "e04a9e4c-f1cc-4dd7-8b95-8398854d9cfe")
+	)
+	(text "U923 pulls IO_PG low if either rail fails. Check TP301 on restart."
+		(at 187.96 156.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "3e48b4a2-bf6d-49f6-ad56-fd5b77811720")
+	)
+	(text "Reset request    /    open drain"
+		(at 215.9 27.94 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "fe31fc42-9df2-482c-8fc1-f06d15db3035")
+	)
+	(text "R927 links IO_PG to U302 PG and U304 MR.\nR331 pulls up to the same 1.8 V rail."
+		(at 215.9 33.02 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left top)
+		)
+		(uuid "7df0190a-59b3-4d66-885b-3b52717a30b1")
 	)
 	(label "3V3_PG"
 		(at 88.9 146.05 0)
@@ -3951,6 +4380,46 @@
 			(justify left bottom)
 		)
 		(uuid "49e72897-d26a-46d4-8ffb-460586627627")
+	)
+	(label "PL_OK"
+		(at 256.54 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7a243c87-8b71-4569-8b5f-9e9c5dc50f0a")
+	)
+	(label "DDRIO_OK"
+		(at 256.54 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "af8e4e18-c6e2-454b-97d7-4dd0158ef170")
+	)
+	(label "DDRIO_OK"
+		(at 233.68 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3b3c5051-d801-4dab-b6bc-378d62b982ba")
+	)
+	(label "PL_OK"
+		(at 233.68 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cbd472dc-a0bb-4f76-9dac-c9514288926a")
 	)
 	(global_label "VSYS"
 		(shape input)
@@ -4007,17 +4476,6 @@
 		)
 		(uuid "3ba02bf6-4ddf-4dbe-9938-d3b44d3a9d3c")
 	)
-	(global_label "IO_PG"
-		(shape output)
-		(at 262.89 134.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "65fbbe1d-d8f6-44d1-b26c-cfd0558fb4be")
-	)
 	(global_label "VCC_DRAM"
 		(shape input)
 		(at 133.35 167.64 180)
@@ -4029,17 +4487,40 @@
 		)
 		(uuid "38d12109-574a-4bd9-86f1-17a2c2f0e538")
 	)
-	
-  (text "U7 pulls TP904 low on startup or a fault. Otherwise TP904 reads 89.9% of DRAM VDD."
-    (at 24.13 190.5 0)
-    (effects (font (size 1.11 1.11)) (justify left top))
-    (uuid "f83a0d58-a553-4226-8241-6af5a34eebf4")
-  )
-  (text "Use a high-impedance probe. SENSE2 trips near 1.321 V on a falling memory supply."
-    (at 24.13 194.31 0)
-    (effects (font (size 1.11 1.11)) (justify left top))
-    (uuid "339dac50-5c27-491b-bf72-9e162aa3d20a")
-  )(symbol
+	(global_label "VCC_PM_1V8"
+		(shape input)
+		(at 233.68 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "89770776-2b36-4480-a76c-1d38be94c722")
+	)
+	(global_label "IO_PG"
+		(shape output)
+		(at 267.97 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "490d33ae-c719-4e26-acf6-3f5095768a3d")
+	)
+	(global_label "VCC_PM_1V8"
+		(shape input)
+		(at 267.97 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0bc96b99-9803-46d5-9471-13d483786db7")
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 68.58 60.96 0)
 		(mirror y)
@@ -4083,7 +4564,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL05B103KB5NNN.do"
 			(at 64.77 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4107,7 +4588,7 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "100V"
+		(property "Voltage" "50V"
 			(at 64.77 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4131,7 +4612,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C16193410"
+		(property "LCSC" "C15195"
 			(at 68.58 60.96 0)
 			(hide yes)
 			(effects
@@ -4140,7 +4621,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05B103KC5VPNC"
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 68.58 60.96 0)
 			(hide yes)
 			(effects
@@ -4706,7 +5187,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS61230DRCR"
+		(property "Value" "TPS61230DRCT"
 			(at 81.28 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4749,7 +5230,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C139626"
+		(property "LCSC" "C544950"
 			(at 81.28 50.8 0)
 			(hide yes)
 			(effects
@@ -4758,7 +5239,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPS61230DRCR"
+		(property "MPN" "TPS61230DRCT"
 			(at 81.28 50.8 0)
 			(hide yes)
 			(effects
@@ -5916,6 +6397,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C852939"
+			(at 121.92 53.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(body_style 1)
 		(in_pos_files yes)
 		(pin "1"
@@ -6249,7 +6739,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "blackpants:L_Taiyo-Yuden_LSEUC2016KK_2.0x1.6mm"
+		(property "Footprint" "blackpants:L_Cjiang_FTC201610S"
 			(at 100.33 130.81 0)
 			(hide yes)
 			(effects
@@ -6258,7 +6748,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://ds.yuden.co.jp/TYCOMPAS/ut/detail?pn=LSEUC2016KKTR47M&u=M"
+		(property "Datasheet" "https://cdn.semikey.com/upload/pdfs/b1/76/b1760102e79afe38e35532830d61183c.pdf"
 			(at 100.33 130.81 0)
 			(hide yes)
 			(effects
@@ -6267,7 +6757,7 @@
 				)
 			)
 		)
-		(property "Description" "470 nH shielded power inductor, 6.3 A saturation, 26 mOhm max"
+		(property "Description" "470 nH molded inductor, 25 mOhm maximum DCR, 6.5 A typical saturation current"
 			(at 100.33 130.81 0)
 			(hide yes)
 			(effects
@@ -6276,8 +6766,7 @@
 				)
 			)
 		)
-		
-		(property "MPN" "LSEUC2016KKTR47M"
+		(property "MPN" "FTC201610SR47MBCB"
 			(at 100.33 130.81 0)
 			(hide yes)
 			(effects
@@ -6286,7 +6775,16 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Taiyo Yuden"
+		(property "Manufacturer" "Cjiang"
+			(at 100.33 130.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C48888280"
 			(at 100.33 130.81 0)
 			(hide yes)
 			(effects
@@ -6914,7 +7412,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A523Power:TPS3780ADBVR")
+		(lib_id "A523Power:TPS3779ADBVT")
 		(at 237.49 137.16 0)
 		(unit 1)
 		(in_bom yes)
@@ -6929,7 +7427,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS3780ADBVR"
+		(property "Value" "TPS3779ADBVT"
 			(at 237.49 124.46 0)
 			(effects
 				(font
@@ -6955,7 +7453,7 @@
 				)
 			)
 		)
-		(property "Description" "Dual voltage detector, DBV, open drain, 0.5% hysteresis"
+		(property "Description" "Dual voltage detector, DBV, push-pull, 0.5% hysteresis."
 			(at 237.49 137.16 0)
 			(hide yes)
 			(effects
@@ -6964,7 +7462,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPS3780ADBVR"
+		(property "MPN" "TPS3779ADBVT"
 			(at 237.49 137.16 0)
 			(hide yes)
 			(effects
@@ -6974,6 +7472,15 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
+			(at 237.49 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2067172"
 			(at 237.49 137.16 0)
 			(hide yes)
 			(effects
@@ -7007,7 +7514,7 @@
 				)
 			)
 		)
-		(property "Value" "33k"
+		(property "Value" "16.5k"
 			(at 194.31 124.46 0)
 			(effects
 				(font
@@ -7024,7 +7531,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2693059.pdf"
 			(at 200.66 123.19 0)
 			(hide yes)
 			(effects
@@ -7033,7 +7540,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "16.5 kOhm thin-film divider resistor, 0.1%, 10 ppm/K."
 			(at 200.66 123.19 0)
 			(hide yes)
 			(effects
@@ -7042,8 +7549,7 @@
 				)
 			)
 		)
-		
-		(property "MPN" "ERA-2ARB333X"
+		(property "MPN" "PTFR0402B16K5N9"
 			(at 200.66 123.19 0)
 			(hide yes)
 			(effects
@@ -7052,7 +7558,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Panasonic Industry"
+		(property "Manufacturer" "RESI"
 			(at 200.66 123.19 0)
 			(hide yes)
 			(effects
@@ -7062,6 +7568,15 @@
 			)
 		)
 		(property "Tolerance" "0.1%"
+			(at 200.66 123.19 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2693059"
 			(at 200.66 123.19 0)
 			(hide yes)
 			(effects
@@ -7095,7 +7610,7 @@
 				)
 			)
 		)
-		(property "Value" "20k"
+		(property "Value" "10k 0.1%"
 			(at 194.31 139.7 0)
 			(effects
 				(font
@@ -7112,7 +7627,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C852332.pdf"
 			(at 200.66 138.43 0)
 			(hide yes)
 			(effects
@@ -7121,7 +7636,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
+		(property "Description" "10 kOhm thin-film divider resistor, 0.1%, 10 ppm/K."
 			(at 200.66 138.43 0)
 			(hide yes)
 			(effects
@@ -7130,7 +7645,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C705625"
+		(property "LCSC" "C852332"
 			(at 200.66 138.43 0)
 			(hide yes)
 			(effects
@@ -7139,7 +7654,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0402BRB0720KL"
+		(property "MPN" "RT0402BRB0710KL"
 			(at 200.66 138.43 0)
 			(hide yes)
 			(effects
@@ -7333,6 +7848,15 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 34.29 180.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
@@ -7385,6 +7909,15 @@
 			)
 		)
 		(property "Description" "Peripheral power test pad"
+			(at 60.96 180.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
 			(at 60.96 180.34 0)
 			(hide yes)
 			(effects
@@ -7453,6 +7986,15 @@
 				)
 			)
 		)
+		(property "LCSC" ""
+			(at 87.63 180.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
@@ -7505,6 +8047,15 @@
 			)
 		)
 		(property "Description" "Peripheral power test pad"
+			(at 114.3 180.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
 			(at 114.3 180.34 0)
 			(hide yes)
 			(effects
@@ -7626,7 +8177,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5adb5da5-1ee2-4f23-959b-657a8827d5e4")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR021001"
 			(at 44.45 156.21 0)
 			(hide yes)
 			(effects
@@ -7673,7 +8224,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
-					(reference "#PWR01")
+					(reference "#PWR021001")
 					(unit 1)
 				)
 			)
@@ -7687,7 +8238,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8915757f-2abe-4ed7-9de3-323ce0893405")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR021002"
 			(at 127 160.02 0)
 			(hide yes)
 			(effects
@@ -7734,7 +8285,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
-					(reference "#PWR02")
+					(reference "#PWR021002")
 					(unit 1)
 				)
 			)
@@ -7748,7 +8299,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "98a88d49-7203-431b-ba4f-c4ad82147e70")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR021003"
 			(at 138.43 118.745 0)
 			(hide yes)
 			(effects
@@ -7795,7 +8346,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
-					(reference "#PWR03")
+					(reference "#PWR021003")
 					(unit 1)
 				)
 			)
@@ -7809,7 +8360,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d5ee81d6-d361-4aa0-a441-87e9f42feaeb")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR021004"
 			(at 146.05 124.46 0)
 			(hide yes)
 			(effects
@@ -7856,7 +8407,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
-					(reference "#PWR04")
+					(reference "#PWR021004")
 					(unit 1)
 				)
 			)
@@ -7870,7 +8421,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f2bd8e62-3ca4-42f9-9276-bf1cca38d94c")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR021005"
 			(at 161.29 156.21 0)
 			(hide yes)
 			(effects
@@ -7917,7 +8468,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
-					(reference "#PWR05")
+					(reference "#PWR021005")
 					(unit 1)
 				)
 			)
@@ -7931,7 +8482,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "833f7b90-74b8-4aad-b65b-b081df1785dd")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR021006"
 			(at 200.66 151.13 0)
 			(hide yes)
 			(effects
@@ -7978,7 +8529,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
-					(reference "#PWR06")
+					(reference "#PWR021006")
 					(unit 1)
 				)
 			)
@@ -7992,7 +8543,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2a756e71-9337-4108-816f-276c9f11a80e")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR021007"
 			(at 223.52 151.13 0)
 			(hide yes)
 			(effects
@@ -8039,7 +8590,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
-					(reference "#PWR07")
+					(reference "#PWR021007")
 					(unit 1)
 				)
 			)
@@ -8053,7 +8604,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4fb1fda0-9a24-4e9b-a83f-94bbf3adcff2")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR021008"
 			(at 267.97 134.62 0)
 			(hide yes)
 			(effects
@@ -8100,7 +8651,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
-					(reference "#PWR08")
+					(reference "#PWR021008")
 					(unit 1)
 				)
 			)
@@ -8114,7 +8665,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "73611339-553d-40dc-9149-5473618a0880")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR021009"
 			(at 26.67 184.15 0)
 			(hide yes)
 			(effects
@@ -8161,7 +8712,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
-					(reference "#PWR09")
+					(reference "#PWR021009")
 					(unit 1)
 				)
 			)
@@ -8175,7 +8726,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bf742232-5526-4b6d-86d8-e79ba28f0998")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR021010"
 			(at 80.01 184.15 0)
 			(hide yes)
 			(effects
@@ -8222,7 +8773,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
-					(reference "#PWR010")
+					(reference "#PWR021010")
 					(unit 1)
 				)
 			)
@@ -8236,7 +8787,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d77e14c6-a4df-421b-99ca-887293986a78")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR021011"
 			(at 60.96 190.5 0)
 			(hide yes)
 			(effects
@@ -8283,7 +8834,7 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
-					(reference "#PWR011")
+					(reference "#PWR021011")
 					(unit 1)
 				)
 			)
@@ -8393,7 +8944,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7ab7b9a3-bc86-4ed1-ae93-d6ab21ccbd50")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR021012"
 			(at 133.35 199.39 0)
 			(hide yes)
 			(effects
@@ -8440,7 +8991,323 @@
 		(instances
 			(project "blackpants"
 				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
-					(reference "#PWR012")
+					(reference "#PWR021012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "A523Power:74AUP1G09GW")
+		(at 251.46 66.04 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5d012a7a-9331-466f-b4f3-1d253ba42c00")
+		(property "Reference" "U923"
+			(at 251.46 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74AUP1G09GW"
+			(at 251.46 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+			(at 251.46 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74AUP1G09.pdf"
+			(at 251.46 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Two-input open-drain AND gate, Schmitt inputs, 0.8 to 3.6 V."
+			(at 251.46 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C554948"
+			(at 251.46 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74AUP1G09GW,125"
+			(at 251.46 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 251.46 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
+					(reference "U923")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 267.97 45.72 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2af21b2a-eebe-4567-b306-e79e71a7081c")
+		(property "Reference" "C925"
+			(at 274.32 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 274.32 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 267.97 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 267.97 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 267.97 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 267.97 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 267.97 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 267.97 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "16V"
+			(at 267.97 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
+					(reference "C925")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 233.68 76.2 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c39cc9ab-4ac6-4a1f-ad9c-175d7ea0f671")
+		(property "Reference" "#PWR021013"
+			(at 233.68 82.55 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 233.68 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 233.68 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
+					(reference "#PWR021013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 267.97 50.8 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "be71a838-69e2-464f-b9f2-611f97182246")
+		(property "Reference" "#PWR021014"
+			(at 267.97 57.15 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 267.97 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 267.97 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 267.97 50.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "blackpants"
+				(path "/d0a98fce-b133-4503-8f8a-83b2a1eed591/0134fef5-63c6-4538-976a-0ec6010a805b"
+					(reference "#PWR021014")
 					(unit 1)
 				)
 			)

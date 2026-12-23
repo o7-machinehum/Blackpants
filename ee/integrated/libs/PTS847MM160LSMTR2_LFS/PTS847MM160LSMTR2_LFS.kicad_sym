@@ -71,7 +71,7 @@
         )
       )
       (pin passive line (at -7.62 2.54 0) (length 2.54)
-        (name "~"
+        hide (name "~"
           (effects (font (size 1.016 1.016)))
         )
         (number "3"
@@ -95,7 +95,7 @@
         )
       )
       (pin passive line (at 7.62 -2.54 180.0) (length 2.54)
-        (name "SHIELD"
+        hide (name "SHIELD"
           (effects (font (size 1.016 1.016)))
         )
         (number "S2"

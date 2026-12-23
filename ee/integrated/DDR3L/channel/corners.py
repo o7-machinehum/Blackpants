@@ -28,7 +28,7 @@ def vector(x, ranks, links, cap, archives, corner=1):
             n * (1.0 + 0.02 * v)
             for n, v in zip((6.8, 6.8, 7.5, 7.5), x[16:20], strict=True)
         )
-        + tuple(5.6 + 0.1 * v for v in x[21:23]),
+        + tuple(6.2 + 0.1 * v for v in x[21:23]),
         capacitor=4.0 + 0.1 * x[13],
         upstream_pf=2.7 + 0.1 * x[23],
         series_mount_nh=0.20 + 0.1 * x[24],

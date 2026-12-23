@@ -1,6 +1,6 @@
 """Review all U201 mask openings on the complete etched B.Cu image.
 
-Input is the unmodified KiCad D3-01 X2 and metric drill job. Geometry uses
+Input is the unmodified KiCad D3-02 X2 and metric drill job. Geometry uses
 millimetres in Gerber coordinates. Areas include same-net pad exits, via
 lands and fills. A registration and process screen still requires shop data.
 """

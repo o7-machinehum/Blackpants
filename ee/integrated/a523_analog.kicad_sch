@@ -6,10 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Blackpants / Audio and boot straps")
-		(rev "D3-01")
+		(rev "D3-02")
 	
 		(company "Rootkit Labs")
-		(date "2026-12-16")
+		(date "2026-12-23")
 	)
 	(lib_symbols
 		(symbol "A523:A523"
@@ -14237,7 +14237,7 @@
 			)
 		)
 	
-		(property "MPN" "A523"
+		(property "MPN" "A523H00X0000"
 			(at 83.82 40.64 0)
 			(hide yes)
 			(effects
@@ -14247,6 +14247,15 @@
 			)
 		)
 		(property "Manufacturer" "Allwinner"
+			(at 83.82 40.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
 			(at 83.82 40.64 0)
 			(hide yes)
 			(effects
@@ -14634,6 +14643,15 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
+			(at 238.76 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C85926"
 			(at 238.76 45.72 0)
 			(hide yes)
 			(effects
@@ -15349,7 +15367,7 @@
 			)
 		)
 	
-		(property "LCSC" "C482171"
+		(property "LCSC" "C51721"
 			(at 38.1 149.86 0)
 			(hide yes)
 			(effects
@@ -15358,7 +15376,7 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW04023K90FKED"
+		(property "MPN" "0402WGF3901TCE"
 			(at 38.1 149.86 0)
 			(hide yes)
 			(effects
@@ -15367,7 +15385,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 38.1 149.86 0)
 			(hide yes)
 			(effects
@@ -15654,6 +15672,15 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
+			(at 203.2 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C85926"
 			(at 203.2 45.72 0)
 			(hide yes)
 			(effects
@@ -16006,6 +16033,15 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
+			(at 167.64 45.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C85926"
 			(at 167.64 45.72 0)
 			(hide yes)
 			(effects
@@ -16569,6 +16605,15 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
+			(at 167.64 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C85926"
 			(at 167.64 76.2 0)
 			(hide yes)
 			(effects

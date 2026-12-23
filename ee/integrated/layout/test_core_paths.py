@@ -1,4 +1,4 @@
-"""Keep the D3-01 high-current paths and the U502 return visible in artwork checks."""
+"""Keep the D3-02 high-current paths and the U502 return visible in artwork checks."""
 
 import os
 from pathlib import Path
@@ -46,7 +46,7 @@ class Connectivity(unittest.TestCase):
 
 
 @unittest.skipUnless(
-    os.getenv("GERBER_JOB_DIR"), "Requires D3-01 X2 copper and drill files"
+    os.getenv("GERBER_JOB_DIR"), "Requires D3-02 X2 copper and drill files"
 )
 class Plots(unittest.TestCase):
     @classmethod
